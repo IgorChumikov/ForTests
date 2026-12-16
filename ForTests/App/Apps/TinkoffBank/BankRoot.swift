@@ -6,21 +6,19 @@ struct BankRoot: View {
     TabView {
       SwiftUI.Tab("Главная", systemImage: "shield.lefthalf.filled") { NavigationStack { BankHome() } }
       SwiftUI.Tab("Платежи", systemImage: "circle.hexagongrid.fill") { NavigationStack { BankPayments() } }
-      SwiftUI.Tab("Город", systemImage: "diamond.fill") {
-        NavigationStack { ScrollView { BankExplore() }.navigationTitle("Город") }
-      }
+      SwiftUI.Tab("Город", systemImage: "diamond.fill") { NavigationStack { BankCity() } }
       SwiftUI.Tab("Чат", systemImage: "bubble.left.fill") { NavigationStack { BankChat() } }.badge(
         model.unread)
       SwiftUI.Tab("Витрина", systemImage: "square.grid.2x2.fill") {
-        NavigationStack { ScrollView { BankExplore(shop: true) }.navigationTitle("Витрина") }
+        NavigationStack { BankShowcase() }
       }
     }
-    .sheet(item: $model.sheet) { sheet in
+    .sheet(item: $model.sheet, onDismiss: { model.transferRecipient = nil }) { sheet in
       Group {
         switch sheet {
         case .deposit:
           BankDeposit().presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
-        case .transfer: BankTransfer()
+        case .transfer: BankTransfer(recipient: model.transferRecipient)
         case .scan: BankTerminal(scan: true)
         case .pay: BankTerminal()
         }
@@ -37,6 +35,7 @@ struct BankRoot: View {
       Text(model.notice ?? "")
     }
     .environment(model).tint(BankStyle.Colors.accent)
+    .environment(\.locale, Locale(identifier: "ru_RU"))
   }
   private var noticeVisible: Binding<Bool> {
     Binding(get: { model.notice != nil }, set: { if !$0 { model.notice = nil } })

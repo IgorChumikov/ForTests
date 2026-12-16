@@ -30,14 +30,7 @@ struct BankProfile<Destination: View>: View {
           ).background(BankStyle.Colors.gift, in: .circle)
         }.accessibilityLabel("Бонусы")
       }
-      HStack(spacing: Space.compact) {
-        Image(systemName: "magnifyingglass").foregroundStyle(.secondary)
-        TextField("Поиск", text: $query).textFieldStyle(.plain)
-        if !query.isEmpty {
-          Button("Очистить", systemImage: "xmark.circle.fill") { query = "" }.labelStyle(.iconOnly)
-        }
-      }.font(.subheadline).padding(.horizontal, Space.small).frame(minHeight: Space.avatar)
-        .background(BankStyle.Colors.inset, in: .rect(cornerRadius: BankStyle.CornerRadius.tile))
+      BankSearchField(text: $query)
     }.padding(.top, BankStyle.Spacing.headerTop)
   }
 }

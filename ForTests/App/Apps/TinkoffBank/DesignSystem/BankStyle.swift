@@ -44,7 +44,7 @@ enum BankStyle {
     static let heading = Font.title3.bold()
     static let amount = Font.headline.monospacedDigit()
     /// Taiga UI heading-mobile-l, 30 pt.
-    static let pageTitle = Font.largeTitle.bold()
+    static let pageTitle = Font.title.bold()
     /// Taiga UI heading-mobile-s, 17 pt.
     static let cardTitle = Font.headline
     /// Taiga UI body-m, 15 pt.
@@ -73,7 +73,7 @@ enum BankStyle {
   enum Size {
     static let shortcutWidth: CGFloat = 88
     static let shortcutHeight: CGFloat = 80
-    static let contact: CGFloat = 56
+    static let contact: CGFloat = 52
     static let contactBadge: CGFloat = 12
     static let chip: CGFloat = 48
     static let field: CGFloat = 48
@@ -92,6 +92,7 @@ enum BankStyle {
     static let chatHeaderAvatar: CGFloat = 38
     static let bubbleWidthRatio: CGFloat = 0.8
     static let button: CGFloat = 52
+    static let compactButton: CGFloat = 36
   }
   enum CornerRadius {
     static let panel: CGFloat = 19

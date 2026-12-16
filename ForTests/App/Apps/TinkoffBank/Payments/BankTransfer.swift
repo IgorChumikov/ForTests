@@ -7,6 +7,7 @@ struct BankTransfer: View {
   @State private var query = ""
   @State private var amount = 100
   @State private var recipient: String?
+  init(recipient: String? = nil) { _recipient = State(initialValue: recipient) }
   let contacts = ["Себе", "Оля", "Анна", "Дмитрий", "Виктор", "Татьяна", "Мария"]
   var body: some View {
     NavigationStack {

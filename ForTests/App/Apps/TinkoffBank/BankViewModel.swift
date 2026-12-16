@@ -35,6 +35,12 @@ import SwiftUI
   var expanded = false
   var selected = 0
   var sheet: BankSheet?
+  /// Получатель, выбранный до открытия листа перевода.
+  var transferRecipient: String?
+  func transfer(to recipient: String?) {
+    transferRecipient = recipient
+    sheet = .transfer
+  }
   var notice: String?
   var favorites: Set<String> = []
   var cashbackAccount = 0
@@ -65,7 +71,7 @@ import SwiftUI
     notice = "Демооперация выполнена на \(amount.rubles)"
   }
 }
-enum BankSheet: String, Identifiable {
+enum BankSheet: String, Identifiable, Hashable {
   case transfer, deposit, scan, pay
   var id: String { rawValue }
 }

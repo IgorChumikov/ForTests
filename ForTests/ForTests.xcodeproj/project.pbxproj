@@ -805,6 +805,70 @@
 		FD27BC8F384EA5ED79EB20CD /* UIViewRepresentableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB9A3A2FFE56596D8C083F0 /* UIViewRepresentableBootcamp.swift */; };
 		FD3A6725A2BA9916B4D2A8DE /* CryptoCourseHapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38EAF515EF779C70809AB2F8 /* CryptoCourseHapticManager.swift */; };
 		FFCC378C4929C83BA726E580 /* CryptoCourseColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6B013307E2927608DF11438 /* CryptoCourseColor.swift */; };
+		47086DF40D0967E9CD03A78F /* BankService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F501A9B75EC2E70DD0C834CC /* BankService.swift */; };
+		87FF3A7BB85C6CA9C49B1352 /* BankContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0977B2AD4ED0249E5D3E5ADF /* BankContact.swift */; };
+		D0DB8863930DC0AF042EEA46 /* BankProduct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 738E86986D7801B8BE0B16F9 /* BankProduct.swift */; };
+		CBA35AAED64C8214E886D2A7 /* BankChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F929711B7E9FDC4B3F64CF0 /* BankChatMessage.swift */; };
+		CBF5019B677B3D4A692C7864 /* BankScrollScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6F4BC05BDD0C82916F4541 /* BankScrollScreen.swift */; };
+		BC455EA78DF7FCDC9614C9B1 /* BankSectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85DCF09D8B30AF2FDAD2C1D5 /* BankSectionHeader.swift */; };
+		C6CC8E512FBB649A7B015796 /* BankSearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7657138A3E2B731E03D65A1A /* BankSearchField.swift */; };
+		AD6EB29E4A5ECA2A37D15577 /* BankShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = C688EA6291569E8845176660 /* BankShortcut.swift */; };
+		110C67202FCEFB94425413FC /* BankChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D7B156474A46147732CAB1 /* BankChip.swift */; };
+		E1E9808293C7779B5D631E44 /* BankContactAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED42B5F1CB24DCF751EF4ECC /* BankContactAvatar.swift */; };
+		C093181532980C36DF934E2B /* BankCashbackBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2758A5DE48A297442164211A /* BankCashbackBadge.swift */; };
+		37E9BB9A88FEF8689BDA6426 /* BankIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61BEC7B056C13237BF69FD03 /* BankIllustration.swift */; };
+		71C063015EFAEDEC1A1A36CB /* BankFeatureCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB1A4A99F7BD3C04169C382 /* BankFeatureCard.swift */; };
+		0D0AC441794203EC78A004EB /* BankIconLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3782CF084F27D7C6B4FAE843 /* BankIconLabel.swift */; };
+		79F395366894389ED4A2A173 /* BankProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86B6AE6587522A7C6B5D2D9B /* BankProductCard.swift */; };
+		8B4FF7F4DE438F00062E14B1 /* BankPrimaryButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0C18634EBBC67972BD75D8 /* BankPrimaryButtonStyle.swift */; };
+		676528CAF6208C0CC21F515C /* BankServiceScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12A753D1E4528DDE94CAF672 /* BankServiceScreen.swift */; };
+		BC8CB743BCA1424E38123ECD /* BankServiceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A60F9EA2D20FF7F094A0B3 /* BankServiceCatalog.swift */; };
+		83352854B745E22B5DAD045C /* BankChatBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F64FC1EF00ADAA5148C7118 /* BankChatBubble.swift */; };
+		8761E61215E99E87863BBEDA /* PaymentsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F0D6C18987BAB61FED6056 /* PaymentsViewModel.swift */; };
+		06E035F5C01FCAEC3A490FC9 /* BankPhoneTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90854BFE0C66C96C30F7C90A /* BankPhoneTransfer.swift */; };
+		06C70E1072189CC108F5844E /* CityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F177B9F7A95C4E0AC1210B89 /* CityViewModel.swift */; };
+		2F32EC66794D23A3768E6608 /* BankCity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B015F8EDD74FCEC134B7A9CE /* BankCity.swift */; };
+		71EB1EBF3599AE9DF29D7CFE /* BankCityHero.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5D058324A146B22ADD8543 /* BankCityHero.swift */; };
+		5DBBC3269063089034BE93CF /* BankStoreBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D411073AE3EAB339E6544CD4 /* BankStoreBadge.swift */; };
+		07F7BFB1D3E44D694BFBE00A /* BankProductDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB199A5CF47AA70F640FBA3 /* BankProductDetail.swift */; };
+		75629A9CA9FE745816AFEED9 /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D9E3AB66AD6E3AF9BF21B4 /* ChatViewModel.swift */; };
+		C0E8E8F4008F3DE67F363342 /* BankChatHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE07D37ED3D9B9FCBDBA6BFA /* BankChatHeader.swift */; };
+		72C134951E81F25F8971450C /* BankMessageComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A93D1E59B9201718BAFC45 /* BankMessageComposer.swift */; };
+		93F8AA0D6424BFAE04430B04 /* ShowcaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F909FEC02947D1768D41FB76 /* ShowcaseViewModel.swift */; };
+		7F35DC1F4A29AE9E78E2109C /* BankShowcaseHero.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B25E76719E86DA21177511 /* BankShowcaseHero.swift */; };
+		B469B0CCA6118FDA91BEE57D /* BankShowcase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAA23025D64C825DF3260EA /* BankShowcase.swift */; };
+		33B5B145A3F05309AA6E6DDE /* BankCashbackBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2758A5DE48A297442164211A /* BankCashbackBadge.swift */; };
+		13EBD56D80616432A2BF9F9F /* BankChatBubble.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F64FC1EF00ADAA5148C7118 /* BankChatBubble.swift */; };
+		B327B1502AF45848020EACCE /* BankChatHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE07D37ED3D9B9FCBDBA6BFA /* BankChatHeader.swift */; };
+		F7E8F405611022B09F64F38E /* BankChatMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F929711B7E9FDC4B3F64CF0 /* BankChatMessage.swift */; };
+		65746C478C66E26BCF857A04 /* BankChip.swift in Sources */ = {isa = PBXBuildFile; fileRef = 47D7B156474A46147732CAB1 /* BankChip.swift */; };
+		4D8CF1FBB5507C1DB4DCD51A /* BankCity.swift in Sources */ = {isa = PBXBuildFile; fileRef = B015F8EDD74FCEC134B7A9CE /* BankCity.swift */; };
+		704DF00E947A4D2BE4725F73 /* BankCityHero.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE5D058324A146B22ADD8543 /* BankCityHero.swift */; };
+		F4550A781E280F504D857524 /* BankContact.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0977B2AD4ED0249E5D3E5ADF /* BankContact.swift */; };
+		0DDA4DAE02A2710456D079D6 /* BankContactAvatar.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED42B5F1CB24DCF751EF4ECC /* BankContactAvatar.swift */; };
+		6723444A1F0A340950E5EB03 /* BankFeatureCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB1A4A99F7BD3C04169C382 /* BankFeatureCard.swift */; };
+		8C7A874BE09BA5229488E962 /* BankIconLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3782CF084F27D7C6B4FAE843 /* BankIconLabel.swift */; };
+		A90DE0997BCB4C5A4A3EC98D /* BankIllustration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 61BEC7B056C13237BF69FD03 /* BankIllustration.swift */; };
+		46307C9C4EFC8F4BEAF6C686 /* BankMessageComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67A93D1E59B9201718BAFC45 /* BankMessageComposer.swift */; };
+		2778D6AC22C4F264DFA34847 /* BankPhoneTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90854BFE0C66C96C30F7C90A /* BankPhoneTransfer.swift */; };
+		09C4609FFC12CB7A890C2AC2 /* BankPrimaryButtonStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF0C18634EBBC67972BD75D8 /* BankPrimaryButtonStyle.swift */; };
+		64D155ACB76A1FF2E000AAA3 /* BankProduct.swift in Sources */ = {isa = PBXBuildFile; fileRef = 738E86986D7801B8BE0B16F9 /* BankProduct.swift */; };
+		FE915F4E912554F4B09F8944 /* BankProductCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86B6AE6587522A7C6B5D2D9B /* BankProductCard.swift */; };
+		09A272F6C3705ED35F6B4AB7 /* BankProductDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEB199A5CF47AA70F640FBA3 /* BankProductDetail.swift */; };
+		B6033112142E7C22E744BBF9 /* BankScrollScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6F4BC05BDD0C82916F4541 /* BankScrollScreen.swift */; };
+		D40B333C7A9B20F77B4BD13B /* BankSearchField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7657138A3E2B731E03D65A1A /* BankSearchField.swift */; };
+		44DC17A085925539E1F8C713 /* BankSectionHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85DCF09D8B30AF2FDAD2C1D5 /* BankSectionHeader.swift */; };
+		3158A04703792A4A4CE051B4 /* BankService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F501A9B75EC2E70DD0C834CC /* BankService.swift */; };
+		86846BCE95C5DD4CE99908BF /* BankServiceCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A60F9EA2D20FF7F094A0B3 /* BankServiceCatalog.swift */; };
+		2FC85449E8494E3680720EA0 /* BankServiceScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12A753D1E4528DDE94CAF672 /* BankServiceScreen.swift */; };
+		9037E78ED42E55DF095A5BCF /* BankShortcut.swift in Sources */ = {isa = PBXBuildFile; fileRef = C688EA6291569E8845176660 /* BankShortcut.swift */; };
+		D6868DED82D8D72DAEEAEF1D /* BankShowcase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FAA23025D64C825DF3260EA /* BankShowcase.swift */; };
+		0B9336125B9FD182C85EA50D /* BankShowcaseHero.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1B25E76719E86DA21177511 /* BankShowcaseHero.swift */; };
+		84B64EAE958429ACBB638A81 /* BankStoreBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = D411073AE3EAB339E6544CD4 /* BankStoreBadge.swift */; };
+		FD733DC1EDEF3F0CCA4B50ED /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64D9E3AB66AD6E3AF9BF21B4 /* ChatViewModel.swift */; };
+		AA5BE94373467A7B3813F79A /* CityViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F177B9F7A95C4E0AC1210B89 /* CityViewModel.swift */; };
+		0318C4CAD8C6149DA92AB5E8 /* PaymentsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7F0D6C18987BAB61FED6056 /* PaymentsViewModel.swift */; };
+		B8C2E9520D46B3E487C9ADF3 /* ShowcaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F909FEC02947D1768D41FB76 /* ShowcaseViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -1628,6 +1692,38 @@
 		FE61861B6A3CB1B64154981C /* BankDeposit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDeposit.swift; sourceTree = "<group>"; };
 		FF1F51ED51376381A36777D6 /* SUIBootcampTextEditorBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTextEditorBootcamp.swift; sourceTree = "<group>"; };
 		FF6CD24A85D36E4C647F1240 /* SUIBootcampModelBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampModelBootcamp.swift; sourceTree = "<group>"; };
+		F501A9B75EC2E70DD0C834CC /* BankService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankService.swift; sourceTree = "<group>"; };
+		0977B2AD4ED0249E5D3E5ADF /* BankContact.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankContact.swift; sourceTree = "<group>"; };
+		738E86986D7801B8BE0B16F9 /* BankProduct.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankProduct.swift; sourceTree = "<group>"; };
+		4F929711B7E9FDC4B3F64CF0 /* BankChatMessage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankChatMessage.swift; sourceTree = "<group>"; };
+		1F6F4BC05BDD0C82916F4541 /* BankScrollScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankScrollScreen.swift; sourceTree = "<group>"; };
+		85DCF09D8B30AF2FDAD2C1D5 /* BankSectionHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankSectionHeader.swift; sourceTree = "<group>"; };
+		7657138A3E2B731E03D65A1A /* BankSearchField.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankSearchField.swift; sourceTree = "<group>"; };
+		C688EA6291569E8845176660 /* BankShortcut.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankShortcut.swift; sourceTree = "<group>"; };
+		47D7B156474A46147732CAB1 /* BankChip.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankChip.swift; sourceTree = "<group>"; };
+		ED42B5F1CB24DCF751EF4ECC /* BankContactAvatar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankContactAvatar.swift; sourceTree = "<group>"; };
+		2758A5DE48A297442164211A /* BankCashbackBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCashbackBadge.swift; sourceTree = "<group>"; };
+		61BEC7B056C13237BF69FD03 /* BankIllustration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankIllustration.swift; sourceTree = "<group>"; };
+		4AB1A4A99F7BD3C04169C382 /* BankFeatureCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankFeatureCard.swift; sourceTree = "<group>"; };
+		3782CF084F27D7C6B4FAE843 /* BankIconLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankIconLabel.swift; sourceTree = "<group>"; };
+		86B6AE6587522A7C6B5D2D9B /* BankProductCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankProductCard.swift; sourceTree = "<group>"; };
+		FF0C18634EBBC67972BD75D8 /* BankPrimaryButtonStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankPrimaryButtonStyle.swift; sourceTree = "<group>"; };
+		12A753D1E4528DDE94CAF672 /* BankServiceScreen.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankServiceScreen.swift; sourceTree = "<group>"; };
+		82A60F9EA2D20FF7F094A0B3 /* BankServiceCatalog.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankServiceCatalog.swift; sourceTree = "<group>"; };
+		7F64FC1EF00ADAA5148C7118 /* BankChatBubble.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankChatBubble.swift; sourceTree = "<group>"; };
+		C7F0D6C18987BAB61FED6056 /* PaymentsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PaymentsViewModel.swift; sourceTree = "<group>"; };
+		90854BFE0C66C96C30F7C90A /* BankPhoneTransfer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankPhoneTransfer.swift; sourceTree = "<group>"; };
+		F177B9F7A95C4E0AC1210B89 /* CityViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CityViewModel.swift; sourceTree = "<group>"; };
+		B015F8EDD74FCEC134B7A9CE /* BankCity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCity.swift; sourceTree = "<group>"; };
+		AE5D058324A146B22ADD8543 /* BankCityHero.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCityHero.swift; sourceTree = "<group>"; };
+		D411073AE3EAB339E6544CD4 /* BankStoreBadge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankStoreBadge.swift; sourceTree = "<group>"; };
+		CEB199A5CF47AA70F640FBA3 /* BankProductDetail.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankProductDetail.swift; sourceTree = "<group>"; };
+		64D9E3AB66AD6E3AF9BF21B4 /* ChatViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		AE07D37ED3D9B9FCBDBA6BFA /* BankChatHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankChatHeader.swift; sourceTree = "<group>"; };
+		67A93D1E59B9201718BAFC45 /* BankMessageComposer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankMessageComposer.swift; sourceTree = "<group>"; };
+		F909FEC02947D1768D41FB76 /* ShowcaseViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShowcaseViewModel.swift; sourceTree = "<group>"; };
+		C1B25E76719E86DA21177511 /* BankShowcaseHero.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankShowcaseHero.swift; sourceTree = "<group>"; };
+		1FAA23025D64C825DF3260EA /* BankShowcase.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankShowcase.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -2216,7 +2312,11 @@
 			children = (
 				926E7B28A71CF2CE45C0E4E4 /* BankAccount.swift */,
 				BAFDC29A8C1B6A0A6DF0A9D9 /* BankEntry.swift */,
-			);
+							F501A9B75EC2E70DD0C834CC /* BankService.swift */,
+				0977B2AD4ED0249E5D3E5ADF /* BankContact.swift */,
+				738E86986D7801B8BE0B16F9 /* BankProduct.swift */,
+				4F929711B7E9FDC4B3F64CF0 /* BankChatMessage.swift */,
+);
 			name = Model;
 			path = Model;
 			sourceTree = "<group>";
@@ -2385,7 +2485,22 @@
 				B378CF60666F533AAA48C35A /* BankProfile.swift */,
 				633CC3CD6458830861523F48 /* BankStory.swift */,
 				637D800D047CBDB10AB449AC /* BankPartnerMarks.swift */,
-			);
+							1F6F4BC05BDD0C82916F4541 /* BankScrollScreen.swift */,
+				85DCF09D8B30AF2FDAD2C1D5 /* BankSectionHeader.swift */,
+				7657138A3E2B731E03D65A1A /* BankSearchField.swift */,
+				C688EA6291569E8845176660 /* BankShortcut.swift */,
+				47D7B156474A46147732CAB1 /* BankChip.swift */,
+				ED42B5F1CB24DCF751EF4ECC /* BankContactAvatar.swift */,
+				2758A5DE48A297442164211A /* BankCashbackBadge.swift */,
+				61BEC7B056C13237BF69FD03 /* BankIllustration.swift */,
+				4AB1A4A99F7BD3C04169C382 /* BankFeatureCard.swift */,
+				3782CF084F27D7C6B4FAE843 /* BankIconLabel.swift */,
+				86B6AE6587522A7C6B5D2D9B /* BankProductCard.swift */,
+				FF0C18634EBBC67972BD75D8 /* BankPrimaryButtonStyle.swift */,
+				12A753D1E4528DDE94CAF672 /* BankServiceScreen.swift */,
+				82A60F9EA2D20FF7F094A0B3 /* BankServiceCatalog.swift */,
+				7F64FC1EF00ADAA5148C7118 /* BankChatBubble.swift */,
+);
 			name = DesignSystem;
 			path = DesignSystem;
 			sourceTree = "<group>";
@@ -2454,7 +2569,6 @@
 			isa = PBXGroup;
 			children = (
 				45E31691763C84F42A3D55C1 /* BankActions.swift */,
-				BA923C02655143D4541C5EBF /* BankChat.swift */,
 				4235CA0E22034C569CDABAD6 /* BankExplore.swift */,
 				EB861C889E98C8EC66FE9086 /* BankHome.swift */,
 				42AC7F6450BD413278378732 /* BankOffer.swift */,
@@ -2657,7 +2771,9 @@
 				F43FF0B0CFB13DAF012F6F38 /* BankPayments.swift */,
 				F9905B13FEC0A653A4E81EC3 /* BankTerminal.swift */,
 				512469427D9AB78AF9F832BC /* BankTransfer.swift */,
-			);
+							C7F0D6C18987BAB61FED6056 /* PaymentsViewModel.swift */,
+				90854BFE0C66C96C30F7C90A /* BankPhoneTransfer.swift */,
+);
 			name = Payments;
 			path = Payments;
 			sourceTree = "<group>";
@@ -3428,7 +3544,10 @@
 				4BAF595E08A7FBAD81102B87 /* Model */,
 				7CB82FF7EA85E2DD95783CC9 /* Payments */,
 				71351AD75A31477EDC22555D /* TinkoffBankApp.swift */,
-			);
+							17ED442309CB26DF80C5221E /* City */,
+				8077731FAB2B75D9CF6F9F65 /* Chat */,
+				8292DD0F30F6C18A2F577DAB /* Showcase */,
+);
 			path = TinkoffBank;
 			sourceTree = "<group>";
 		};
@@ -6246,6 +6365,39 @@
 			path = "02 Custom ButtonStyles";
 			sourceTree = "<group>";
 		};
+		17ED442309CB26DF80C5221E /* City */ = {
+			isa = PBXGroup;
+			children = (
+							F177B9F7A95C4E0AC1210B89 /* CityViewModel.swift */,
+				B015F8EDD74FCEC134B7A9CE /* BankCity.swift */,
+				AE5D058324A146B22ADD8543 /* BankCityHero.swift */,
+				D411073AE3EAB339E6544CD4 /* BankStoreBadge.swift */,
+				CEB199A5CF47AA70F640FBA3 /* BankProductDetail.swift */,
+);
+			path = City;
+			sourceTree = "<group>";
+		};
+		8077731FAB2B75D9CF6F9F65 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				BA923C02655143D4541C5EBF /* BankChat.swift */,
+							64D9E3AB66AD6E3AF9BF21B4 /* ChatViewModel.swift */,
+				AE07D37ED3D9B9FCBDBA6BFA /* BankChatHeader.swift */,
+				67A93D1E59B9201718BAFC45 /* BankMessageComposer.swift */,
+);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		8292DD0F30F6C18A2F577DAB /* Showcase */ = {
+			isa = PBXGroup;
+			children = (
+							F909FEC02947D1768D41FB76 /* ShowcaseViewModel.swift */,
+				C1B25E76719E86DA21177511 /* BankShowcaseHero.swift */,
+				1FAA23025D64C825DF3260EA /* BankShowcase.swift */,
+);
+			path = Showcase;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -7184,7 +7336,39 @@
 				3C559FB8BDF6486F51B777B2 /* BankProfile.swift in Sources */,
 				54D0DE83516597F7719AA2D2 /* BankStory.swift in Sources */,
 				8607D54586D9137E9CE1D93D /* BankPartnerMarks.swift in Sources */,
-			);
+							33B5B145A3F05309AA6E6DDE /* BankCashbackBadge.swift in Sources */,
+				13EBD56D80616432A2BF9F9F /* BankChatBubble.swift in Sources */,
+				B327B1502AF45848020EACCE /* BankChatHeader.swift in Sources */,
+				F7E8F405611022B09F64F38E /* BankChatMessage.swift in Sources */,
+				65746C478C66E26BCF857A04 /* BankChip.swift in Sources */,
+				4D8CF1FBB5507C1DB4DCD51A /* BankCity.swift in Sources */,
+				704DF00E947A4D2BE4725F73 /* BankCityHero.swift in Sources */,
+				F4550A781E280F504D857524 /* BankContact.swift in Sources */,
+				0DDA4DAE02A2710456D079D6 /* BankContactAvatar.swift in Sources */,
+				6723444A1F0A340950E5EB03 /* BankFeatureCard.swift in Sources */,
+				8C7A874BE09BA5229488E962 /* BankIconLabel.swift in Sources */,
+				A90DE0997BCB4C5A4A3EC98D /* BankIllustration.swift in Sources */,
+				46307C9C4EFC8F4BEAF6C686 /* BankMessageComposer.swift in Sources */,
+				2778D6AC22C4F264DFA34847 /* BankPhoneTransfer.swift in Sources */,
+				09C4609FFC12CB7A890C2AC2 /* BankPrimaryButtonStyle.swift in Sources */,
+				64D155ACB76A1FF2E000AAA3 /* BankProduct.swift in Sources */,
+				FE915F4E912554F4B09F8944 /* BankProductCard.swift in Sources */,
+				09A272F6C3705ED35F6B4AB7 /* BankProductDetail.swift in Sources */,
+				B6033112142E7C22E744BBF9 /* BankScrollScreen.swift in Sources */,
+				D40B333C7A9B20F77B4BD13B /* BankSearchField.swift in Sources */,
+				44DC17A085925539E1F8C713 /* BankSectionHeader.swift in Sources */,
+				3158A04703792A4A4CE051B4 /* BankService.swift in Sources */,
+				86846BCE95C5DD4CE99908BF /* BankServiceCatalog.swift in Sources */,
+				2FC85449E8494E3680720EA0 /* BankServiceScreen.swift in Sources */,
+				9037E78ED42E55DF095A5BCF /* BankShortcut.swift in Sources */,
+				D6868DED82D8D72DAEEAEF1D /* BankShowcase.swift in Sources */,
+				0B9336125B9FD182C85EA50D /* BankShowcaseHero.swift in Sources */,
+				84B64EAE958429ACBB638A81 /* BankStoreBadge.swift in Sources */,
+				FD733DC1EDEF3F0CCA4B50ED /* ChatViewModel.swift in Sources */,
+				AA5BE94373467A7B3813F79A /* CityViewModel.swift in Sources */,
+				0318C4CAD8C6149DA92AB5E8 /* PaymentsViewModel.swift in Sources */,
+				B8C2E9520D46B3E487C9ADF3 /* ShowcaseViewModel.swift in Sources */,
+);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		E7A12675D87294E8611480AC /* Sources */ = {
@@ -7221,6 +7405,38 @@
 				4E5BBF3B2D09215B29779965 /* BankProfile.swift in Sources */,
 				33F80302BEB5B358C74477E5 /* BankStory.swift in Sources */,
 				E76E0DD840E1E874D44887B5 /* BankPartnerMarks.swift in Sources */,
+							47086DF40D0967E9CD03A78F /* BankService.swift in Sources */,
+				87FF3A7BB85C6CA9C49B1352 /* BankContact.swift in Sources */,
+				D0DB8863930DC0AF042EEA46 /* BankProduct.swift in Sources */,
+				CBA35AAED64C8214E886D2A7 /* BankChatMessage.swift in Sources */,
+				CBF5019B677B3D4A692C7864 /* BankScrollScreen.swift in Sources */,
+				BC455EA78DF7FCDC9614C9B1 /* BankSectionHeader.swift in Sources */,
+				C6CC8E512FBB649A7B015796 /* BankSearchField.swift in Sources */,
+				AD6EB29E4A5ECA2A37D15577 /* BankShortcut.swift in Sources */,
+				110C67202FCEFB94425413FC /* BankChip.swift in Sources */,
+				E1E9808293C7779B5D631E44 /* BankContactAvatar.swift in Sources */,
+				C093181532980C36DF934E2B /* BankCashbackBadge.swift in Sources */,
+				37E9BB9A88FEF8689BDA6426 /* BankIllustration.swift in Sources */,
+				71C063015EFAEDEC1A1A36CB /* BankFeatureCard.swift in Sources */,
+				0D0AC441794203EC78A004EB /* BankIconLabel.swift in Sources */,
+				79F395366894389ED4A2A173 /* BankProductCard.swift in Sources */,
+				8B4FF7F4DE438F00062E14B1 /* BankPrimaryButtonStyle.swift in Sources */,
+				676528CAF6208C0CC21F515C /* BankServiceScreen.swift in Sources */,
+				BC8CB743BCA1424E38123ECD /* BankServiceCatalog.swift in Sources */,
+				83352854B745E22B5DAD045C /* BankChatBubble.swift in Sources */,
+				8761E61215E99E87863BBEDA /* PaymentsViewModel.swift in Sources */,
+				06E035F5C01FCAEC3A490FC9 /* BankPhoneTransfer.swift in Sources */,
+				06C70E1072189CC108F5844E /* CityViewModel.swift in Sources */,
+				2F32EC66794D23A3768E6608 /* BankCity.swift in Sources */,
+				71EB1EBF3599AE9DF29D7CFE /* BankCityHero.swift in Sources */,
+				5DBBC3269063089034BE93CF /* BankStoreBadge.swift in Sources */,
+				07F7BFB1D3E44D694BFBE00A /* BankProductDetail.swift in Sources */,
+				75629A9CA9FE745816AFEED9 /* ChatViewModel.swift in Sources */,
+				C0E8E8F4008F3DE67F363342 /* BankChatHeader.swift in Sources */,
+				72C134951E81F25F8971450C /* BankMessageComposer.swift in Sources */,
+				93F8AA0D6424BFAE04430B04 /* ShowcaseViewModel.swift in Sources */,
+				7F35DC1F4A29AE9E78E2109C /* BankShowcaseHero.swift in Sources */,
+				B469B0CCA6118FDA91BEE57D /* BankShowcase.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

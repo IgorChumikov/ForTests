@@ -1,57 +1,102 @@
 import SwiftUI
 
-struct BankTransfer: View {
-  @Environment(BankViewModel.self) private var model
+/// Перевод по телефону: выбор получателя и ввод суммы.
+struct BankTransferView: View {
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
   @Environment(\.dismiss) private var dismiss
-  @FocusState private var focused: Bool
-  @State private var query = ""
-  @State private var amount = 100
-  @State private var recipient: String?
-  init(recipient: String? = nil) { _recipient = State(initialValue: recipient) }
-  let contacts = ["Себе", "Оля", "Анна", "Дмитрий", "Виктор", "Татьяна", "Мария"]
+  @FocusState private var isQueryFocused: Bool
+  @State private var model: BankTransferViewModel
+
+  // MARK: - Initialization
+
+  /// - Parameter recipient: Получатель, выбранный заранее, или `nil` для поиска.
+  init(recipient: String? = nil) {
+    _model = State(initialValue: BankTransferViewModel(recipient: recipient))
+  }
+
+  // MARK: - Body
+
   var body: some View {
     NavigationStack {
       List {
-        if let recipient {
-          Text(recipient).font(.headline)
-          Text(model.account.name + " · " + model.account.balance.rubles)
-          TextField("Сумма", value: $amount, format: .number).keyboardType(.numberPad)
-          Button("Перевести " + amount.rubles) {
-            model.move(amount: amount, source: model.selected, recipient: recipient)
-          }
-          Button("Сменить получателя") { self.recipient = nil }
+        if let recipient = model.recipient {
+          amountForm(recipient: recipient)
         } else {
-          HStack {
-            Text("+7")
-            TextField("Номер или имя", text: $query).focused($focused)
-          }
-          if query.filter(\.isNumber).count >= 10 { Button(query) { recipient = query } }
-          ForEach(contacts.indices, id: \.self) { index in
-            let phone = "000 000 00 0\(index)"
-            if query.isEmpty || contacts[index].localizedCaseInsensitiveContains(query)
-              || phone.filter(\.isNumber).contains(query)
-            {
-              Button {
-                recipient = contacts[index]
-              } label: {
-                HStack {
-                  Image(systemName: "person.circle.fill").font(.largeTitle)
-                  VStack(alignment: .leading) {
-                    Text(contacts[index])
-                    Text("+7 " + phone).foregroundStyle(.secondary).font(.caption)
-                  }
-                }
-              }
-            }
-          }
+          recipientSearch
         }
-      }.listStyle(.plain).navigationTitle("Кому перевести").navigationBarTitleDisplayMode(.inline)
-        .toolbar { ToolbarItem(placement: .cancellationAction) { Button("Закрыть") { dismiss() } } }
-        .onAppear { focused = true }
+      }
+      .listStyle(.plain)
+      .navigationTitle("Кому перевести")
+      .navigationBarTitleDisplayMode(.inline)
+      .toolbar {
+        ToolbarItem(placement: .cancellationAction) {
+          Button("Закрыть") { dismiss() }
+        }
+      }
+      .onAppear { isQueryFocused = true }
+    }
+  }
+
+  // MARK: - UI Components
+
+  @ViewBuilder
+  private var recipientSearch: some View {
+    HStack(spacing: BankStyle.Spacing.small) {
+      Text("+7")
+      TextField("Номер или имя", text: $model.query)
+        .focused($isQueryFocused)
+    }
+    if model.canUseQueryAsPhone {
+      Button(model.query) { model.recipient = model.query }
+    }
+    ForEach(model.filteredContacts) { contact in
+      Button {
+        model.recipient = contact.name
+      } label: {
+        contactRow(contact)
+      }
+    }
+  }
+
+  // MARK: - Private Methods
+
+  @ViewBuilder
+  private func amountForm(recipient: String) -> some View {
+    Text(recipient)
+      .font(BankStyle.Typography.cardTitle)
+    Text(bank.selectedAccount.name + " · " + bank.selectedAccount.balance.rubles)
+    TextField("Сумма", value: $model.amount, format: .number)
+      .keyboardType(.numberPad)
+    Button("Перевести " + model.amount.rubles) {
+      bank.transfer(amount: model.amount, to: recipient)
+    }
+    Button("Сменить получателя") { model.recipient = nil }
+  }
+
+  private func contactRow(_ contact: BankContact) -> some View {
+    HStack(spacing: BankStyle.Spacing.small) {
+      Image(systemName: "person.circle.fill")
+        .font(.largeTitle)
+        .accessibilityHidden(true)
+      VStack(alignment: .leading, spacing: .zero) {
+        Text(contact.name)
+        Text("+7 " + contact.phone)
+          .foregroundStyle(.secondary)
+          .font(BankStyle.Typography.caption)
+      }
     }
   }
 }
-#Preview("Светлая") { NavigationStack { BankTransfer() }.environment(BankViewModel()) }
-#Preview("Тёмная") {
-  NavigationStack { BankTransfer() }.environment(BankViewModel()).preferredColorScheme(.dark)
+
+#Preview("Поиск") {
+  BankTransferView()
+    .environment(BankViewModel())
+}
+
+#Preview("Получатель выбран") {
+  BankTransferView(recipient: "Анна")
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

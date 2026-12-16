@@ -1,105 +1,192 @@
 import SwiftUI
 
-struct BankDetails: View {
-  @Environment(BankViewModel.self) private var model
-  var index = 0
-  @State private var confirming = false
-  var body: some View {
-    @Bindable var model = model
-    let account = model.accounts[index]
-    ScrollView {
-      VStack(spacing: 16) {
-        BankPanel(fill: .indigo) {
-          TextField("Название", text: $model.accounts[index].name).font(.headline)
-          Text(account.balance.rubles).font(.largeTitle.bold())
-          BankCarousel {
-            ForEach(account.cards, id: \.self) { digits in
-              Button {
-                model.notice = "Карта •• " + digits
-              } label: {
-                BankCard(digits: digits, color: .teal).frame(width: 70)
-              }
-            }
-            Button("Добавить", systemImage: "plus.circle.fill") { addCard() }.labelStyle(.iconOnly)
-              .font(.title)
-          }
-        }.foregroundStyle(.white)
-        BankActions(accountIndex: index)
-        BankSummary(index: index)
-        BankPanel {
-          NavigationLink("Бонусы по счёту", destination: BankRewards()).font(.headline)
-          BankCarousel {
-            ForEach(["До 30%", "Категории месяца", "Партнёры"], id: \.self) { title in
-              BankOffer(title: title, height: 120).frame(width: 135)
-            }
-          }
-        }
-        BankPanel {
-          Toggle("Автопополнение", isOn: $model.accounts[index].autoDeposit)
-          Text("Получать деньги").font(.headline)
-          BankCarousel {
-            ForEach(["Зарплата", "Пенсия", "Выплаты", "Пособия"], id: \.self) { name in
-              BankTile(title: name, icon: "banknote") {
-                model.notice = name + " · договор 0000\(index)"
-              }.frame(width: 82)
-            }
-          }
-          Picker("Куда зачислять кэшбэк", selection: $model.cashbackAccount) {
-            ForEach(model.accounts) { Text($0.name).tag($0.id) }
-          }
-          Toggle("Округление покупок", isOn: $model.accounts[index].rounding)
-          Button("Добавить карту для близких") { addCard() }
-        }
-        BankPanel {
-          Text("Лимиты на снятие").font(.headline)
-          ForEach([100000, 500000], id: \.self) { limit in
-            Label(
-              limit.rubles + (limit == 100000 ? " в других банках" : " в своих банкоматах"),
-              systemImage: "gauge.with.dots.needle.67percent")
-          }
-          Button("Все лимиты") { model.notice = "Переводы до 1 000 000 ₽ за операцию" }
-        }
-        BankPanel {
-          ShareLink(item: "Демо · Договор 0000\(index)") {
-            Label("Реквизиты · 0000\(index)", systemImage: "square.and.arrow.up")
-          }
-          HStack {
-            Button("QR-код") { model.sheet = .scan }
-            Spacer()
-            ShareLink(item: "https://example.com/demo/\(index)") { Text("Ссылка") }
-          }
-        }
-        BankPanel {
-          Text("Детали счёта").font(.headline)
-          NavigationLink("Выписка по счёту") { BankHistory(filter: index) }
-          Button("Тариф") { model.notice = "Обслуживание · 0 ₽ в месяц" }
-          Button("Заказать справку") {
-            model.notice = "Остаток на счёте · " + account.balance.rubles
-          }
-          Button("Услуги") { model.notice = "Уведомления подключены" }
-          if !account.cards.isEmpty {
-            Button(
-              account.blocked ? "Разблокировать карту" : "Заблокировать карту", role: .destructive
-            ) { confirming = true }
-          }
-        }
-      }.padding()
-    }.background(BankStyle.Colors.canvas).navigationTitle(
-      account.name + " · " + account.balance.rubles
-    ).navigationBarTitleDisplayMode(.inline)
-      .confirmationDialog("Изменить статус карты?", isPresented: $confirming) {
-        Button("Подтвердить") { model.accounts[index].blocked.toggle() }
-      }
-      .onAppear { model.selected = index }
+/// Экран счёта: карты, действия, сводка, бонусы, настройки, лимиты, реквизиты и детали.
+struct BankDetailsView: View {
+  // MARK: - Constants
+
+  private enum Constants {
+    static let cardWidth: CGFloat = 70
+    static let offerHeight: CGFloat = 120
+    static let offerWidth: CGFloat = 135
+    static let incomeTileWidth: CGFloat = 82
+    static let bonusOffers = ["До 30%", "Категории месяца", "Партнёры"]
+    static let incomeSources = ["Зарплата", "Пенсия", "Выплаты", "Пособия"]
+    static let otherBanksLimit = 100_000
+    static let ownATMLimit = 500_000
   }
-  func addCard() {
-    if let number = (1000...9999).first(where: { !model.accounts[index].cards.contains(String($0)) }
-    ) {
-      model.accounts[index].cards.append(String(number))
+
+  // MARK: - Public Properties
+
+  let accountID: Int
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+  @State private var isConfirmingCardStatus = false
+
+  private var contractNumber: String { "0000\(accountID)" }
+
+  // MARK: - Initialization
+
+  init(accountID: Int = 0) {
+    self.accountID = accountID
+  }
+
+  // MARK: - Body
+
+  var body: some View {
+    if let index = bank.accountIndex(for: accountID) {
+      content(index: index)
+    } else {
+      ContentUnavailableView("Счёт не найден", systemImage: "exclamationmark.triangle")
+    }
+  }
+
+  // MARK: - Private Methods
+
+  private func content(index: Int) -> some View {
+    @Bindable var bank = bank
+    let account = bank.accounts[index]
+    return ScrollView {
+      VStack(spacing: BankStyle.Spacing.page) {
+        headerPanel(account: account, name: $bank.accounts[index].name)
+        BankActionsView(accountID: accountID)
+        BankSummaryView(accountID: accountID)
+        bonusesPanel
+        settingsPanel(index: index)
+        limitsPanel
+        requisitesPanel
+        detailsPanel(account: account)
+      }
+      .padding()
+    }
+    .background(BankStyle.Colors.canvas)
+    .navigationTitle(account.name + " · " + account.balance.rubles)
+    .navigationBarTitleDisplayMode(.inline)
+    .confirmationDialog("Изменить статус карты?", isPresented: $isConfirmingCardStatus) {
+      Button("Подтвердить") { bank.toggleCardBlocking(accountID: accountID) }
+    }
+    .onAppear { bank.selectedAccountID = accountID }
+  }
+
+  private func headerPanel(account: BankAccount, name: Binding<String>) -> some View {
+    BankPanelView(fill: .indigo) {
+      TextField("Название", text: name)
+        .font(BankStyle.Typography.cardTitle)
+      Text(account.balance.rubles)
+        .font(.largeTitle.bold())
+      BankCarouselView {
+        ForEach(account.cards, id: \.self) { digits in
+          Button {
+            bank.alertMessage = "Карта •• " + digits
+          } label: {
+            BankCardView(digits: digits, color: .teal)
+              .frame(width: Constants.cardWidth)
+          }
+        }
+        Button("Добавить", systemImage: "plus.circle.fill") {
+          bank.addCard(toAccountID: accountID)
+        }
+        .labelStyle(.iconOnly)
+        .font(.title)
+      }
+    }
+    .foregroundStyle(.white)
+  }
+
+  private var bonusesPanel: some View {
+    BankPanelView {
+      NavigationLink("Бонусы по счёту", destination: BankRewardsView())
+        .font(BankStyle.Typography.cardTitle)
+      BankCarouselView {
+        ForEach(Constants.bonusOffers, id: \.self) { title in
+          BankOfferView(title: title, height: Constants.offerHeight)
+            .frame(width: Constants.offerWidth)
+        }
+      }
+    }
+  }
+
+  private func settingsPanel(index: Int) -> some View {
+    @Bindable var bank = bank
+    return BankPanelView {
+      Toggle("Автопополнение", isOn: $bank.accounts[index].isAutoDepositEnabled)
+      Text("Получать деньги")
+        .font(BankStyle.Typography.cardTitle)
+      BankCarouselView {
+        ForEach(Constants.incomeSources, id: \.self) { name in
+          BankTileView(title: name, icon: "banknote") {
+            bank.alertMessage = name + " · договор " + contractNumber
+          }
+          .frame(width: Constants.incomeTileWidth)
+        }
+      }
+      Picker("Куда зачислять кэшбэк", selection: $bank.cashbackAccountID) {
+        ForEach(bank.accounts) { Text($0.name).tag($0.id) }
+      }
+      Toggle("Округление покупок", isOn: $bank.accounts[index].isRoundingEnabled)
+      Button("Добавить карту для близких") { bank.addCard(toAccountID: accountID) }
+    }
+  }
+
+  private var limitsPanel: some View {
+    BankPanelView {
+      Text("Лимиты на снятие")
+        .font(BankStyle.Typography.cardTitle)
+      Label(
+        Constants.otherBanksLimit.rubles + " в других банках",
+        systemImage: "gauge.with.dots.needle.67percent"
+      )
+      Label(
+        Constants.ownATMLimit.rubles + " в своих банкоматах",
+        systemImage: "gauge.with.dots.needle.67percent"
+      )
+      Button("Все лимиты") { bank.alertMessage = "Переводы до 1 000 000 ₽ за операцию" }
+    }
+  }
+
+  private var requisitesPanel: some View {
+    BankPanelView {
+      ShareLink(item: "Демо · Договор " + contractNumber) {
+        Label("Реквизиты · " + contractNumber, systemImage: "square.and.arrow.up")
+      }
+      HStack(spacing: BankStyle.Spacing.small) {
+        Button("QR-код") { bank.presentedSheet = .scan }
+        Spacer(minLength: .zero)
+        ShareLink(item: "https://example.com/demo/\(accountID)") { Text("Ссылка") }
+      }
+    }
+  }
+
+  private func detailsPanel(account: BankAccount) -> some View {
+    BankPanelView {
+      Text("Детали счёта")
+        .font(BankStyle.Typography.cardTitle)
+      NavigationLink("Выписка по счёту") { BankHistoryView(accountID: accountID) }
+      Button("Тариф") { bank.alertMessage = "Обслуживание · 0 ₽ в месяц" }
+      Button("Заказать справку") {
+        bank.alertMessage = "Остаток на счёте · " + account.balance.rubles
+      }
+      Button("Услуги") { bank.alertMessage = "Уведомления подключены" }
+      if !account.cards.isEmpty {
+        Button(
+          account.isBlocked ? "Разблокировать карту" : "Заблокировать карту",
+          role: .destructive
+        ) {
+          isConfirmingCardStatus = true
+        }
+      }
     }
   }
 }
-#Preview("Светлая") { NavigationStack { BankDetails() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankDetailsView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankDetails() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankDetailsView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

@@ -1,45 +1,70 @@
 import SwiftUI
 
-struct BankRoot: View {
-  @State private var model = BankViewModel()
+/// Корневой экран: таб-бар из пяти вкладок, общие модальные листы и демо-алерты.
+struct BankRootView: View {
+  // MARK: - Constants
+
+  private enum Constants {
+    static let locale = Locale(identifier: "ru_RU")
+  }
+
+  // MARK: - Private Properties
+
+  @State private var bank = BankViewModel()
+
+  // MARK: - Body
+
   var body: some View {
     TabView {
-      SwiftUI.Tab("Главная", systemImage: "shield.lefthalf.filled") { NavigationStack { BankHome() } }
-      SwiftUI.Tab("Платежи", systemImage: "circle.hexagongrid.fill") { NavigationStack { BankPayments() } }
-      SwiftUI.Tab("Город", systemImage: "diamond.fill") { NavigationStack { BankCity() } }
-      SwiftUI.Tab("Чат", systemImage: "bubble.left.fill") { NavigationStack { BankChat() } }.badge(
-        model.unread)
+      SwiftUI.Tab("Главная", systemImage: "shield.lefthalf.filled") {
+        NavigationStack { BankHomeView() }
+      }
+      SwiftUI.Tab("Платежи", systemImage: "circle.hexagongrid.fill") {
+        NavigationStack { BankPaymentsView() }
+      }
+      SwiftUI.Tab("Город", systemImage: "diamond.fill") {
+        NavigationStack { BankCityView() }
+      }
+      SwiftUI.Tab("Чат", systemImage: "bubble.left.fill") {
+        NavigationStack { BankChatView() }
+      }
+      .badge(bank.unreadMessageCount)
       SwiftUI.Tab("Витрина", systemImage: "square.grid.2x2.fill") {
-        NavigationStack { BankShowcase() }
+        NavigationStack { BankShowcaseView() }
       }
     }
-    .sheet(item: $model.sheet, onDismiss: { model.transferRecipient = nil }) { sheet in
-      Group {
-        switch sheet {
-        case .deposit:
-          BankDeposit().presentationDetents([.medium, .large]).presentationDragIndicator(.visible)
-        case .transfer: BankTransfer(recipient: model.transferRecipient)
-        case .scan: BankTerminal(scan: true)
-        case .pay: BankTerminal()
-        }
-      }
-      .alert("Демо", isPresented: noticeVisible) {
-        Button("Закрыть") { model.notice = nil }
-      } message: {
-        Text(model.notice ?? "")
-      }
+    .sheet(item: $bank.presentedSheet) { sheet in
+      sheetContent(for: sheet)
+        .bankAlert(message: $bank.alertMessage)
     }
-    .alert("Демо", isPresented: noticeVisible) {
-      Button("Закрыть") { model.notice = nil }
-    } message: {
-      Text(model.notice ?? "")
-    }
-    .environment(model).tint(BankStyle.Colors.accent)
-    .environment(\.locale, Locale(identifier: "ru_RU"))
+    .bankAlert(message: $bank.alertMessage)
+    .environment(bank)
+    .tint(BankStyle.Colors.accent)
+    .environment(\.locale, Constants.locale)
   }
-  private var noticeVisible: Binding<Bool> {
-    Binding(get: { model.notice != nil }, set: { if !$0 { model.notice = nil } })
+
+  // MARK: - Private Methods
+
+  @ViewBuilder
+  private func sheetContent(for sheet: BankSheet) -> some View {
+    switch sheet {
+    case .transfer(let recipient):
+      BankTransferView(recipient: recipient)
+    case .deposit:
+      BankDepositView()
+        .presentationDetents([.medium, .large])
+        .presentationDragIndicator(.visible)
+    case .scan:
+      BankTerminalView(mode: .scan)
+    case .pay:
+      BankTerminalView(mode: .pay)
+    }
   }
 }
-#Preview { BankRoot() }
-#Preview("Ночь") { BankRoot().preferredColorScheme(.dark) }
+
+#Preview("Светлая") { BankRootView() }
+
+#Preview("Тёмная") {
+  BankRootView()
+    .preferredColorScheme(.dark)
+}

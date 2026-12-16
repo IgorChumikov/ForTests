@@ -1,44 +1,109 @@
 import SwiftUI
 
-struct BankTerminal: View {
-  @Environment(BankViewModel.self) private var model
-  var scan = false
+/// Демо-экран оплаты телефоном или сканирования QR-кода.
+struct BankTerminalView: View {
+  enum Mode {
+    case scan
+    case pay
+  }
+
+  // MARK: - Constants
+
+  private enum Constants {
+    static let spacing: CGFloat = 24
+    static let symbolMaxWidth: CGFloat = 200
+  }
+
+  // MARK: - Public Properties
+
+  var mode = Mode.pay
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
   @Environment(\.dismiss) private var dismiss
-  @State private var hidden = true
-  @State private var light = false
-  @State private var result = false
+  @State private var isBalanceHidden = true
+  @State private var isFlashlightOn = false
+  @State private var isReadCompleted = false
+
+  private var symbol: String {
+    mode == .scan ? BankStyle.Icons.scan : "wave.3.right.circle.fill"
+  }
+
+  private var statusTitle: String {
+    switch (mode, isReadCompleted) {
+    case (.scan, true): "Тестовый QR · 150 ₽"
+    case (.scan, false): "Сканирование QR-кода"
+    case (.pay, true): "Терминал обнаружен"
+    case (.pay, false): "Поднесите телефон к терминалу"
+    }
+  }
+
+  // MARK: - Body
+
   var body: some View {
-    @Bindable var model = model
-    VStack(spacing: 24) {
-      HStack {
-        Button("Закрыть", systemImage: "xmark.circle.fill") { dismiss() }.labelStyle(.iconOnly)
-        Spacer()
-        Text("Демо").font(.caption)
+    VStack(spacing: Constants.spacing) {
+      toolbar
+      Spacer(minLength: .zero)
+      Image(systemName: symbol)
+        .resizable()
+        .scaledToFit()
+        .frame(maxWidth: Constants.symbolMaxWidth)
+        .foregroundStyle(isFlashlightOn ? .yellow : .mint)
+        .symbolEffect(.bounce, value: isReadCompleted)
+        .accessibilityHidden(true)
+      Text(statusTitle)
+        .font(.title2.bold())
+        .multilineTextAlignment(.center)
+      Button(isReadCompleted ? "Повторить" : "Симулировать считывание") {
+        isReadCompleted.toggle()
       }
-      Spacer()
-      Image(systemName: scan ? "qrcode.viewfinder" : "wave.3.right.circle.fill").resizable()
-        .scaledToFit().frame(maxWidth: 200).foregroundStyle(light ? .yellow : .mint).symbolEffect(
-          .bounce, value: result)
-      Text(
-        result
-          ? (scan ? "Тестовый QR · 150 ₽" : "Терминал обнаружен")
-          : (scan ? "Сканирование QR-кода" : "Поднесите телефон к терминалу")
-      ).font(.title2.bold()).multilineTextAlignment(.center)
-      Button(result ? "Повторить" : "Симулировать считывание") { result.toggle() }.buttonStyle(
-        .bordered)
-      Spacer()
-      if scan {
-        Toggle("Подсветка", isOn: $light)
-      } else {
-        Picker("Счёт", selection: $model.selected) {
-          ForEach(model.accounts) { item in Text(item.name).tag(item.id) }
-        }
-        Button(hidden ? "Показать баланс" : model.account.balance.rubles) { hidden.toggle() }
+      .buttonStyle(.bordered)
+      Spacer(minLength: .zero)
+      controls
+    }
+    .padding(Constants.spacing)
+    .frame(maxWidth: .infinity)
+    .background(.black)
+    .foregroundStyle(.white)
+    .tint(.mint)
+  }
+
+  // MARK: - UI Components
+
+  private var toolbar: some View {
+    HStack(spacing: BankStyle.Spacing.small) {
+      Button("Закрыть", systemImage: "xmark.circle.fill") { dismiss() }
+        .labelStyle(.iconOnly)
+      Spacer(minLength: .zero)
+      Text("Демо")
+        .font(BankStyle.Typography.caption)
+    }
+  }
+
+  @ViewBuilder
+  private var controls: some View {
+    switch mode {
+    case .scan:
+      Toggle("Подсветка", isOn: $isFlashlightOn)
+    case .pay:
+      @Bindable var bank = bank
+      Picker("Счёт", selection: $bank.selectedAccountID) {
+        ForEach(bank.accounts) { Text($0.name).tag($0.id) }
       }
-    }.padding(24).frame(maxWidth: .infinity).background(.black).foregroundStyle(.white).tint(.mint)
+      Button(isBalanceHidden ? "Показать баланс" : bank.selectedAccount.balance.rubles) {
+        isBalanceHidden.toggle()
+      }
+    }
   }
 }
-#Preview("Светлая") { NavigationStack { BankTerminal() }.environment(BankViewModel()) }
-#Preview("Тёмная") {
-  NavigationStack { BankTerminal() }.environment(BankViewModel()).preferredColorScheme(.dark)
+
+#Preview("Оплата") {
+  BankTerminalView()
+    .environment(BankViewModel())
+}
+
+#Preview("Сканирование") {
+  BankTerminalView(mode: .scan)
+    .environment(BankViewModel())
 }

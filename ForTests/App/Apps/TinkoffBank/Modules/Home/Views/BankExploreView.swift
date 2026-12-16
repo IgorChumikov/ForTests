@@ -1,51 +1,101 @@
 import SwiftUI
 
-struct BankExplore: View {
-  @Environment(BankViewModel.self) private var model
-  var shop = false
-  @State private var category = "Все"
-  var body: some View {
+/// Подборка путешествий или покупок: баннер, категории и карусель предложений.
+struct BankExploreView: View {
+  // MARK: - Constants
 
-    VStack(alignment: .leading, spacing: 16) {
-      BankOffer(
-        title: shop ? "Зимние скидки" : "До 10% за путешествия",
-        icon: shop ? "bag.fill" : "airplane", color: shop ? .purple : .cyan, height: 208)
-      if shop {
-        BankCarousel {
-          ForEach(["Все", "Техника", "Красота", "Дом", "Одежда"], id: \.self) { name in
-            Button(name) { category = name }.buttonStyle(.bordered).tint(
-              category == name ? .indigo : .secondary)
-          }
-        }
-      }
-      Text(shop ? "Популярные товары" : "Популярные маршруты").font(BankStyle.Typography.heading)
-      BankCarousel {
-        ForEach(
-          shop ? products : ["Поезд в Петербург · 776 ₽", "Туры на поезде", "Казань · 1 800 ₽"],
-          id: \.self
-        ) { name in
-          BankOffer(
-            title: name, icon: shop ? "bag" : "tram.fill", color: shop ? .pink : .blue,
-            height: 210
-          ).frame(width: 180)
-        }
-      }
-      if !model.favorites.isEmpty {
-        Text("Избранное").font(.headline)
-        ForEach(model.favorites.sorted(), id: \.self) { title in
-          Button(title) { model.favorites.remove(title) }
-        }
-      }
-    }.padding(.horizontal, 16)
-
+  private enum Constants {
+    static let bannerHeight: CGFloat = 208
+    static let itemHeight: CGFloat = 210
+    static let itemWidth: CGFloat = 180
+    static let allCategoriesTitle = "Все"
   }
-  var products: [String] {
-    ["Техника · Консоль", "Красота · Крем", "Дом · Лампа", "Одежда · Свитер"].filter {
-      category == "Все" || $0.hasPrefix(category)
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+  @State private var model: ExploreViewModel
+
+  // MARK: - Initialization
+
+  init(kind: ExploreViewModel.Kind = .travel) {
+    _model = State(initialValue: ExploreViewModel(kind: kind))
+  }
+
+  // MARK: - Body
+
+  var body: some View {
+    VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
+      BankOfferView(
+        title: model.bannerTitle,
+        icon: model.bannerIcon,
+        color: model.bannerColor,
+        height: Constants.bannerHeight
+      )
+      if model.kind == .shopping {
+        categoryPicker
+      }
+      Text(model.sectionTitle)
+        .font(BankStyle.Typography.heading)
+      items
+      if !bank.favorites.isEmpty {
+        favorites
+      }
+    }
+    .padding(.horizontal, BankStyle.Spacing.page)
+  }
+
+  // MARK: - UI Components
+
+  private var categoryPicker: some View {
+    BankCarouselView {
+      categoryButton(title: Constants.allCategoriesTitle, category: nil)
+      ForEach(model.categories, id: \.self) { category in
+        categoryButton(title: category, category: category)
+      }
     }
   }
+
+  private var items: some View {
+    BankCarouselView {
+      ForEach(model.items, id: \.self) { title in
+        BankOfferView(
+          title: title,
+          icon: model.itemIcon,
+          color: model.itemColor,
+          height: Constants.itemHeight
+        )
+        .frame(width: Constants.itemWidth)
+      }
+    }
+  }
+
+  private var favorites: some View {
+    VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
+      Text("Избранное")
+        .font(BankStyle.Typography.cardTitle)
+      ForEach(bank.favorites.sorted(), id: \.self) { title in
+        Button(title) { bank.toggleFavorite(title) }
+      }
+    }
+  }
+
+  // MARK: - Private Methods
+
+  private func categoryButton(title: String, category: String?) -> some View {
+    Button(title) { model.selectedCategory = category }
+      .buttonStyle(.bordered)
+      .tint(model.selectedCategory == category ? .indigo : .secondary)
+  }
 }
-#Preview("Светлая") { NavigationStack { BankExplore() }.environment(BankViewModel()) }
-#Preview("Тёмная") {
-  NavigationStack { BankExplore() }.environment(BankViewModel()).preferredColorScheme(.dark)
+
+#Preview("Светлая") {
+  NavigationStack { BankExploreView() }
+    .environment(BankViewModel())
+}
+
+#Preview("Покупки") {
+  NavigationStack { BankExploreView(kind: .shopping) }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

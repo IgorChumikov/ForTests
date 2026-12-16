@@ -1,25 +1,26 @@
 import SwiftUI
 
 /// Вкладка «Платежи».
-struct BankPayments: View {
+struct BankPaymentsView: View {
+  // MARK: - Private Properties
+
   @Environment(BankViewModel.self) private var bank
-  @State private var model = PaymentsViewModel()
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
+  @State private var model = PaymentsViewModel()
+
+  // MARK: - Body
+
   var body: some View {
-    BankScrollScreen {
+    BankCollapsingScrollView {
       VStack(spacing: BankStyle.Spacing.page) {
         header
-        BankSearchField(text: $model.query)
+        BankSearchFieldView(text: $model.query)
         if model.query.isEmpty {
           favorites
-          HStack(spacing: BankStyle.Spacing.small + 2) {
-            ForEach(model.quickLinks) { service in
-              BankServiceLink(service: service) { BankChip(title: service.title, icon: service.icon) }
-            }
-          }
-          BankPhoneTransfer(contacts: model.contacts)
+          quickLinks
+          BankPhoneTransferView(contacts: model.contacts)
           ForEach(model.sections) { section in
-            BankServiceRow(section: section)
+            BankServiceRowView(section: section)
           }
         } else {
           searchResults
@@ -28,72 +29,85 @@ struct BankPayments: View {
       .padding(.horizontal, BankStyle.Spacing.page)
       .padding(.bottom, BankStyle.Spacing.page)
     } bar: {
-      BankNavigationBar(title: "Платежи") { scanButton(compact: true) }
+      BankNavigationBarView(title: "Платежи") {
+        compactScanButton
+      }
     }
     .bankServiceDestinations()
   }
 
+  // MARK: - UI Components
+
   private var header: some View {
-    HStack {
-      Text("Платежи").font(BankStyle.Typography.pageTitle).accessibilityAddTraits(.isHeader)
-      Spacer()
-      scanButton(compact: false)
-    }.padding(.top, BankStyle.Spacing.headerTop)
+    HStack(spacing: BankStyle.Spacing.small) {
+      Text("Платежи")
+        .font(BankStyle.Typography.pageTitle)
+        .accessibilityAddTraits(.isHeader)
+      Spacer(minLength: BankStyle.Spacing.small)
+      scanButton
+    }
+    .padding(.top, BankStyle.Spacing.headerTop)
   }
 
-  @ViewBuilder private func scanButton(compact: Bool) -> some View {
-    if compact {
-      Button("Сканировать", systemImage: BankStyle.Icons.scan) { bank.sheet = .scan }
-        .labelStyle(.iconOnly).font(.title3).foregroundStyle(BankStyle.Colors.accent)
-    } else {
-      Button("Сканировать", systemImage: BankStyle.Icons.scan) { bank.sheet = .scan }
-        .font(BankStyle.Typography.label.weight(.semibold)).foregroundStyle(.white)
-        .padding(.horizontal, BankStyle.Spacing.medium)
-        .frame(minHeight: BankStyle.Size.compactButton)
-        .background(BankStyle.Colors.accent, in: .capsule)
-    }
+  private var scanButton: some View {
+    Button("Сканировать", systemImage: BankStyle.Icons.scan) { bank.presentedSheet = .scan }
+      .font(BankStyle.Typography.label.weight(.semibold))
+      .foregroundStyle(.white)
+      .padding(.horizontal, BankStyle.Spacing.medium)
+      .frame(minHeight: BankStyle.Size.compactButton)
+      .background(BankStyle.Colors.accent, in: .capsule)
+  }
+
+  private var compactScanButton: some View {
+    Button("Сканировать", systemImage: BankStyle.Icons.scan) { bank.presentedSheet = .scan }
+      .labelStyle(.iconOnly)
+      .font(.title3)
+      .foregroundStyle(BankStyle.Colors.accent)
   }
 
   private var favorites: some View {
-    BankPanel {
-      BankSectionHeader(title: "Избранное") {
+    BankPanelView {
+      BankSectionHeaderView(title: "Избранное") {
         NavigationLink("Все") {
-          BankServiceCatalog(title: "Избранное", services: model.favorites)
+          BankServiceCatalogView(title: "Избранное", services: model.favorites)
         }
       }
-      BankCarousel(spacing: BankStyle.Spacing.small) {
+      BankCarouselView(spacing: BankStyle.Spacing.small) {
         ForEach(model.favorites) { service in
-          BankServiceLink(service: service) {
-            BankShortcut(
-              title: service.title, icon: service.icon, tint: service.tint,
-              fill: model.isSuggested(service) ? BankStyle.Colors.infoPale : BankStyle.Colors.canvas,
-              removeAction: model.isSuggested(service)
-                ? {
-                  withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
-                    model.removeFavorite(service)
-                  }
-                } : nil)
+          BankServiceLinkView(service: service) {
+            favoriteShortcut(for: service)
           }
           .transition(.scale.combined(with: .opacity))
         }
       }
-      .padding(.horizontal, -BankStyle.Spacing.inset)
-      .contentMargins(.horizontal, BankStyle.Spacing.inset, for: .scrollContent)
+      .bankBleed(BankStyle.Spacing.inset)
+    }
+  }
+
+  private var quickLinks: some View {
+    HStack(spacing: BankStyle.Spacing.regular) {
+      ForEach(model.quickLinks) { service in
+        BankServiceLinkView(service: service) {
+          BankChipView(title: service.title, icon: service.icon)
+        }
+      }
     }
   }
 
   private var searchResults: some View {
-    BankPanel {
+    BankPanelView {
       if model.searchResults.isEmpty {
         ContentUnavailableView.search(text: model.query)
       } else {
         ForEach(model.searchResults) { service in
-          BankServiceLink(service: service) {
+          BankServiceLinkView(service: service) {
             Label {
-              Text(service.title).font(BankStyle.Typography.body)
+              Text(service.title)
+                .font(BankStyle.Typography.body)
                 .frame(maxWidth: .infinity, alignment: .leading)
             } icon: {
-              Image(systemName: service.icon).foregroundStyle(service.tint)
+              Image(systemName: service.icon)
+                .foregroundStyle(service.tint)
             }
             .contentShape(.rect)
           }
@@ -101,34 +115,34 @@ struct BankPayments: View {
       }
     }
   }
-}
 
-/// Панель секции сервисов с горизонтальной прокруткой плиток.
-struct BankServiceRow: View {
-  let section: BankServiceSection
-  var body: some View {
-    BankPanel {
-      BankSectionHeader(title: section.title) {
-        if section.showsAll {
-          NavigationLink("Все") {
-            BankServiceCatalog(title: section.title, services: section.services)
-          }
-        }
-      }
-      BankCarousel(spacing: BankStyle.Spacing.small) {
-        ForEach(section.services) { service in
-          BankServiceLink(service: service) {
-            BankShortcut(title: service.title, icon: service.icon, tint: service.tint)
-          }
-        }
-      }
-      .padding(.horizontal, -BankStyle.Spacing.inset)
-      .contentMargins(.horizontal, BankStyle.Spacing.inset, for: .scrollContent)
+  // MARK: - Private Methods
+
+  private func favoriteShortcut(for service: BankService) -> some View {
+    let isSuggested = model.isSuggested(service)
+    return BankShortcutView(
+      title: service.title,
+      icon: service.icon,
+      tint: service.tint,
+      fill: isSuggested ? BankStyle.Colors.infoPale : BankStyle.Colors.canvas,
+      removeAction: isSuggested ? { removeFavorite(service) } : nil
+    )
+  }
+
+  private func removeFavorite(_ service: BankService) {
+    withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
+      model.removeFavorite(service)
     }
   }
 }
 
-#Preview("Светлая") { NavigationStack { BankPayments() }.environment(BankViewModel()) }
+#Preview("Светлая") {
+  NavigationStack { BankPaymentsView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankPayments() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankPaymentsView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

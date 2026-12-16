@@ -1,48 +1,100 @@
 import SwiftUI
 
-struct BankRewards: View {
-  @Environment(BankViewModel.self) private var model
-  @State private var query = ""
-  @State private var category = "Все"
-  @State private var claimed = false
+/// Экран «Кэшбэк и бонусы»: категории, предложения, бонус дня и приглашение друзей.
+struct BankRewardsView: View {
+  // MARK: - Constants
+
+  private enum Constants {
+    static let offerWidth: CGFloat = 145
+    static let dailyFillOpacity = 0.16
+    static let progressBeforeClaim = 0.2
+    static let progressAfterClaim = 0.4
+    static let allCategoriesTitle = "Все"
+  }
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+  @State private var model = RewardsViewModel()
+
+  // MARK: - Body
+
   var body: some View {
     ScrollView {
-      VStack(alignment: .leading, spacing: 16) {
-        BankCarousel {
-          ForEach(["Все", "Еда", "Путешествия", "Авто", "Красота"], id: \.self) { name in
-            Button(name) { category = name }.buttonStyle(.bordered).tint(
-              category == name ? .indigo : .secondary)
-          }
-        }
-        BankPanel {
-          Text("Получайте больше выгоды").font(.headline)
-          let offers = ["Еда · 5%", "Авто · 7%", "Путешествия · 10%", "Красота · 3%"].filter {
-            (category == "Все" || $0.hasPrefix(category))
-              && (query.isEmpty || $0.localizedCaseInsensitiveContains(query))
-          }
-          if offers.isEmpty { Text("Нет предложений") }
-          BankCarousel {
-            ForEach(offers, id: \.self) { name in BankOffer(title: name).frame(width: 145) }
-          }
-        }
-        BankPanel(fill: .mint.opacity(0.16)) {
-          Text("Кэшбэк дня").font(.title2.bold())
-          ProgressView(value: claimed ? 0.4 : 0.2)
-          Button(claimed ? "До завтра!" : "Получить бонус") {
-            claimed = true
-            model.accounts[model.cashbackAccount].bonus += 1
-          }.disabled(claimed)
-        }
-        BankOffer(title: "Карты и клубы", icon: "person.2.fill", color: .teal)
-        Text("Приглашайте друзей").font(.headline)
+      VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
+        categoryPicker
+        offersPanel
+        dailyBonusPanel
+        BankOfferView(title: "Карты и клубы", icon: "person.2.fill", color: .teal)
+        Text("Приглашайте друзей")
+          .font(BankStyle.Typography.cardTitle)
         ShareLink(item: "Попробуйте демо банка") {
           Label("Поделиться", systemImage: "square.and.arrow.up")
         }
-      }.padding()
-    }.navigationTitle("Кэшбэк и бонусы").searchable(text: $query)
+      }
+      .padding()
+    }
+    .navigationTitle("Кэшбэк и бонусы")
+    .searchable(text: $model.query)
+  }
+
+  // MARK: - UI Components
+
+  private var categoryPicker: some View {
+    BankCarouselView {
+      categoryButton(title: Constants.allCategoriesTitle, category: nil)
+      ForEach(model.categories, id: \.self) { category in
+        categoryButton(title: category, category: category)
+      }
+    }
+  }
+
+  private var offersPanel: some View {
+    BankPanelView {
+      Text("Получайте больше выгоды")
+        .font(BankStyle.Typography.cardTitle)
+      if model.offers.isEmpty {
+        Text("Нет предложений")
+      }
+      BankCarouselView {
+        ForEach(model.offers, id: \.self) { title in
+          BankOfferView(title: title)
+            .frame(width: Constants.offerWidth)
+        }
+      }
+    }
+  }
+
+  private var dailyBonusPanel: some View {
+    BankPanelView(fill: .mint.opacity(Constants.dailyFillOpacity)) {
+      Text("Кэшбэк дня")
+        .font(.title2.bold())
+      ProgressView(
+        value: bank.isDailyBonusClaimed ? Constants.progressAfterClaim : Constants.progressBeforeClaim
+      )
+      Button(bank.isDailyBonusClaimed ? "До завтра!" : "Получить бонус") {
+        bank.claimDailyBonus()
+      }
+      .disabled(bank.isDailyBonusClaimed)
+    }
+  }
+
+  // MARK: - Private Methods
+
+  private func categoryButton(title: String, category: String?) -> some View {
+    Button(title) { model.selectedCategory = category }
+      .buttonStyle(.bordered)
+      .tint(model.selectedCategory == category ? .indigo : .secondary)
   }
 }
-#Preview("Светлая") { NavigationStack { BankRewards() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankRewardsView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankRewards() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankRewardsView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

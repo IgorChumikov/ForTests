@@ -3,7 +3,7 @@ import SwiftUI
 /// Открывает сервис: системный лист, если он задан, иначе экран сервиса в навигационном стеке.
 ///
 /// Экран, внутри которого используется ссылка, регистрирует переход через
-/// ``SwiftUICore/View/bankServiceDestinations()``.
+/// `bankServiceDestinations()`.
 struct BankServiceLinkView<Label: View>: View {
   // MARK: - Public Properties
 
@@ -35,7 +35,7 @@ struct BankServiceLinkView<Label: View>: View {
 }
 
 extension View {
-  /// Регистрирует переходы к ``BankService`` в навигационном стеке вкладки.
+  /// Регистрирует переходы к `BankService` в навигационном стеке вкладки.
   func bankServiceDestinations() -> some View {
     navigationDestination(for: BankService.self) { service in
       BankServiceView(service: service)

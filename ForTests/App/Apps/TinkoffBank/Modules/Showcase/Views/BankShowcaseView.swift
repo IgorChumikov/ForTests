@@ -1,35 +1,45 @@
 import SwiftUI
 
 /// Вкладка «Витрина»: продукты банка карточками.
-struct BankShowcase: View {
+struct BankShowcaseView: View {
+  // MARK: - Private Properties
+
   @State private var model = ShowcaseViewModel()
+
+  // MARK: - Body
+
   var body: some View {
-    BankScrollScreen(
-      threshold: BankStyle.Size.heroShowcase, background: BankStyle.Colors.page,
+    BankCollapsingScrollView(
+      threshold: BankStyle.Size.heroShowcase,
+      background: BankStyle.Colors.page,
       statusBarFill: BankStyle.Colors.showcaseHero[1]
     ) {
-      VStack(spacing: 0) {
-        BankShowcaseHero(service: model.gift) { openSearch() } onSelect: { model.showsGift = true }
+      VStack(spacing: .zero) {
+        BankShowcaseHeroView(service: model.gift) {
+          model.isSearchPresented = true
+        } onSelect: {
+          model.isGiftPresented = true
+        }
         content
       }
     } bar: {
-      BankNavigationBar(title: "Витрина") {
-        Button("Поиск", systemImage: "magnifyingglass") { openSearch() }
-          .labelStyle(.iconOnly).font(.title3).foregroundStyle(BankStyle.Colors.accent)
+      BankNavigationBarView(title: "Витрина") {
+        searchButton
       }
     }
     .bankServiceDestinations()
-    .navigationDestination(isPresented: $showsSearch) {
-      BankServiceCatalog(title: "Поиск", services: model.catalog)
+    .navigationDestination(isPresented: $model.isSearchPresented) {
+      BankServiceCatalogView(title: "Поиск", services: model.catalog)
     }
-    .sheet(isPresented: $model.showsGift) {
-      NavigationStack { BankServiceScreen(service: model.gift) }
-        .presentationDragIndicator(.visible)
+    .sheet(isPresented: $model.isGiftPresented) {
+      NavigationStack {
+        BankServiceView(service: model.gift)
+      }
+      .presentationDragIndicator(.visible)
     }
   }
 
-  @State private var showsSearch = false
-  private func openSearch() { showsSearch = true }
+  // MARK: - UI Components
 
   private var content: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.medium) {
@@ -38,70 +48,81 @@ struct BankShowcase: View {
       ForEach(model.rows) { row in
         HStack(spacing: BankStyle.Spacing.medium) {
           ForEach(row.items) { service in
-            BankServiceLink(service: service) {
-              BankFeatureCard(
-                title: service.title, subtitle: service.subtitle, symbol: service.icon,
-                height: row.height)
+            BankServiceLinkView(service: service) {
+              BankFeatureCardView(
+                title: service.title,
+                subtitle: service.subtitle,
+                symbol: service.icon,
+                height: row.height
+              )
             }
           }
         }
       }
-      Text("Ещё").font(BankStyle.Typography.pageTitle).accessibilityAddTraits(.isHeader)
-        .padding(.top, BankStyle.Spacing.page)
-      BankCarousel(spacing: BankStyle.Spacing.small) {
-        ForEach(model.more) { service in
-          BankServiceLink(service: service) { moreCard(service) }
-        }
-      }
-      .padding(.horizontal, -BankStyle.Spacing.page)
-      .contentMargins(.horizontal, BankStyle.Spacing.page, for: .scrollContent)
+      moreSection
     }
     .padding(.horizontal, BankStyle.Spacing.page)
     .padding(.bottom, BankStyle.Spacing.page)
   }
 
+  private var searchButton: some View {
+    Button("Поиск", systemImage: "magnifyingglass") { model.isSearchPresented = true }
+      .labelStyle(.iconOnly)
+      .font(.title3)
+      .foregroundStyle(BankStyle.Colors.accent)
+  }
+
   private var servicesPanel: some View {
-    HStack(alignment: .top) {
+    HStack(alignment: .top, spacing: BankStyle.Spacing.small) {
       ForEach(model.services) { service in
-        Group {
-          if service == model.services.last {
-            NavigationLink { BankServiceCatalog(title: "Все сервисы", services: model.catalog) }
-              label: { BankIconLabel(title: service.title, icon: service.icon) }
-          } else {
-            BankServiceLink(service: service) {
-              BankIconLabel(title: service.title, icon: service.icon)
-            }
-          }
+        BankServiceLinkView(service: service) {
+          BankIconLabelView(title: service.title, icon: service.icon)
         }
-        .buttonStyle(.plain)
         .frame(maxWidth: .infinity)
       }
+      NavigationLink {
+        BankServiceCatalogView(title: model.allServicesShortcut.title, services: model.catalog)
+      } label: {
+        BankIconLabelView(title: model.allServicesShortcut.title, icon: model.allServicesShortcut.icon)
+      }
+      .buttonStyle(.plain)
+      .frame(maxWidth: .infinity)
     }
     .padding(.horizontal, BankStyle.Spacing.small)
     .padding(.vertical, BankStyle.Spacing.page)
     .background(BankStyle.Colors.surface, in: .rect(cornerRadius: BankStyle.CornerRadius.sheet))
-    .shadow(color: BankStyle.Shadows.color, radius: BankStyle.Shadows.radius, y: BankStyle.Shadows.offset)
+    .shadow(
+      color: BankStyle.Shadows.color,
+      radius: BankStyle.Shadows.radius,
+      y: BankStyle.Shadows.offset
+    )
   }
 
-  private func moreCard(_ service: BankService) -> some View {
-    let isBrand = service.tint == BankStyle.Colors.brand
-    return VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-      Text(service.title).font(BankStyle.Typography.cardTitle)
-      Text(service.subtitle ?? "").font(BankStyle.Typography.label).opacity(0.75)
-      Spacer(minLength: 0)
+  private var moreSection: some View {
+    VStack(alignment: .leading, spacing: BankStyle.Spacing.medium) {
+      Text("Ещё")
+        .font(BankStyle.Typography.pageTitle)
+        .accessibilityAddTraits(.isHeader)
+        .padding(.top, BankStyle.Spacing.page)
+      BankCarouselView(spacing: BankStyle.Spacing.small) {
+        ForEach(model.moreServices) { service in
+          BankServiceLinkView(service: service) {
+            BankShowcaseMoreCardView(service: service)
+          }
+        }
+      }
+      .bankBleed(BankStyle.Spacing.page)
     }
-    .foregroundStyle(isBrand ? Color.black : .white)
-    .padding(BankStyle.Spacing.medium)
-    .frame(width: BankStyle.Size.productLarge, height: BankStyle.Size.featureCompact, alignment: .topLeading)
-    .background(
-      LinearGradient(
-        colors: isBrand ? [service.tint] : [BankStyle.Colors.decorOrange, service.tint],
-        startPoint: .topLeading, endPoint: .bottomTrailing),
-      in: .rect(cornerRadius: BankStyle.CornerRadius.large))
   }
 }
 
-#Preview("Светлая") { NavigationStack { BankShowcase() }.environment(BankViewModel()) }
+#Preview("Светлая") {
+  NavigationStack { BankShowcaseView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankShowcase() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankShowcaseView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

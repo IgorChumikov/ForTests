@@ -1,25 +1,42 @@
 import SwiftUI
 
-struct BankActions: View {
-  @Environment(BankViewModel.self) private var model
-  var accountIndex = 0
+/// Четыре быстрых действия для счёта: перевод, пополнение, QR-код и оплата телефоном.
+struct BankActionsView: View {
+  // MARK: - Public Properties
+
+  var accountID = 0
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+
+  // MARK: - Body
+
   var body: some View {
-    HStack(alignment: .top) {
-      BankTile(title: "Перевести\nпо телефону", icon: BankStyle.Icons.transfer) { open(.transfer) }
-      BankTile(
-        title: accountIndex == 0 && model.accounts[0].name == "Получка"
-          ? "Пополнить\nПолучку" : "Пополнить\nсчёт", icon: BankStyle.Icons.topUp
-      ) { open(.deposit) }
-      BankTile(title: "Сканировать\nQR-код", icon: BankStyle.Icons.scan) { open(.scan) }
-      BankTile(title: "Оплатить\nайфоном", icon: BankStyle.Icons.pay) { open(.pay) }
+    HStack(alignment: .top, spacing: BankStyle.Spacing.small) {
+      BankTileView(title: "Перевести\nпо телефону", icon: BankStyle.Icons.transfer) {
+        bank.open(.transfer(recipient: nil), forAccountID: accountID)
+      }
+      BankTileView(title: bank.depositButtonTitle(forAccountID: accountID), icon: BankStyle.Icons.topUp) {
+        bank.open(.deposit, forAccountID: accountID)
+      }
+      BankTileView(title: "Сканировать\nQR-код", icon: BankStyle.Icons.scan) {
+        bank.open(.scan, forAccountID: accountID)
+      }
+      BankTileView(title: "Оплатить\nайфоном", icon: BankStyle.Icons.pay) {
+        bank.open(.pay, forAccountID: accountID)
+      }
     }
   }
-  func open(_ sheet: BankSheet) {
-    model.selected = accountIndex
-    model.sheet = sheet
-  }
 }
-#Preview("Светлая") { NavigationStack { BankActions() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankActionsView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankActions() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankActionsView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

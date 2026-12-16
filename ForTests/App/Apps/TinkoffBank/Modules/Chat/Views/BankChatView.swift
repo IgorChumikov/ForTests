@@ -1,33 +1,29 @@
 import SwiftUI
 
 /// Вкладка «Чат»: переписка с поддержкой.
-struct BankChat: View {
+struct BankChatView: View {
+  // MARK: - Private Properties
+
   @Environment(BankViewModel.self) private var bank
-  @State private var model = ChatViewModel()
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
-  @State private var position: UUID?
+  @State private var model = ChatViewModel()
+  @State private var scrolledMessageID: UUID?
+
+  // MARK: - Body
+
   var body: some View {
     ScrollView {
       LazyVStack(spacing: BankStyle.Spacing.medium) {
-        ForEach(model.days, id: \.date) { day in
-          Text(day.date, format: .dateTime.day().month(.wide))
-            .font(BankStyle.Typography.caption.weight(.medium)).foregroundStyle(.secondary)
-            .padding(.vertical, BankStyle.Spacing.tiny)
+        ForEach(model.days) { day in
+          dateSeparator(day.date)
           ForEach(day.messages) { message in
-            BankChatBubble(message: message) { action in model.handle(action: action) }
+            BankChatBubbleView(message: message) { model.sendAction($0) }
               .transition(.move(edge: .bottom).combined(with: .opacity))
               .id(message.id)
           }
         }
-        if model.isTyping {
-          HStack(spacing: BankStyle.Spacing.small) {
-            BankAssistantAvatar(size: BankStyle.Size.chatAvatar)
-            Image(systemName: "ellipsis").symbolEffect(.variableColor.iterative)
-              .padding(BankStyle.Spacing.medium)
-              .background(BankStyle.Colors.canvas, in: .rect(cornerRadius: BankStyle.CornerRadius.bubble))
-              .accessibilityLabel("Ассистент печатает")
-            Spacer()
-          }
+        if model.isAwaitingReply {
+          typingIndicator
         }
       }
       .scrollTargetLayout()
@@ -35,30 +31,61 @@ struct BankChat: View {
       .animation(reduceMotion ? nil : BankStyle.Motion.expand, value: model.messages)
     }
     .defaultScrollAnchor(.bottom)
-    .scrollPosition(id: $position, anchor: .bottom)
-    .onChange(of: model.messages.count) {
-      withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
-        position = model.messages.last?.id
-      }
-    }
+    .scrollPosition(id: $scrolledMessageID, anchor: .bottom)
     .scrollDismissesKeyboard(.interactively)
     .background(BankStyle.Colors.page)
-    .safeAreaInset(edge: .top, spacing: 0) {
-      BankChatHeader {
-        bank.notice = "Демо: звонок в поддержку недоступен"
-      } onVideo: {
-        bank.notice = "Демо: видеозвонок недоступен"
+    .safeAreaInset(edge: .top, spacing: .zero) {
+      BankChatHeaderView {
+        bank.alertMessage = "Демо: звонок в поддержку недоступен"
+      } onVideoCall: {
+        bank.alertMessage = "Демо: видеозвонок недоступен"
       }
     }
-    .safeAreaInset(edge: .bottom, spacing: 0) {
-      BankMessageComposer(text: $model.draft, canSend: model.canSend) { model.send() }
+    .safeAreaInset(edge: .bottom, spacing: .zero) {
+      BankMessageComposerView(text: $model.draft, canSend: model.canSend) {
+        model.sendDraft()
+      }
     }
     .toolbar(.hidden, for: .navigationBar)
-    .onAppear { bank.unread = 0 }
+    .onAppear { bank.markMessagesAsRead() }
+    .onChange(of: model.messages.count) {
+      withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
+        scrolledMessageID = model.messages.last?.id
+      }
+    }
+  }
+
+  // MARK: - UI Components
+
+  private var typingIndicator: some View {
+    HStack(spacing: BankStyle.Spacing.small) {
+      BankAssistantAvatarView(size: BankStyle.Size.chatAvatar)
+      Image(systemName: "ellipsis")
+        .symbolEffect(.variableColor.iterative)
+        .padding(BankStyle.Spacing.medium)
+        .background(BankStyle.Colors.canvas, in: .rect(cornerRadius: BankStyle.CornerRadius.bubble))
+        .accessibilityLabel("Ассистент печатает")
+      Spacer(minLength: .zero)
+    }
+  }
+
+  // MARK: - Private Methods
+
+  private func dateSeparator(_ date: Date) -> some View {
+    Text(date, format: .dateTime.day().month(.wide))
+      .font(BankStyle.Typography.caption.weight(.medium))
+      .foregroundStyle(.secondary)
+      .padding(.vertical, BankStyle.Spacing.tiny)
   }
 }
 
-#Preview("Светлая") { NavigationStack { BankChat() }.environment(BankViewModel()) }
+#Preview("Светлая") {
+  NavigationStack { BankChatView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankChat() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankChatView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

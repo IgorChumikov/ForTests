@@ -1,79 +1,124 @@
 import SwiftUI
 
-struct BankHistory: View {
-  @Environment(BankViewModel.self) private var model
-  @State var filter: Int?
-  @State private var category = "Все"
-  @State private var query = ""
-  @State private var today = false
-  @State private var selected: BankEntry?
+/// История операций с фильтрами по периоду, категории, счёту и поиском.
+struct BankHistoryView: View {
+  // MARK: - Constants
+
+  private enum Constants {
+    static let offerHeight: CGFloat = 80
+    static let offerWidth: CGFloat = 210
+    static let offers = ["Рассрочка", "Налоговый вычет"]
+  }
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+  @State private var filter: BankHistoryFilter
+  @State private var selectedEntry: BankEntry?
+
+  private var entries: [BankEntry] { bank.entries(matching: filter) }
+
+  // MARK: - Initialization
+
+  /// - Parameter accountID: Счёт, выбранный в фильтре изначально, или `nil` для всех.
+  init(accountID: Int? = nil) {
+    _filter = State(initialValue: BankHistoryFilter(accountID: accountID))
+  }
+
+  // MARK: - Body
+
   var body: some View {
-    let rows = model.entries.filter { entry in
-      (filter == nil || entry.account == filter)
-        && (category == "Все" || category == entry.category)
-        && (query.isEmpty || entry.title.localizedCaseInsensitiveContains(query))
-        && (!today || Calendar.current.isDateInToday(entry.date))
-    }
     ScrollView {
-      VStack(alignment: .leading, spacing: 16) {
-        BankCarousel {
-          Button(today ? "Сегодня" : "Весь период") { today.toggle() }
-          Picker("Категории", selection: $category) {
-            ForEach(["Все"] + Set(model.entries.map(\.category)).sorted(), id: \.self) { Text($0) }
-          }
-          Picker("Счета", selection: $filter) {
-            Text("Все счета").tag(Int?.none)
-            ForEach(model.accounts) { Text($0.name).tag(Optional($0.id)) }
-          }
-        }.buttonStyle(.bordered)
-        HStack {
-          ForEach([false, true], id: \.self) { income in
-            let amounts = rows.filter { ($0.amount > 0) == income }.map { abs($0.amount) }
-            BankPanel {
-              Text(income ? "Доходы" : "Траты")
-              Text(amounts.reduce(0, +).rubles).font(.headline)
-              BankMeter(values: amounts.map(Double.init))
-            }
-          }
+      VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
+        filters
+        totals
+        offers
+        if entries.isEmpty {
+          ContentUnavailableView.search(text: filter.query)
         }
-        BankCarousel {
-          ForEach(["Рассрочка", "Налоговый вычет"], id: \.self) { title in
-            BankOffer(title: title, height: 80).frame(width: 210)
-          }
-        }
-        if rows.isEmpty { ContentUnavailableView.search(text: query) }
-        ForEach(rows) { item in
+        ForEach(entries) { entry in
           Button {
-            selected = item
+            selectedEntry = entry
           } label: {
-            HStack {
-              Image(
-                systemName: item.amount > 0
-                  ? "arrow.down.left.circle.fill" : "arrow.up.right.circle.fill"
-              ).font(.title).foregroundStyle(.teal)
-              VStack(alignment: .leading) {
-                Text(item.title).font(.headline)
-                Text(item.date, style: .date).font(.caption).foregroundStyle(.secondary)
-              }
-              Spacer()
-              Text(item.amount.rubles).foregroundStyle(item.amount > 0 ? Color.green : .primary)
-            }.padding(.vertical, 6)
-          }.buttonStyle(.plain)
+            BankEntryRowView(entry: entry)
+          }
+          .buttonStyle(.plain)
         }
-      }.padding()
-    }.navigationTitle("Операции").searchable(text: $query)
-      .sheet(item: $selected) { item in
-        BankPanel {
-          Text(item.title).font(.title.bold())
-          Text(item.amount.rubles)
-          Text(item.category)
-          Text(model.accounts[item.account].name)
-          Text(item.date, style: .date)
-        }.padding().presentationDetents([.medium])
       }
+      .padding()
+    }
+    .navigationTitle("Операции")
+    .searchable(text: $filter.query)
+    .sheet(item: $selectedEntry) { entry in
+      entryDetail(entry)
+    }
+  }
+
+  // MARK: - UI Components
+
+  private var filters: some View {
+    BankCarouselView {
+      Button(filter.isTodayOnly ? "Сегодня" : "Весь период") { filter.isTodayOnly.toggle() }
+      Picker("Категории", selection: $filter.category) {
+        Text("Все").tag(String?.none)
+        ForEach(bank.entryCategories, id: \.self) { Text($0).tag(Optional($0)) }
+      }
+      Picker("Счета", selection: $filter.accountID) {
+        Text("Все счета").tag(Int?.none)
+        ForEach(bank.accounts) { Text($0.name).tag(Optional($0.id)) }
+      }
+    }
+    .buttonStyle(.bordered)
+  }
+
+  private var totals: some View {
+    HStack(spacing: BankStyle.Spacing.small) {
+      totalPanel(title: "Траты", amounts: entries.filter { !$0.isIncome }.map { abs($0.amount) })
+      totalPanel(title: "Доходы", amounts: entries.filter(\.isIncome).map(\.amount))
+    }
+  }
+
+  private var offers: some View {
+    BankCarouselView {
+      ForEach(Constants.offers, id: \.self) { title in
+        BankOfferView(title: title, height: Constants.offerHeight)
+          .frame(width: Constants.offerWidth)
+      }
+    }
+  }
+
+  // MARK: - Private Methods
+
+  private func totalPanel(title: String, amounts: [Int]) -> some View {
+    BankPanelView {
+      Text(title)
+      Text(amounts.reduce(0, +).rubles)
+        .font(BankStyle.Typography.cardTitle)
+      BankMeterView(values: amounts.map(Double.init))
+    }
+  }
+
+  private func entryDetail(_ entry: BankEntry) -> some View {
+    BankPanelView {
+      Text(entry.title)
+        .font(.title.bold())
+      Text(entry.amount.rubles)
+      Text(entry.category)
+      Text(bank.account(withID: entry.accountID)?.name ?? "")
+      Text(entry.date, style: .date)
+    }
+    .padding()
+    .presentationDetents([.medium])
   }
 }
-#Preview("Светлая") { NavigationStack { BankHistory() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankHistoryView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankHistory() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankHistoryView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

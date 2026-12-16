@@ -1,36 +1,67 @@
 import SwiftUI
 
-struct BankDeposit: View {
-  @Environment(BankViewModel.self) private var model
-  @State private var source: Int?
-  @State private var amount = 100
-  @State private var expanded = false
+/// Пополнение выбранного счёта со своего счёта или из другого банка.
+struct BankDepositView: View {
+  // MARK: - Constants
+
+  private enum Constants {
+    static let defaultAmount = 100
+  }
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+  @State private var sourceAccountID: Int?
+  @State private var amount = Constants.defaultAmount
+  @State private var isSourceListExpanded = false
+
+  // MARK: - Body
+
   var body: some View {
-    VStack(alignment: .leading, spacing: 16) {
-      Text("Пополнить · " + model.account.name).font(.title2.bold())
-      Picker("Откуда", selection: $source) {
-        Text("Другой банк").tag(Int?.none)
-        ForEach(model.accounts.filter { $0.id != model.selected && (expanded || $0.id < 2) }) {
-          item in Text(item.name + " · " + item.balance.rubles).tag(Optional(item.id))
-        }
-      }.pickerStyle(.menu)
-      Button(expanded ? "Скрыть счета" : "Все счета") {
-        expanded.toggle()
-        source = nil
+    VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
+      Text("Пополнить · " + bank.selectedAccount.name)
+        .font(.title2.bold())
+      sourcePicker
+      Button(isSourceListExpanded ? "Скрыть счета" : "Все счета") {
+        isSourceListExpanded.toggle()
+        sourceAccountID = nil
       }
-      TextField("Сумма", value: $amount, format: .number).keyboardType(.numberPad).textFieldStyle(
-        .roundedBorder)
+      TextField("Сумма", value: $amount, format: .number)
+        .keyboardType(.numberPad)
+        .textFieldStyle(.roundedBorder)
       Button("Пополнить на " + amount.rubles) {
-        model.move(amount: amount, source: source, recipient: nil)
-      }.buttonStyle(.borderedProminent)
-      HStack {
-        Button("По QR-коду") { model.sheet = .scan }
+        bank.deposit(amount: amount, fromAccountID: sourceAccountID)
+      }
+      .buttonStyle(.borderedProminent)
+      HStack(spacing: BankStyle.Spacing.small) {
+        Button("По QR-коду") { bank.presentedSheet = .scan }
         ShareLink(item: "Демо-сбор · " + amount.rubles) { Text("Создать сбор") }
-      }.buttonStyle(.bordered)
-    }.padding()
+      }
+      .buttonStyle(.bordered)
+    }
+    .padding()
+  }
+
+  // MARK: - UI Components
+
+  private var sourcePicker: some View {
+    Picker("Откуда", selection: $sourceAccountID) {
+      Text("Другой банк").tag(Int?.none)
+      ForEach(bank.depositSources(isExpanded: isSourceListExpanded)) { account in
+        Text(account.name + " · " + account.balance.rubles).tag(Optional(account.id))
+      }
+    }
+    .pickerStyle(.menu)
   }
 }
-#Preview("Светлая") { NavigationStack { BankDeposit() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankDepositView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankDeposit() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankDepositView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

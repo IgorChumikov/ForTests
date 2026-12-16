@@ -1,47 +1,78 @@
 import SwiftUI
 
-struct BankSummary: View {
-  @Environment(BankViewModel.self) private var model
-  var index: Int?
+/// Две карточки сводки: траты за месяц и вход в «Кэшбэк и бонусы».
+struct BankSummaryView: View {
+  // MARK: - Public Properties
+
+  /// Счёт для сводки или `nil` для всех счетов.
+  var accountID: Int?
+
+  // MARK: - Private Properties
+
+  @Environment(BankViewModel.self) private var bank
+
+  private var monthTitle: String {
+    "Трат в " + Date.now.prepositionalMonthName()
+  }
+
+  // MARK: - Body
+
   var body: some View {
-    let expenses = model.monthlyExpenses(index: index)
     HStack(spacing: BankStyle.Spacing.medium) {
       NavigationLink {
-        BankHistory(filter: index)
+        BankHistoryView(accountID: accountID)
       } label: {
-        BankPanel {
-          VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-            Text(index == nil ? "Все операции" : "По счёту").font(BankStyle.Typography.title)
-            Text(monthTitle).font(BankStyle.Typography.detail)
-            Text(expenses.reduce(0, +).rubles).font(BankStyle.Typography.detail)
-            Spacer(minLength: BankStyle.Spacing.small)
-            BankMeter(values: expenses.map(Double.init), colors: BankStyle.Colors.chart)
-          }.frame(minHeight: BankStyle.Spacing.summary)
-        }
+        expensesPanel
       }
       NavigationLink {
-        BankRewards()
+        BankRewardsView()
       } label: {
-        BankPanel {
-          VStack(alignment: .leading, spacing: BankStyle.Spacing.small) {
-            Text("Кэшбэк и бонусы").font(BankStyle.Typography.title).multilineTextAlignment(
-              .leading)
-            Spacer(minLength: BankStyle.Spacing.small)
-            BankPartnerMarks()
-          }.frame(minHeight: BankStyle.Spacing.summary)
-        }
+        rewardsPanel
       }
-    }.buttonStyle(.plain)
+    }
+    .buttonStyle(.plain)
   }
-  private var monthTitle: String {
-    let months = [
-      "январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре",
-      "октябре", "ноябре", "декабре",
-    ]
-    return "Трат в " + months[Calendar(identifier: .gregorian).component(.month, from: .now) - 1]
+
+  // MARK: - UI Components
+
+  private var expensesPanel: some View {
+    let expenses = bank.monthlyExpenses(accountID: accountID)
+    return BankPanelView {
+      VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
+        Text(accountID == nil ? "Все операции" : "По счёту")
+          .font(BankStyle.Typography.title)
+        Text(monthTitle)
+          .font(BankStyle.Typography.detail)
+        Text(expenses.reduce(0, +).rubles)
+          .font(BankStyle.Typography.detail)
+        Spacer(minLength: BankStyle.Spacing.small)
+        BankMeterView(values: expenses.map(Double.init), colors: BankStyle.Colors.chart)
+      }
+      .frame(minHeight: BankStyle.Size.summary)
+    }
+  }
+
+  private var rewardsPanel: some View {
+    BankPanelView {
+      VStack(alignment: .leading, spacing: BankStyle.Spacing.small) {
+        Text("Кэшбэк и бонусы")
+          .font(BankStyle.Typography.title)
+          .multilineTextAlignment(.leading)
+        Spacer(minLength: BankStyle.Spacing.small)
+        BankPartnerMarksView()
+      }
+      .frame(minHeight: BankStyle.Size.summary)
+    }
   }
 }
-#Preview("Светлая") { NavigationStack { BankSummary() }.environment(BankViewModel()) }
+
+#Preview("Светлая") {
+  NavigationStack { BankSummaryView() }
+    .environment(BankViewModel())
+}
+
 #Preview("Тёмная") {
-  NavigationStack { BankSummary() }.environment(BankViewModel()).preferredColorScheme(.dark)
+  NavigationStack { BankSummaryView() }
+    .environment(BankViewModel())
+    .preferredColorScheme(.dark)
 }

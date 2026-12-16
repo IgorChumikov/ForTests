@@ -37,6 +37,16 @@
          </BuildableReference>
       </MacroExpansion>
       <Testables>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "B6B1391301AE6F59FB0684F0"
+               BuildableName = "TinkoffBankTests.xctest"
+               BlueprintName = "TinkoffBankTests"
+               ReferencedContainer = "container:ForTests.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

@@ -11,7 +11,10 @@ struct BankCityShoppingView: View {
 
   var body: some View {
     BankPanelView {
-      BankSectionHeaderView("Новогодние скидки в Шопинге", overline: "Шопинг")
+      BankSectionHeaderView(
+        String(localized: "Новогодние скидки в Шопинге"),
+        overline: String(localized: "Шопинг")
+      )
       BankCarouselView(spacing: BankStyle.Spacing.medium, alignment: .top) {
         ForEach(products) { product in
           Button {

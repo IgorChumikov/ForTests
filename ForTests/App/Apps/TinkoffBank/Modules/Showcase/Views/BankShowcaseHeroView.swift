@@ -5,7 +5,7 @@ struct BankShowcaseHeroView: View {
   // MARK: - Constants
 
   private enum Constants {
-    static let title = "Когда хочется порадовать близких"
+    static let title = String(localized: "Когда хочется порадовать близких")
     static let illustrationSize = BankStyle.Size.featureCompact
     static let giftSecondary = Color(white: 0.75)
     static let heartOffset = CGSize(width: illustrationSize * 0.25, height: illustrationSize * 0.42)

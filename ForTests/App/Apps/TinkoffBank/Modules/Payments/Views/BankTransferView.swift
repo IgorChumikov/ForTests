@@ -69,7 +69,7 @@ struct BankTransferView: View {
     Text(bank.selectedAccount.name + " · " + bank.selectedAccount.balance.rubles)
     TextField("Сумма", value: $model.amount, format: .number)
       .keyboardType(.numberPad)
-    Button("Перевести " + model.amount.rubles) {
+    Button("Перевести \(model.amount.rubles)") {
       bank.transfer(amount: model.amount, to: recipient)
     }
     Button("Сменить получателя") { model.recipient = nil }

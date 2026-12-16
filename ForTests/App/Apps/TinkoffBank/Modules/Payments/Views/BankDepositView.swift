@@ -19,7 +19,7 @@ struct BankDepositView: View {
 
   var body: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.page) {
-      Text("Пополнить · " + bank.selectedAccount.name)
+      Text("Пополнить · \(bank.selectedAccount.name)")
         .font(.title2.bold())
       sourcePicker
       Button(isSourceListExpanded ? "Скрыть счета" : "Все счета") {
@@ -29,13 +29,13 @@ struct BankDepositView: View {
       TextField("Сумма", value: $amount, format: .number)
         .keyboardType(.numberPad)
         .textFieldStyle(.roundedBorder)
-      Button("Пополнить на " + amount.rubles) {
+      Button("Пополнить на \(amount.rubles)") {
         bank.deposit(amount: amount, fromAccountID: sourceAccountID)
       }
       .buttonStyle(.borderedProminent)
       HStack(spacing: BankStyle.Spacing.small) {
         Button("По QR-коду") { bank.presentedSheet = .scan }
-        ShareLink(item: "Демо-сбор · " + amount.rubles) { Text("Создать сбор") }
+        ShareLink(item: String(localized: "Демо-сбор · \(amount.rubles)")) { Text("Создать сбор") }
       }
       .buttonStyle(.bordered)
     }

@@ -25,10 +25,10 @@ struct BankRewardsView: View {
         categoryPicker
         offersPanel
         dailyBonusPanel
-        BankOfferView(title: "Карты и клубы", icon: "person.2.fill", color: .teal)
+        BankOfferView(title: String(localized: "Карты и клубы"), icon: "person.2.fill", color: .teal)
         Text("Приглашайте друзей")
           .font(BankStyle.Typography.cardTitle)
-        ShareLink(item: "Попробуйте демо банка") {
+        ShareLink(item: String(localized: "Попробуйте демо банка")) {
           Label("Поделиться", systemImage: "square.and.arrow.up")
         }
       }

@@ -1,0 +1,2328 @@
+{
+  "sourceLanguage" : "ru",
+  "strings" : {
+    "%@ · договор %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · договор %@"
+          }
+        }
+      }
+    },
+    "%@ в других банках" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ в других банках"
+          }
+        }
+      }
+    },
+    "%@ в своих банкоматах" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ в своих банкоматах"
+          }
+        }
+      }
+    },
+    "%@, кэшбэк %lld%%, доставка %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@, кэшбэк %lld%%, доставка %@"
+          }
+        }
+      }
+    },
+    "%lld%%" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld%%"
+          }
+        }
+      }
+    },
+    "+7" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+7"
+          }
+        }
+      }
+    },
+    "10 000 000 ₽ на счёт и другие призы в Призограде" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 000 000 ₽ на счёт и другие призы в Призограде"
+          }
+        }
+      }
+    },
+    "PRO" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO"
+          }
+        }
+      }
+    },
+    "QR-код" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR-код"
+          }
+        }
+      }
+    },
+    "Автоплатежи и подписки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автоплатежи и подписки"
+          }
+        }
+      }
+    },
+    "Автопополнение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автопополнение"
+          }
+        }
+      }
+    },
+    "Ассистент печатает" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ассистент печатает"
+          }
+        }
+      }
+    },
+    "Ассистент поддержки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ассистент поддержки"
+          }
+        }
+      }
+    },
+    "Афиша" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Афиша"
+          }
+        }
+      }
+    },
+    "БАНК · ДЕМО" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "БАНК · ДЕМО"
+          }
+        }
+      }
+    },
+    "Банк для близких" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Банк для близких"
+          }
+        }
+      }
+    },
+    "Безопасность" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Безопасность"
+          }
+        }
+      }
+    },
+    "Бонусы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бонусы"
+          }
+        }
+      }
+    },
+    "Бонусы по счёту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бонусы по счёту"
+          }
+        }
+      }
+    },
+    "В другую страну" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В другую страну"
+          }
+        }
+      }
+    },
+    "В избранное" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В избранное"
+          }
+        }
+      }
+    },
+    "Вакансии банка и партнёров" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вакансии банка и партнёров"
+          }
+        }
+      }
+    },
+    "Ваши промокоды" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши промокоды"
+          }
+        }
+      }
+    },
+    "Ваши счета и карты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши счета и карты"
+          }
+        }
+      }
+    },
+    "Введите номер или имя" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите номер или имя"
+          }
+        }
+      }
+    },
+    "Введите сумму от 1 до 1 000 000 ₽" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Введите сумму от 1 до 1 000 000 ₽"
+          }
+        }
+      }
+    },
+    "Вернём %@ баллов" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вернём %@ баллов"
+          }
+        }
+      }
+    },
+    "Весь период" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Весь период"
+          }
+        }
+      }
+    },
+    "Взять деньги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Взять деньги"
+          }
+        }
+      }
+    },
+    "Видеозвонок" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Видеозвонок"
+          }
+        }
+      }
+    },
+    "Витрина" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Витрина"
+          }
+        }
+      }
+    },
+    "Вклады, накопительные счета и инвестиционные продукты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вклады, накопительные счета и инвестиционные продукты"
+          }
+        }
+      }
+    },
+    "Все" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все"
+          }
+        }
+      }
+    },
+    "Все лимиты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все лимиты"
+          }
+        }
+      }
+    },
+    "Все операции" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все операции"
+          }
+        }
+      }
+    },
+    "Все сервисы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все сервисы"
+          }
+        }
+      }
+    },
+    "Все счета" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все счета"
+          }
+        }
+      }
+    },
+    "Выбрать подарок" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать подарок"
+          }
+        }
+      }
+    },
+    "Выписка по счёту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выписка по счёту"
+          }
+        }
+      }
+    },
+    "Выплаты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выплаты"
+          }
+        }
+      }
+    },
+    "Выпустить карту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выпустить карту"
+          }
+        }
+      }
+    },
+    "Главная" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Главная"
+          }
+        }
+      }
+    },
+    "Город" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Город"
+          }
+        }
+      }
+    },
+    "Госвыплаты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Госвыплаты"
+          }
+        }
+      }
+    },
+    "Дарим тысячи ценных призов каждые 2 недели" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дарим тысячи ценных призов каждые 2 недели"
+          }
+        }
+      }
+    },
+    "Действия" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Действия"
+          }
+        }
+      }
+    },
+    "Демо" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо"
+          }
+        }
+      }
+    },
+    "Демо · Договор %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо · Договор %@"
+          }
+        }
+      }
+    },
+    "Демо-сбор · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо-сбор · %@"
+          }
+        }
+      }
+    },
+    "Демо: видеозвонок недоступен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: видеозвонок недоступен"
+          }
+        }
+      }
+    },
+    "Демо: заказ «%@» не оформляется" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: заказ «%@» не оформляется"
+          }
+        }
+      }
+    },
+    "Демо: звонок в поддержку недоступен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: звонок в поддержку недоступен"
+          }
+        }
+      }
+    },
+    "Демооперация выполнена на %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демооперация выполнена на %@"
+          }
+        }
+      }
+    },
+    "Детали счёта" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Детали счёта"
+          }
+        }
+      }
+    },
+    "Для бизнеса" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для бизнеса"
+          }
+        }
+      }
+    },
+    "До 10% за путешествия" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До 10% за путешествия"
+          }
+        }
+      }
+    },
+    "До 30%" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До 30%"
+          }
+        }
+      }
+    },
+    "До завтра!" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "До завтра!"
+          }
+        }
+      }
+    },
+    "Добавить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить"
+          }
+        }
+      }
+    },
+    "Добавить карту для близких" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить карту для близких"
+          }
+        }
+      }
+    },
+    "Дом" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дом"
+          }
+        }
+      }
+    },
+    "Доставка из магазинов" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доставка из магазинов"
+          }
+        }
+      }
+    },
+    "Доходы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доходы"
+          }
+        }
+      }
+    },
+    "Другие банки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другие банки"
+          }
+        }
+      }
+    },
+    "Другой банк" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другой банк"
+          }
+        }
+      }
+    },
+    "Ещё" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё"
+          }
+        }
+      }
+    },
+    "Ещё счета" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ещё счета"
+          }
+        }
+      }
+    },
+    "ЖКХ" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ЖКХ"
+          }
+        }
+      }
+    },
+    "Заблокировать карту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заблокировать карту"
+          }
+        }
+      }
+    },
+    "Закажите в Гастрономе с доставкой на дом" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закажите в Гастрономе с доставкой на дом"
+          }
+        }
+      }
+    },
+    "Заказать справку" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заказать справку"
+          }
+        }
+      }
+    },
+    "Заказы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заказы"
+          }
+        }
+      }
+    },
+    "Закрыть" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Закрыть"
+          }
+        }
+      }
+    },
+    "Запросить деньги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запросить деньги"
+          }
+        }
+      }
+    },
+    "Зарплата" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зарплата"
+          }
+        }
+      }
+    },
+    "Защита от мошенников и бесплатные минуты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Защита от мошенников и бесплатные минуты"
+          }
+        }
+      }
+    },
+    "Зимние скидки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зимние скидки"
+          }
+        }
+      }
+    },
+    "Игры" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Игры"
+          }
+        }
+      }
+    },
+    "Избранное" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избранное"
+          }
+        }
+      }
+    },
+    "Изменить статус карты?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить статус карты?"
+          }
+        }
+      }
+    },
+    "Инвестировать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инвестировать"
+          }
+        }
+      }
+    },
+    "Инвестиции" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Инвестиции"
+          }
+        }
+      }
+    },
+    "Интернет и ТВ" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Интернет и ТВ"
+          }
+        }
+      }
+    },
+    "Карта %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта %@"
+          }
+        }
+      }
+    },
+    "Карта •• %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта •• %@"
+          }
+        }
+      }
+    },
+    "Карты и клубы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карты и клубы"
+          }
+        }
+      }
+    },
+    "Категории" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Категории"
+          }
+        }
+      }
+    },
+    "Категории месяца" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Категории месяца"
+          }
+        }
+      }
+    },
+    "Когда хочется порадовать близких" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда хочется порадовать близких"
+          }
+        }
+      }
+    },
+    "Кому перевести" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кому перевести"
+          }
+        }
+      }
+    },
+    "Копить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Копить"
+          }
+        }
+      }
+    },
+    "Куда зачислять кэшбэк" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Куда зачислять кэшбэк"
+          }
+        }
+      }
+    },
+    "Купить авто" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Купить авто"
+          }
+        }
+      }
+    },
+    "Купить за %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Купить за %@"
+          }
+        }
+      }
+    },
+    "Курсы и стажировки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Курсы и стажировки"
+          }
+        }
+      }
+    },
+    "Кэшбэк %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэшбэк %@"
+          }
+        }
+      }
+    },
+    "Кэшбэк дня" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэшбэк дня"
+          }
+        }
+      }
+    },
+    "Кэшбэк и бонусы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэшбэк и бонусы"
+          }
+        }
+      }
+    },
+    "Лимиты на снятие" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лимиты на снятие"
+          }
+        }
+      }
+    },
+    "Между счетами" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Между счетами"
+          }
+        }
+      }
+    },
+    "Мобильная связь" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мобильная связь"
+          }
+        }
+      }
+    },
+    "Мой дом · Добавить платежи" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мой дом · Добавить платежи"
+          }
+        }
+      }
+    },
+    "Монеты: %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Монеты: %lld"
+          }
+        }
+      }
+    },
+    "Мы рядом 24/7" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мы рядом 24/7"
+          }
+        }
+      }
+    },
+    "На оплату" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На оплату"
+          }
+        }
+      }
+    },
+    "Название" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Название"
+          }
+        }
+      }
+    },
+    "Найти банкомат" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Найти банкомат"
+          }
+        }
+      }
+    },
+    "Налоги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налоги"
+          }
+        }
+      }
+    },
+    "Налоговый вычет" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Налоговый вычет"
+          }
+        }
+      }
+    },
+    "Не удалось получить ответ. Попробуйте ещё раз." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось получить ответ. Попробуйте ещё раз."
+          }
+        }
+      }
+    },
+    "Нет предложений" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет предложений"
+          }
+        }
+      }
+    },
+    "Новогодние скидки в Шопинге" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новогодние скидки в Шопинге"
+          }
+        }
+      }
+    },
+    "Номер или имя" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Номер или имя"
+          }
+        }
+      }
+    },
+    "Обслуживание · 0 ₽ в месяц" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обслуживание · 0 ₽ в месяц"
+          }
+        }
+      }
+    },
+    "Обучение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Обучение"
+          }
+        }
+      }
+    },
+    "Округление покупок" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Округление покупок"
+          }
+        }
+      }
+    },
+    "Онлайн-сервисы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Онлайн-сервисы"
+          }
+        }
+      }
+    },
+    "Операции" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Операции"
+          }
+        }
+      }
+    },
+    "Оплатить\nайфоном" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оплатить\nайфоном"
+          }
+        }
+      }
+    },
+    "Остаток на счёте · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остаток на счёте · %@"
+          }
+        }
+      }
+    },
+    "Отели" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отели"
+          }
+        }
+      }
+    },
+    "Откуда" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откуда"
+          }
+        }
+      }
+    },
+    "Отправить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить"
+          }
+        }
+      }
+    },
+    "Отправьте яркую карту, открытку или акцию компании" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправьте яркую карту, открытку или акцию компании"
+          }
+        }
+      }
+    },
+    "Оформить карту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оформить карту"
+          }
+        }
+      }
+    },
+    "Очистить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Очистить"
+          }
+        }
+      }
+    },
+    "Партнёры" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Партнёры"
+          }
+        }
+      }
+    },
+    "Пенсия" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пенсия"
+          }
+        }
+      }
+    },
+    "Перевести\nпо телефону" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевести\nпо телефону"
+          }
+        }
+      }
+    },
+    "Перевести %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевести %@"
+          }
+        }
+      }
+    },
+    "Перевести по номеру телефона" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевести по номеру телефона"
+          }
+        }
+      }
+    },
+    "Перевод по телефону" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевод по телефону"
+          }
+        }
+      }
+    },
+    "Переводы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переводы"
+          }
+        }
+      }
+    },
+    "Переводы до 1 000 000 ₽ за операцию" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Переводы до 1 000 000 ₽ за операцию"
+          }
+        }
+      }
+    },
+    "Платежи" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Платежи"
+          }
+        }
+      }
+    },
+    "По QR-коду" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По QR-коду"
+          }
+        }
+      }
+    },
+    "По номеру карты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По номеру карты"
+          }
+        }
+      }
+    },
+    "По реквизитам" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По реквизитам"
+          }
+        }
+      }
+    },
+    "По счёту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По счёту"
+          }
+        }
+      }
+    },
+    "По телефону" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "По телефону"
+          }
+        }
+      }
+    },
+    "Повторить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повторить"
+          }
+        }
+      }
+    },
+    "Подарки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подарки"
+          }
+        }
+      }
+    },
+    "Подарок близким" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подарок близким"
+          }
+        }
+      }
+    },
+    "Поддержка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поддержка"
+          }
+        }
+      }
+    },
+    "Поделиться" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться"
+          }
+        }
+      }
+    },
+    "Поднесите телефон к терминалу" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поднесите телефон к терминалу"
+          }
+        }
+      }
+    },
+    "Подробности" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подробности"
+          }
+        }
+      }
+    },
+    "Подсветка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подсветка"
+          }
+        }
+      }
+    },
+    "Подтвердить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подтвердить"
+          }
+        }
+      }
+    },
+    "Позвонить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Позвонить"
+          }
+        }
+      }
+    },
+    "Поиск" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поиск"
+          }
+        }
+      }
+    },
+    "Показать баланс" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать баланс"
+          }
+        }
+      }
+    },
+    "Покупайте в Городе, получайте билеты и участвуйте в розыгрышах" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Покупайте в Городе, получайте билеты и участвуйте в розыгрышах"
+          }
+        }
+      }
+    },
+    "Покупки и бронирования" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Покупки и бронирования"
+          }
+        }
+      }
+    },
+    "Получайте больше выгоды" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получайте больше выгоды"
+          }
+        }
+      }
+    },
+    "Получать деньги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получать деньги"
+          }
+        }
+      }
+    },
+    "Получить бонус" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Получить бонус"
+          }
+        }
+      }
+    },
+    "Пополнить\n%@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пополнить\n%@"
+          }
+        }
+      }
+    },
+    "Пополнить\nсчёт" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пополнить\nсчёт"
+          }
+        }
+      }
+    },
+    "Пополнить · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пополнить · %@"
+          }
+        }
+      }
+    },
+    "Пополнить на %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пополнить на %@"
+          }
+        }
+      }
+    },
+    "Попробуйте демо банка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Попробуйте демо банка"
+          }
+        }
+      }
+    },
+    "Популярные маршруты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Популярные маршруты"
+          }
+        }
+      }
+    },
+    "Популярные товары" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Популярные товары"
+          }
+        }
+      }
+    },
+    "Пособия" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пособия"
+          }
+        }
+      }
+    },
+    "Приглашайте друзей" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приглашайте друзей"
+          }
+        }
+      }
+    },
+    "Призоград" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Призоград"
+          }
+        }
+      }
+    },
+    "Призы каждые 2 недели" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Призы каждые 2 недели"
+          }
+        }
+      }
+    },
+    "Приятно для близких" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приятно для близких"
+          }
+        }
+      }
+    },
+    "Проверьте счёт и доступный остаток" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проверьте счёт и доступный остаток"
+          }
+        }
+      }
+    },
+    "Продолжить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Продолжить"
+          }
+        }
+      }
+    },
+    "Путешествия" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Путешествия"
+          }
+        }
+      }
+    },
+    "Работа" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Работа"
+          }
+        }
+      }
+    },
+    "Разблокировать карту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разблокировать карту"
+          }
+        }
+      }
+    },
+    "Рассрочка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рассрочка"
+          }
+        }
+      }
+    },
+    "Регулярные" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Регулярные"
+          }
+        }
+      }
+    },
+    "Реквизиты · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реквизиты · %@"
+          }
+        }
+      }
+    },
+    "Рестораны" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рестораны"
+          }
+        }
+      }
+    },
+    "Сегодня" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сегодня"
+          }
+        }
+      }
+    },
+    "Сим-карта" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сим-карта"
+          }
+        }
+      }
+    },
+    "Симулировать считывание" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Симулировать считывание"
+          }
+        }
+      }
+    },
+    "Сканирование QR-кода" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканирование QR-кода"
+          }
+        }
+      }
+    },
+    "Сканировать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать"
+          }
+        }
+      }
+    },
+    "Сканировать\nQR-код" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать\nQR-код"
+          }
+        }
+      }
+    },
+    "Скидки партнёров на ваш выбор" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скидки партнёров на ваш выбор"
+          }
+        }
+      }
+    },
+    "Скоро доставим" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скоро доставим"
+          }
+        }
+      }
+    },
+    "Скрыть счета" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть счета"
+          }
+        }
+      }
+    },
+    "Сменить получателя" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сменить получателя"
+          }
+        }
+      }
+    },
+    "Снять наличные" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снять наличные"
+          }
+        }
+      }
+    },
+    "Совместный счёт, детская карта и допкарты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Совместный счёт, детская карта и допкарты"
+          }
+        }
+      }
+    },
+    "Создать сбор" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Создать сбор"
+          }
+        }
+      }
+    },
+    "Сообщение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сообщение"
+          }
+        }
+      }
+    },
+    "Ссылка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ссылка"
+          }
+        }
+      }
+    },
+    "Страхование" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Страхование"
+          }
+        }
+      }
+    },
+    "Строка %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Строка %lld"
+          }
+        }
+      }
+    },
+    "Сумма" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сумма"
+          }
+        }
+      }
+    },
+    "Супермаркеты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Супермаркеты"
+          }
+        }
+      }
+    },
+    "Счета" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счета"
+          }
+        }
+      }
+    },
+    "Счета, штрафы и налоги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счета, штрафы и налоги"
+          }
+        }
+      }
+    },
+    "Счёт" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счёт"
+          }
+        }
+      }
+    },
+    "Счёт %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счёт %lld"
+          }
+        }
+      }
+    },
+    "Счёт не найден" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Счёт не найден"
+          }
+        }
+      }
+    },
+    "Тариф" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тариф"
+          }
+        }
+      }
+    },
+    "Терминал обнаружен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Терминал обнаружен"
+          }
+        }
+      }
+    },
+    "Тестовый QR · 150 ₽" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тестовый QR · 150 ₽"
+          }
+        }
+      }
+    },
+    "Топливо" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Топливо"
+          }
+        }
+      }
+    },
+    "Трат в %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трат в %@"
+          }
+        }
+      }
+    },
+    "Траты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Траты"
+          }
+        }
+      }
+    },
+    "Убрать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать"
+          }
+        }
+      }
+    },
+    "Убрать из избранного" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать из избранного"
+          }
+        }
+      }
+    },
+    "Уведомления подключены" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уведомления подключены"
+          }
+        }
+      }
+    },
+    "Ужин, завтрак и ещё немного" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ужин, завтрак и ещё немного"
+          }
+        }
+      }
+    },
+    "Услуги" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Услуги"
+          }
+        }
+      }
+    },
+    "Чат" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чат"
+          }
+        }
+      }
+    },
+    "Шаблон перевода" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шаблон перевода"
+          }
+        }
+      }
+    },
+    "Шопинг" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шопинг"
+          }
+        }
+      }
+    },
+    "Штрафы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Штрафы"
+          }
+        }
+      }
+    },
+    "августе" : {
+      "comment" : "Месяц в предложном падеже: «в августе»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "августе"
+          }
+        }
+      }
+    },
+    "апреле" : {
+      "comment" : "Месяц в предложном падеже: «в апреле»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "апреле"
+          }
+        }
+      }
+    },
+    "декабре" : {
+      "comment" : "Месяц в предложном падеже: «в декабре»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "декабре"
+          }
+        }
+      }
+    },
+    "до %lld%%" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "до %lld%%"
+          }
+        }
+      }
+    },
+    "июле" : {
+      "comment" : "Месяц в предложном падеже: «в июле»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "июле"
+          }
+        }
+      }
+    },
+    "июне" : {
+      "comment" : "Месяц в предложном падеже: «в июне»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "июне"
+          }
+        }
+      }
+    },
+    "мае" : {
+      "comment" : "Месяц в предложном падеже: «в мае»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "мае"
+          }
+        }
+      }
+    },
+    "марте" : {
+      "comment" : "Месяц в предложном падеже: «в марте»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "марте"
+          }
+        }
+      }
+    },
+    "ноябре" : {
+      "comment" : "Месяц в предложном падеже: «в ноябре»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ноябре"
+          }
+        }
+      }
+    },
+    "октябре" : {
+      "comment" : "Месяц в предложном падеже: «в октябре»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "октябре"
+          }
+        }
+      }
+    },
+    "сентябре" : {
+      "comment" : "Месяц в предложном падеже: «в сентябре»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "сентябре"
+          }
+        }
+      }
+    },
+    "феврале" : {
+      "comment" : "Месяц в предложном падеже: «в феврале»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "феврале"
+          }
+        }
+      }
+    },
+    "январе" : {
+      "comment" : "Месяц в предложном падеже: «в январе»",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "январе"
+          }
+        }
+      }
+    },
+    "−%lld%%" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "−%lld%%"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

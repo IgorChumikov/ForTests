@@ -69,6 +69,8 @@ struct BankCityView: View {
       .font(BankStyle.Typography.label.weight(.semibold))
       .foregroundStyle(.white)
       .frame(maxWidth: .infinity, minHeight: BankStyle.Size.navigationBar)
+      // Нижнюю часть полосы перекрывают скруглённые углы контента.
+      .padding(.bottom, BankStyle.CornerRadius.sheet)
       .contentShape(.rect)
     }
     .background(.black.opacity(Constants.promoOverlayOpacity))

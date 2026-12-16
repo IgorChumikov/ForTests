@@ -17,13 +17,13 @@ final class ShowcaseViewModel {
   var isGiftPresented = false
   var isSearchPresented = false
   let gift = BankService(
-    title: "Подарок близким",
+    title: String(localized: "Подарок близким"),
     icon: "gift.fill",
-    subtitle: "Отправьте яркую карту, открытку или акцию компании",
+    subtitle: String(localized: "Отправьте яркую карту, открытку или акцию компании"),
     tint: .orange
   )
   let services = ShowcaseViewModel.sampleServices
-  let allServicesShortcut = BankService(title: "Все сервисы", icon: "ellipsis")
+  let allServicesShortcut = BankService(title: String(localized: "Все сервисы"), icon: "ellipsis")
   let rows = ShowcaseViewModel.sampleRows
   let moreServices = ShowcaseViewModel.sampleMoreServices
 
@@ -37,67 +37,67 @@ final class ShowcaseViewModel {
 
 extension ShowcaseViewModel {
   static let sampleServices = [
-    BankService(title: "Безопасность", icon: "shield.lefthalf.filled"),
-    BankService(title: "Найти банкомат", icon: "mappin.and.ellipse"),
-    BankService(title: "Заказать справку", icon: "doc.text.fill"),
+    BankService(title: String(localized: "Безопасность"), icon: "shield.lefthalf.filled"),
+    BankService(title: String(localized: "Найти банкомат"), icon: "mappin.and.ellipse"),
+    BankService(title: String(localized: "Заказать справку"), icon: "doc.text.fill"),
   ]
 
   static let sampleRows = [
     Row(items: [
       BankService(
-        title: "Копить",
+        title: String(localized: "Копить"),
         icon: "lock.square.stack.fill",
-        subtitle: "Вклады, накопительные счета и инвестиционные продукты"
+        subtitle: String(localized: "Вклады, накопительные счета и инвестиционные продукты")
       )
     ]),
     Row(
       items: [
-        BankService(title: "Инвестировать", icon: "chart.bar.fill"),
-        BankService(title: "Взять деньги", icon: "banknote.fill"),
+        BankService(title: String(localized: "Инвестировать"), icon: "chart.bar.fill"),
+        BankService(title: String(localized: "Взять деньги"), icon: "banknote.fill"),
       ],
       height: BankStyle.Size.featureCompact
     ),
     Row(items: [
-      BankService(title: "Оформить карту", icon: "creditcard.fill"),
-      BankService(title: "Страхование", icon: "shield.fill"),
+      BankService(title: String(localized: "Оформить карту"), icon: "creditcard.fill"),
+      BankService(title: String(localized: "Страхование"), icon: "shield.fill"),
     ]),
     Row(items: [
       BankService(
-        title: "Банк для близких",
+        title: String(localized: "Банк для близких"),
         icon: "heart.fill",
-        subtitle: "Совместный счёт, детская карта и допкарты"
+        subtitle: String(localized: "Совместный счёт, детская карта и допкарты")
       )
     ]),
     Row(items: [
-      BankService(title: "Для бизнеса", icon: "building.2.fill"),
-      BankService(title: "Госвыплаты", icon: "building.columns.fill"),
+      BankService(title: String(localized: "Для бизнеса"), icon: "building.2.fill"),
+      BankService(title: String(localized: "Госвыплаты"), icon: "building.columns.fill"),
     ]),
     Row(items: [
       BankService(
-        title: "Сим-карта",
+        title: String(localized: "Сим-карта"),
         icon: "simcard.fill",
-        subtitle: "Защита от мошенников и бесплатные минуты"
+        subtitle: String(localized: "Защита от мошенников и бесплатные минуты")
       )
     ]),
   ]
 
   static let sampleMoreServices = [
     BankService(
-      title: "Работа",
+      title: String(localized: "Работа"),
       icon: "briefcase.fill",
-      subtitle: "Вакансии банка и партнёров",
+      subtitle: String(localized: "Вакансии банка и партнёров"),
       tint: BankStyle.Colors.brand
     ),
     BankService(
-      title: "Подарки",
+      title: String(localized: "Подарки"),
       icon: "gift.fill",
-      subtitle: "Приятно для близких",
+      subtitle: String(localized: "Приятно для близких"),
       tint: BankStyle.Colors.negative
     ),
     BankService(
-      title: "Обучение",
+      title: String(localized: "Обучение"),
       icon: "graduationcap.fill",
-      subtitle: "Курсы и стажировки",
+      subtitle: String(localized: "Курсы и стажировки"),
       tint: BankStyle.Colors.decorPurple
     ),
   ]

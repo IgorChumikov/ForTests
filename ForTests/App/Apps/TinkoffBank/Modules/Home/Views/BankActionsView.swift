@@ -14,16 +14,16 @@ struct BankActionsView: View {
 
   var body: some View {
     HStack(alignment: .top, spacing: BankStyle.Spacing.small) {
-      BankTileView(title: "Перевести\nпо телефону", icon: BankStyle.Icons.transfer) {
+      BankTileView(title: String(localized: "Перевести\nпо телефону"), icon: BankStyle.Icons.transfer) {
         bank.open(.transfer(recipient: nil), forAccountID: accountID)
       }
       BankTileView(title: bank.depositButtonTitle(forAccountID: accountID), icon: BankStyle.Icons.topUp) {
         bank.open(.deposit, forAccountID: accountID)
       }
-      BankTileView(title: "Сканировать\nQR-код", icon: BankStyle.Icons.scan) {
+      BankTileView(title: String(localized: "Сканировать\nQR-код"), icon: BankStyle.Icons.scan) {
         bank.open(.scan, forAccountID: accountID)
       }
-      BankTileView(title: "Оплатить\nайфоном", icon: BankStyle.Icons.pay) {
+      BankTileView(title: String(localized: "Оплатить\nайфоном"), icon: BankStyle.Icons.pay) {
         bank.open(.pay, forAccountID: accountID)
       }
     }

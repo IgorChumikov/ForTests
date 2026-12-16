@@ -85,8 +85,8 @@ final class BankViewModel {
   /// Подпись кнопки пополнения: для зарплатного счёта указывается его название.
   func depositButtonTitle(forAccountID id: Int) -> String {
     account(withID: id)?.name == Constants.payrollAccountName
-      ? "Пополнить\n\(Constants.payrollAccountName)"
-      : "Пополнить\nсчёт"
+      ? String(localized: "Пополнить\n\(Constants.payrollAccountName)")
+      : String(localized: "Пополнить\nсчёт")
   }
 
   /// Счета, с которых можно пополнить выбранный.
@@ -139,7 +139,7 @@ final class BankViewModel {
         let sourceIndex = accountIndex(for: sourceID),
         accounts[sourceIndex].balance >= amount
       else {
-        alertMessage = "Проверьте счёт и доступный остаток"
+        alertMessage = String(localized: "Проверьте счёт и доступный остаток")
         return
       }
       withdraw(amount, at: sourceIndex, title: selectedAccount.name)
@@ -166,7 +166,7 @@ final class BankViewModel {
       let sourceIndex = accountIndex(for: selectedAccountID),
       accounts[sourceIndex].balance >= amount
     else {
-      alertMessage = "Проверьте счёт и доступный остаток"
+      alertMessage = String(localized: "Проверьте счёт и доступный остаток")
       return
     }
     withdraw(amount, at: sourceIndex, title: recipient)
@@ -215,7 +215,7 @@ final class BankViewModel {
 
   private func isValid(amount: Int) -> Bool {
     guard Constants.amountRange.contains(amount) else {
-      alertMessage = "Введите сумму от 1 до 1 000 000 ₽"
+      alertMessage = String(localized: "Введите сумму от 1 до 1 000 000 ₽")
       return false
     }
     return true
@@ -237,6 +237,6 @@ final class BankViewModel {
 
   private func finishOperation(amount: Int) {
     presentedSheet = nil
-    alertMessage = "Демооперация выполнена на \(amount.rubles)"
+    alertMessage = String(localized: "Демооперация выполнена на \(amount.rubles)")
   }
 }

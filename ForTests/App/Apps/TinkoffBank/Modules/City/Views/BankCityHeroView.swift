@@ -5,7 +5,7 @@ struct BankCityHeroView: View {
   // MARK: - Constants
 
   private enum Constants {
-    static let title = "Дарим тысячи ценных призов каждые 2 недели"
+    static let title = String(localized: "Дарим тысячи ценных призов каждые 2 недели")
     static let coinsFillOpacity = 0.18
     static let illustrationScale: CGFloat = 0.85
     static let snowflakeOpacity = 0.5

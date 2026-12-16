@@ -17,10 +17,14 @@ final class ExploreViewModel {
   var selectedCategory: String?
   let categories = ["Техника", "Красота", "Дом", "Одежда"]
 
-  var bannerTitle: String { kind == .shopping ? "Зимние скидки" : "До 10% за путешествия" }
+  var bannerTitle: String {
+    kind == .shopping ? String(localized: "Зимние скидки") : String(localized: "До 10% за путешествия")
+  }
   var bannerIcon: String { kind == .shopping ? "bag.fill" : "airplane" }
   var bannerColor: Color { kind == .shopping ? .purple : .cyan }
-  var sectionTitle: String { kind == .shopping ? "Популярные товары" : "Популярные маршруты" }
+  var sectionTitle: String {
+    kind == .shopping ? String(localized: "Популярные товары") : String(localized: "Популярные маршруты")
+  }
   var itemIcon: String { kind == .shopping ? "bag" : "tram.fill" }
   var itemColor: Color { kind == .shopping ? .pink : .blue }
 

@@ -94,7 +94,7 @@ final class ChatViewModel {
       messages.append(
         BankChatMessage(
           author: .support,
-          text: "Не удалось получить ответ. Попробуйте ещё раз.",
+          text: String(localized: "Не удалось получить ответ. Попробуйте ещё раз."),
           date: now()
         )
       )

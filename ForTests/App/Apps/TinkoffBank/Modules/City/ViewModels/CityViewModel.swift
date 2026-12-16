@@ -18,25 +18,25 @@ final class CityViewModel {
   let stores = CityViewModel.sampleStores
   let groceries = CityViewModel.sampleGroceries
   let prize = BankService(
-    title: "Призы каждые 2 недели",
+    title: String(localized: "Призы каждые 2 недели"),
     icon: "gift.fill",
-    subtitle: "Покупайте в Городе, получайте билеты и участвуйте в розыгрышах",
+    subtitle: String(localized: "Покупайте в Городе, получайте билеты и участвуйте в розыгрышах"),
     tint: BankStyle.Colors.positive
   )
   let promoCodes = BankService(
-    title: "Ваши промокоды",
+    title: String(localized: "Ваши промокоды"),
     icon: "ticket.fill",
-    subtitle: "Скидки партнёров на ваш выбор"
+    subtitle: String(localized: "Скидки партнёров на ваш выбор")
   )
-  let orders = BankService(title: "Заказы", icon: "bag.fill", subtitle: "Покупки и бронирования")
+  let orders = BankService(title: String(localized: "Заказы"), icon: "bag.fill", subtitle: String(localized: "Покупки и бронирования"))
   let delivery = BankService(
-    title: "Ужин, завтрак и ещё немного",
+    title: String(localized: "Ужин, завтрак и ещё немного"),
     icon: "fork.knife",
-    subtitle: "Закажите в Гастрономе с доставкой на дом",
+    subtitle: String(localized: "Закажите в Гастрономе с доставкой на дом"),
     tint: BankStyle.Colors.positive
   )
   let lottery = BankService(
-    title: "10 000 000 ₽ на счёт и другие призы в Призограде",
+    title: String(localized: "10 000 000 ₽ на счёт и другие призы в Призограде"),
     icon: "banknote.fill",
     tint: BankStyle.Colors.positive
   )
@@ -59,31 +59,31 @@ final class CityViewModel {
 
 extension CityViewModel {
   static let sampleFeaturedCategory = BankCategory(
-    service: BankService(title: "Супермаркеты", icon: "basket.fill", tint: .orange),
+    service: BankService(title: String(localized: "Супермаркеты"), icon: "basket.fill", tint: .orange),
     cashback: 34,
     fill: BankStyle.Colors.positive.opacity(0.1)
   )
 
   static let sampleCategories = [
     BankCategory(
-      service: BankService(title: "Топливо", icon: "fuelpump.fill"),
+      service: BankService(title: String(localized: "Топливо"), icon: "fuelpump.fill"),
       cashback: 17,
       fill: BankStyle.Colors.accent.opacity(0.1)
     ),
     BankCategory(
-      service: BankService(title: "Шопинг", icon: "bag.fill", tint: BankStyle.Colors.decorPurple),
+      service: BankService(title: String(localized: "Шопинг"), icon: "bag.fill", tint: BankStyle.Colors.decorPurple),
       cashback: 42,
       fill: BankStyle.Colors.decorPurple.opacity(0.16)
     ),
   ]
 
   static let sampleQuickLinks = [
-    BankService(title: "Путешествия", icon: "airplane", tint: BankStyle.Colors.decorOrange),
-    BankService(title: "Афиша", icon: "theatermasks.fill", tint: .pink),
-    BankService(title: "Отели", icon: "bed.double.fill", tint: BankStyle.Colors.decorOrange),
-    BankService(title: "Призоград", icon: "gift.fill", tint: BankStyle.Colors.decorPurple),
-    BankService(title: "Купить авто", icon: "car.fill", tint: .gray),
-    BankService(title: "Рестораны", icon: "fork.knife", tint: .red),
+    BankService(title: String(localized: "Путешествия"), icon: "airplane", tint: BankStyle.Colors.decorOrange),
+    BankService(title: String(localized: "Афиша"), icon: "theatermasks.fill", tint: .pink),
+    BankService(title: String(localized: "Отели"), icon: "bed.double.fill", tint: BankStyle.Colors.decorOrange),
+    BankService(title: String(localized: "Призоград"), icon: "gift.fill", tint: BankStyle.Colors.decorPurple),
+    BankService(title: String(localized: "Купить авто"), icon: "car.fill", tint: .gray),
+    BankService(title: String(localized: "Рестораны"), icon: "fork.knife", tint: .red),
   ]
 
   static let sampleShoppingProducts = [

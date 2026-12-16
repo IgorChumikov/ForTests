@@ -7,7 +7,7 @@ struct BankHistoryView: View {
   private enum Constants {
     static let offerHeight: CGFloat = 80
     static let offerWidth: CGFloat = 210
-    static let offers = ["Рассрочка", "Налоговый вычет"]
+    static let offers = [String(localized: "Рассрочка"), String(localized: "Налоговый вычет")]
   }
 
   // MARK: - Private Properties
@@ -89,7 +89,7 @@ struct BankHistoryView: View {
 
   // MARK: - Private Methods
 
-  private func totalPanel(title: String, amounts: [Int]) -> some View {
+  private func totalPanel(title: LocalizedStringKey, amounts: [Int]) -> some View {
     BankPanelView {
       Text(title)
       Text(amounts.reduce(0, +).rubles)

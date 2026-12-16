@@ -5,7 +5,7 @@ struct BankChatBubbleView: View {
   // MARK: - Public Properties
 
   let message: BankChatMessage
-  var authorTitle = "Ассистент поддержки"
+  var authorTitle = String(localized: "Ассистент поддержки")
   var onAction: (String) -> Void = { _ in }
 
   // MARK: - Private Properties
@@ -17,6 +17,7 @@ struct BankChatBubbleView: View {
     let options = AttributedString.MarkdownParsingOptions(
       interpretedSyntax: .inlineOnlyPreservingWhitespace
     )
+    // Некорректная разметка не ошибка: показываем исходный текст как есть.
     return (try? AttributedString(markdown: message.text, options: options))
       ?? AttributedString(message.text)
   }

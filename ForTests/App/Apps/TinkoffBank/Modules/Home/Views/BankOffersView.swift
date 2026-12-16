@@ -5,7 +5,12 @@ struct BankOffersView: View {
   // MARK: - Constants
 
   private enum Constants {
-    static let products = ["Взять деньги", "Копить", "Инвестиции", "Выпустить карту"]
+    static let products = [
+      String(localized: "Взять деньги"),
+      String(localized: "Копить"),
+      String(localized: "Инвестиции"),
+      String(localized: "Выпустить карту"),
+    ]
     static let productHeight: CGFloat = 110
     static let gridSpacing: CGFloat = 10
   }
@@ -28,7 +33,7 @@ struct BankOffersView: View {
       }
     }
     sectionTitle("Дом")
-    BankOfferView(title: "Мой дом · Добавить платежи", icon: "sofa.fill", color: .orange)
+    BankOfferView(title: String(localized: "Мой дом · Добавить платежи"), icon: "sofa.fill", color: .orange)
     sectionTitle("Путешествия")
     BankExploreView(kind: .travel)
     sectionTitle("Шопинг")
@@ -37,7 +42,7 @@ struct BankOffersView: View {
 
   // MARK: - Private Methods
 
-  private func sectionTitle(_ title: String) -> some View {
+  private func sectionTitle(_ title: LocalizedStringKey) -> some View {
     Text(title)
       .font(.title.bold())
   }

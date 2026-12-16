@@ -18,7 +18,10 @@ struct BankCityGroceryView: View {
 
   var body: some View {
     BankPanelView {
-      BankSectionHeaderView("Доставка из магазинов", overline: "Супермаркеты")
+      BankSectionHeaderView(
+        String(localized: "Доставка из магазинов"),
+        overline: String(localized: "Супермаркеты")
+      )
       stores
       deliveryPromo
       groceries

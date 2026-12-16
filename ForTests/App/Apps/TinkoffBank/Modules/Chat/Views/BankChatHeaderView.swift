@@ -4,8 +4,8 @@ import SwiftUI
 struct BankChatHeaderView: View {
   // MARK: - Public Properties
 
-  var title = "Поддержка"
-  var status = "Мы рядом 24/7"
+  var title = String(localized: "Поддержка")
+  var status = String(localized: "Мы рядом 24/7")
   let onCall: () -> Void
   let onVideoCall: () -> Void
 

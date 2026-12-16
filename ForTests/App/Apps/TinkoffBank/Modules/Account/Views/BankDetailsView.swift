@@ -9,8 +9,17 @@ struct BankDetailsView: View {
     static let offerHeight: CGFloat = 120
     static let offerWidth: CGFloat = 135
     static let incomeTileWidth: CGFloat = 82
-    static let bonusOffers = ["До 30%", "Категории месяца", "Партнёры"]
-    static let incomeSources = ["Зарплата", "Пенсия", "Выплаты", "Пособия"]
+    static let bonusOffers = [
+      String(localized: "До 30%"),
+      String(localized: "Категории месяца"),
+      String(localized: "Партнёры"),
+    ]
+    static let incomeSources = [
+      String(localized: "Зарплата"),
+      String(localized: "Пенсия"),
+      String(localized: "Выплаты"),
+      String(localized: "Пособия"),
+    ]
     static let otherBanksLimit = 100_000
     static let ownATMLimit = 500_000
   }
@@ -78,7 +87,7 @@ struct BankDetailsView: View {
       BankCarouselView {
         ForEach(account.cards, id: \.self) { digits in
           Button {
-            bank.alertMessage = "Карта •• " + digits
+            bank.alertMessage = String(localized: "Карта •• \(digits)")
           } label: {
             BankCardView(digits: digits, color: .teal)
               .frame(width: Constants.cardWidth)
@@ -116,7 +125,7 @@ struct BankDetailsView: View {
       BankCarouselView {
         ForEach(Constants.incomeSources, id: \.self) { name in
           BankTileView(title: name, icon: "banknote") {
-            bank.alertMessage = name + " · договор " + contractNumber
+            bank.alertMessage = String(localized: "\(name) · договор \(contractNumber)")
           }
           .frame(width: Constants.incomeTileWidth)
         }
@@ -134,21 +143,21 @@ struct BankDetailsView: View {
       Text("Лимиты на снятие")
         .font(BankStyle.Typography.cardTitle)
       Label(
-        Constants.otherBanksLimit.rubles + " в других банках",
+        "\(Constants.otherBanksLimit.rubles) в других банках",
         systemImage: "gauge.with.dots.needle.67percent"
       )
       Label(
-        Constants.ownATMLimit.rubles + " в своих банкоматах",
+        "\(Constants.ownATMLimit.rubles) в своих банкоматах",
         systemImage: "gauge.with.dots.needle.67percent"
       )
-      Button("Все лимиты") { bank.alertMessage = "Переводы до 1 000 000 ₽ за операцию" }
+      Button("Все лимиты") { bank.alertMessage = String(localized: "Переводы до 1 000 000 ₽ за операцию") }
     }
   }
 
   private var requisitesPanel: some View {
     BankPanelView {
-      ShareLink(item: "Демо · Договор " + contractNumber) {
-        Label("Реквизиты · " + contractNumber, systemImage: "square.and.arrow.up")
+      ShareLink(item: String(localized: "Демо · Договор \(contractNumber)")) {
+        Label("Реквизиты · \(contractNumber)", systemImage: "square.and.arrow.up")
       }
       HStack(spacing: BankStyle.Spacing.small) {
         Button("QR-код") { bank.presentedSheet = .scan }
@@ -163,11 +172,11 @@ struct BankDetailsView: View {
       Text("Детали счёта")
         .font(BankStyle.Typography.cardTitle)
       NavigationLink("Выписка по счёту") { BankHistoryView(accountID: accountID) }
-      Button("Тариф") { bank.alertMessage = "Обслуживание · 0 ₽ в месяц" }
+      Button("Тариф") { bank.alertMessage = String(localized: "Обслуживание · 0 ₽ в месяц") }
       Button("Заказать справку") {
-        bank.alertMessage = "Остаток на счёте · " + account.balance.rubles
+        bank.alertMessage = String(localized: "Остаток на счёте · \(account.balance.rubles)")
       }
-      Button("Услуги") { bank.alertMessage = "Уведомления подключены" }
+      Button("Услуги") { bank.alertMessage = String(localized: "Уведомления подключены") }
       if !account.cards.isEmpty {
         Button(
           account.isBlocked ? "Разблокировать карту" : "Заблокировать карту",

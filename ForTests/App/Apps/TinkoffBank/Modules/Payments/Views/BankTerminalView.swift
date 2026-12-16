@@ -32,10 +32,10 @@ struct BankTerminalView: View {
 
   private var statusTitle: String {
     switch (mode, isReadCompleted) {
-    case (.scan, true): "Тестовый QR · 150 ₽"
-    case (.scan, false): "Сканирование QR-кода"
-    case (.pay, true): "Терминал обнаружен"
-    case (.pay, false): "Поднесите телефон к терминалу"
+    case (.scan, true): String(localized: "Тестовый QR · 150 ₽")
+    case (.scan, false): String(localized: "Сканирование QR-кода")
+    case (.pay, true): String(localized: "Терминал обнаружен")
+    case (.pay, false): String(localized: "Поднесите телефон к терминалу")
     }
   }
 
@@ -91,7 +91,7 @@ struct BankTerminalView: View {
       Picker("Счёт", selection: $bank.selectedAccountID) {
         ForEach(bank.accounts) { Text($0.name).tag($0.id) }
       }
-      Button(isBalanceHidden ? "Показать баланс" : bank.selectedAccount.balance.rubles) {
+      Button(isBalanceHidden ? String(localized: "Показать баланс") : bank.selectedAccount.balance.rubles) {
         isBalanceHidden.toggle()
       }
     }

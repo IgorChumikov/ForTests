@@ -38,7 +38,7 @@ struct BankCashbackBadgeView: View {
 
 extension BankCashbackBadgeView {
   init(upTo percent: Int) {
-    self.init(text: "до \(percent)%")
+    self.init(text: String(localized: "до \(percent)%"))
   }
 
   init(points: Int) {

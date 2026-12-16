@@ -70,54 +70,54 @@ extension PaymentsViewModel {
     BankService(
       title: "Зарубежный банк",
       icon: "globe",
-      subtitle: "Шаблон перевода",
+      subtitle: String(localized: "Шаблон перевода"),
       tint: BankStyle.Colors.positive
     ),
     BankService(
       title: "Анна М.",
       icon: "checkmark.circle.fill",
-      subtitle: "Перевод по телефону",
+      subtitle: String(localized: "Перевод по телефону"),
       tint: BankStyle.Colors.positive
     ),
   ]
 
   static let sampleQuickLinks = [
-    BankService(title: "На оплату", icon: "doc.text.fill", subtitle: "Счета, штрафы и налоги"),
+    BankService(title: String(localized: "На оплату"), icon: "doc.text.fill", subtitle: String(localized: "Счета, штрафы и налоги")),
     BankService(
-      title: "Регулярные",
+      title: String(localized: "Регулярные"),
       icon: "arrow.triangle.2.circlepath",
-      subtitle: "Автоплатежи и подписки"
+      subtitle: String(localized: "Автоплатежи и подписки")
     ),
   ]
 
   static let sampleSections = [
     BankServiceSection(
-      title: "Переводы",
+      title: String(localized: "Переводы"),
       services: [
-        BankService(title: "Между счетами", icon: "arrow.left.arrow.right", sheet: .deposit),
-        BankService(title: "По номеру карты", icon: "creditcard.fill"),
-        BankService(title: "В другую страну", icon: "globe.europe.africa.fill"),
-        BankService(title: "По реквизитам", icon: "rublesign.circle.fill"),
-        BankService(title: "По телефону", icon: "phone.fill", sheet: .transfer(recipient: nil)),
+        BankService(title: String(localized: "Между счетами"), icon: "arrow.left.arrow.right", sheet: .deposit),
+        BankService(title: String(localized: "По номеру карты"), icon: "creditcard.fill"),
+        BankService(title: String(localized: "В другую страну"), icon: "globe.europe.africa.fill"),
+        BankService(title: String(localized: "По реквизитам"), icon: "rublesign.circle.fill"),
+        BankService(title: String(localized: "По телефону"), icon: "phone.fill", sheet: .transfer(recipient: nil)),
       ]
     ),
     BankServiceSection(
-      title: "Платежи",
+      title: String(localized: "Платежи"),
       services: [
-        BankService(title: "Мобильная связь", icon: "iphone"),
-        BankService(title: "ЖКХ", icon: "house.fill"),
-        BankService(title: "Игры", icon: "gamecontroller.fill"),
-        BankService(title: "Онлайн-сервисы", icon: "play.rectangle.fill"),
-        BankService(title: "Интернет и ТВ", icon: "wifi"),
-        BankService(title: "Штрафы", icon: "car.fill"),
-        BankService(title: "Налоги", icon: "building.columns.fill"),
+        BankService(title: String(localized: "Мобильная связь"), icon: "iphone"),
+        BankService(title: String(localized: "ЖКХ"), icon: "house.fill"),
+        BankService(title: String(localized: "Игры"), icon: "gamecontroller.fill"),
+        BankService(title: String(localized: "Онлайн-сервисы"), icon: "play.rectangle.fill"),
+        BankService(title: String(localized: "Интернет и ТВ"), icon: "wifi"),
+        BankService(title: String(localized: "Штрафы"), icon: "car.fill"),
+        BankService(title: String(localized: "Налоги"), icon: "building.columns.fill"),
       ]
     ),
     BankServiceSection(
-      title: "Действия",
+      title: String(localized: "Действия"),
       services: [
-        BankService(title: "Запросить деньги", icon: "arrow.down.circle.fill"),
-        BankService(title: "Снять наличные", icon: "banknote.fill"),
+        BankService(title: String(localized: "Запросить деньги"), icon: "arrow.down.circle.fill"),
+        BankService(title: String(localized: "Снять наличные"), icon: "banknote.fill"),
       ],
       showsAllButton: false
     ),

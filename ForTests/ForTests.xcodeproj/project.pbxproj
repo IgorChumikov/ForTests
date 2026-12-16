@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		2656CC61D7B06715BE0D7D3A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 528516228D26BA62C1617371 /* Localizable.xcstrings */; };
+		F28174B0AC3C72DFC0D9D138 /* TestClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66299B9D67F7DCC5564B9962 /* TestClock.swift */; };
+		F36EE1ADF866807CF4032D7A /* BankAccount+Stub.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67266C48F5FA11831FCD608 /* BankAccount+Stub.swift */; };
+		D4F80C305462C30BB10758C6 /* StubSupportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F3BBF2CC46CDFD4DB872E2 /* StubSupportService.swift */; };
+		87E4D51E574DC7F49C811326 /* BankProductTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC04D0EB04240902786B9A67 /* BankProductTests.swift */; };
+		6A62A03E836AD5E784C8BEEE /* DateMonthNameTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE65DFFF15EACA682DD8827 /* DateMonthNameTests.swift */; };
+		3B7EC543FE32B29258154701 /* BankTransferViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE7630A534EA99CB16D63EA /* BankTransferViewModelTests.swift */; };
+		1153A6925DDDE6DFB8B20EFD /* BankViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D7EE166DFCBABF80958E168 /* BankViewModelTests.swift */; };
+		597B85298CB2FD285068DAE8 /* ChatViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7E758852E942766A0481AF0 /* ChatViewModelTests.swift */; };
+		568DDE327E0CC8098B1E9668 /* PaymentsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F7DA520ABBCD5D2E0DB5B85 /* PaymentsViewModelTests.swift */; };
 		0514E60AAAC5C793659D1CE1 /* BankRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2F78F04B2F4E4C950D6F87 /* BankRootView.swift */; };
 		0DE5EB7534E707713DD5086F /* BankRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE2F78F04B2F4E4C950D6F87 /* BankRootView.swift */; };
 		D5FED3721DDC1CA384988BAC /* TinkoffBankApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85172BAC1D57A0BD3113EA77 /* TinkoffBankApp.swift */; };
@@ -918,6 +928,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		E4CF1A39CA6E42A098CE6F33 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AC72FA582B513E2C009E60AB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5485CDA4A3FE71A9B286FD5A;
+			remoteInfo = TinkoffBank;
+		};
 		AC8A4ED23025F1670098FEF4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 5350DCC8D0474BCFF0B92800 /* SwiftConcurrencyBootcamp.xcodeproj */;
@@ -963,6 +980,17 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		528516228D26BA62C1617371 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		66299B9D67F7DCC5564B9962 /* TestClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestClock.swift; sourceTree = "<group>"; };
+		E67266C48F5FA11831FCD608 /* BankAccount+Stub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BankAccount+Stub.swift"; sourceTree = "<group>"; };
+		E2F3BBF2CC46CDFD4DB872E2 /* StubSupportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StubSupportService.swift; sourceTree = "<group>"; };
+		CC04D0EB04240902786B9A67 /* BankProductTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankProductTests.swift; sourceTree = "<group>"; };
+		2AE65DFFF15EACA682DD8827 /* DateMonthNameTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DateMonthNameTests.swift; sourceTree = "<group>"; };
+		4BE7630A534EA99CB16D63EA /* BankTransferViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankTransferViewModelTests.swift; sourceTree = "<group>"; };
+		9D7EE166DFCBABF80958E168 /* BankViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankViewModelTests.swift; sourceTree = "<group>"; };
+		B7E758852E942766A0481AF0 /* ChatViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModelTests.swift; sourceTree = "<group>"; };
+		8F7DA520ABBCD5D2E0DB5B85 /* PaymentsViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentsViewModelTests.swift; sourceTree = "<group>"; };
+		61B6139C1AAA48E4B1F38313 /* TinkoffBankTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TinkoffBankTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		CE2F78F04B2F4E4C950D6F87 /* BankRootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRootView.swift; sourceTree = "<group>"; };
 		85172BAC1D57A0BD3113EA77 /* TinkoffBankApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TinkoffBankApp.swift; sourceTree = "<group>"; };
 		89C8E7B2F1D711B547635538 /* BankAccountRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAccountRowView.swift; sourceTree = "<group>"; };
@@ -1799,6 +1827,13 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		49A5A7F5E1F37C5540617015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AC72FA5D2B513E2C009E60AB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -1820,6 +1855,62 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9D6F325B1A3423D122D6C322 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				528516228D26BA62C1617371 /* Localizable.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		0AC04F98A3544386DDDDE2D1 /* Helpers */ = {
+			isa = PBXGroup;
+			children = (
+				66299B9D67F7DCC5564B9962 /* TestClock.swift */,
+			);
+			path = Helpers;
+			sourceTree = "<group>";
+		};
+		11014ADF560F046FDBE3C748 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				E67266C48F5FA11831FCD608 /* BankAccount+Stub.swift */,
+				E2F3BBF2CC46CDFD4DB872E2 /* StubSupportService.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		A3350E23C2D1B0EA68B227A0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CC04D0EB04240902786B9A67 /* BankProductTests.swift */,
+				2AE65DFFF15EACA682DD8827 /* DateMonthNameTests.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E282D29C570AA5FD61EDBEF2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				4BE7630A534EA99CB16D63EA /* BankTransferViewModelTests.swift */,
+				9D7EE166DFCBABF80958E168 /* BankViewModelTests.swift */,
+				B7E758852E942766A0481AF0 /* ChatViewModelTests.swift */,
+				8F7DA520ABBCD5D2E0DB5B85 /* PaymentsViewModelTests.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9503980644A2CF58C797EDA0 /* TinkoffBankTests */ = {
+			isa = PBXGroup;
+			children = (
+				0AC04F98A3544386DDDDE2D1 /* Helpers */,
+				11014ADF560F046FDBE3C748 /* Mocks */,
+				A3350E23C2D1B0EA68B227A0 /* Models */,
+				E282D29C570AA5FD61EDBEF2 /* ViewModels */,
+			);
+			path = TinkoffBankTests;
+			sourceTree = "<group>";
+		};
 		656EC2BD4C65E8EDE0BFD247 /* App */ = {
 			isa = PBXGroup;
 			children = (
@@ -3836,6 +3927,7 @@
 				682BD482DC14BCEAECAB13A4 /* Extensions */,
 				0E6F594D6A1DFBA82050AEC3 /* Models */,
 				D397E1B420836B9824E0046D /* Modules */,
+				9D6F325B1A3423D122D6C322 /* Resources */,
 				04C7C9DC54427DE9DB1D9350 /* Services */,
 				50A1270C886D8F8931CE86E9 /* ViewModels */,
 				D85C48603099FE3168F25225 /* Apache-2.0.txt */,
@@ -4211,6 +4303,7 @@
 		AC72FA572B513E2C009E60AB = {
 			isa = PBXGroup;
 			children = (
+				9503980644A2CF58C797EDA0 /* TinkoffBankTests */,
 				AC9611A12DDB22D900398A1F /* App */,
 				AC72FA622B513E2C009E60AB /* ForTests */,
 				AC72FA612B513E2C009E60AB /* Products */,
@@ -4222,6 +4315,7 @@
 		AC72FA612B513E2C009E60AB /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				61B6139C1AAA48E4B1F38313 /* TinkoffBankTests.xctest */,
 				AC72FA602B513E2C009E60AB /* ForTests.app */,
 				775507A9594EB25529F3D250 /* TinkoffBank.app */,
 			);
@@ -6662,6 +6756,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		B6B1391301AE6F59FB0684F0 /* TinkoffBankTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FA438F6CC0A5BBC5644B7DE5 /* Build configuration list for PBXNativeTarget "TinkoffBankTests" */;
+			buildPhases = (
+				D3357944BEAF1E603B796696 /* Sources */,
+				49A5A7F5E1F37C5540617015 /* Frameworks */,
+				09A7929B9DD6018D24844D71 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				048CA018BC38478DF1ED29B9 /* PBXTargetDependency */,
+			);
+			name = TinkoffBankTests;
+			productName = TinkoffBankTests;
+			productReference = 61B6139C1AAA48E4B1F38313 /* TinkoffBankTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		5485CDA4A3FE71A9B286FD5A /* TinkoffBank */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 16FA067BD335298348E73ED0 /* Build configuration list for PBXNativeTarget "TinkoffBank" */;
@@ -6723,6 +6835,7 @@
 			knownRegions = (
 				en,
 				Base,
+				ru,
 			);
 			mainGroup = AC72FA572B513E2C009E60AB;
 			packageReferences = (
@@ -6762,6 +6875,7 @@
 			targets = (
 				AC72FA5F2B513E2C009E60AB /* ForTests */,
 				5485CDA4A3FE71A9B286FD5A /* TinkoffBank */,
+				B6B1391301AE6F59FB0684F0 /* TinkoffBankTests */,
 			);
 		};
 /* End PBXProject section */
@@ -6812,6 +6926,13 @@
 /* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
+		09A7929B9DD6018D24844D71 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AC72FA5E2B513E2C009E60AB /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -6829,12 +6950,29 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2656CC61D7B06715BE0D7D3A /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		D3357944BEAF1E603B796696 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F28174B0AC3C72DFC0D9D138 /* TestClock.swift in Sources */,
+				F36EE1ADF866807CF4032D7A /* BankAccount+Stub.swift in Sources */,
+				D4F80C305462C30BB10758C6 /* StubSupportService.swift in Sources */,
+				87E4D51E574DC7F49C811326 /* BankProductTests.swift in Sources */,
+				6A62A03E836AD5E784C8BEEE /* DateMonthNameTests.swift in Sources */,
+				3B7EC543FE32B29258154701 /* BankTransferViewModelTests.swift in Sources */,
+				1153A6925DDDE6DFB8B20EFD /* BankViewModelTests.swift in Sources */,
+				597B85298CB2FD285068DAE8 /* ChatViewModelTests.swift in Sources */,
+				568DDE327E0CC8098B1E9668 /* PaymentsViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		AC72FA5C2B513E2C009E60AB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -7749,13 +7887,52 @@
 		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		048CA018BC38478DF1ED29B9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5485CDA4A3FE71A9B286FD5A /* TinkoffBank */;
+			targetProxy = E4CF1A39CA6E42A098CE6F33 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		87EBA21DB2A8166AE01DC14A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinkoffBank.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinkoffBank";
+			};
+			name = Debug;
+		};
+		50039AFFE171670B22403195 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemoTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TinkoffBank.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TinkoffBank";
+			};
+			name = Release;
+		};
 		0931B74982851AE2CBE54BA1 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				DEVELOPMENT_LANGUAGE = ru;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Банк Демо";
@@ -7769,6 +7946,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemo;
 				PRODUCT_NAME = TinkoffBank;
 				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -7969,6 +8147,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				DEVELOPMENT_LANGUAGE = ru;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_CFBundleDisplayName = "Банк Демо";
@@ -7982,6 +8161,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemo;
 				PRODUCT_NAME = TinkoffBank;
 				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = 1;
 				VALIDATE_PRODUCT = YES;
@@ -7991,6 +8171,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		FA438F6CC0A5BBC5644B7DE5 /* Build configuration list for PBXNativeTarget "TinkoffBankTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				87EBA21DB2A8166AE01DC14A /* Debug */,
+				50039AFFE171670B22403195 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		16FA067BD335298348E73ED0 /* Build configuration list for PBXNativeTarget "TinkoffBank" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

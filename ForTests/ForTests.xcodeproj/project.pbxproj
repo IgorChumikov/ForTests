@@ -8,9 +8,11 @@
 
 /* Begin PBXBuildFile section */
 		0187CF48E5BFF43C6CCC665B /* AdvancedTabBarItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0FCF84F34D072712EE8CBBA /* AdvancedTabBarItem.swift */; };
+		025FBA426A7BC2A8EBFDA34B /* BankPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EAC668DE5D6813DFB2AA158 /* BankPanel.swift */; };
 		029446FED304C6377D65436F /* CryptoCourseCoinImageViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10F4A9C5CC41396E08CFE012 /* CryptoCourseCoinImageViewModel.swift */; };
 		0343BFE1335C7FF89BA74705 /* CryptoCourseCoinImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D629663A34BBFB0B836AAD8 /* CryptoCourseCoinImageView.swift */; };
 		0370C1251D15ECE82D3245D0 /* CryptoCourseHomeStatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F196FB59B6C39DE6CF4C664 /* CryptoCourseHomeStatsView.swift */; };
+		039056FB3A48FD9A7BBDF7C6 /* BankCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E31D52E374893C12C2DCCA7 /* BankCard.swift */; };
 		048EA81168620730CD9C3DC5 /* ConcurrencyCourseDoCatchTryThrowsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7416C15E94982AF200C8D0BC /* ConcurrencyCourseDoCatchTryThrowsBootcamp.swift */; };
 		05DF063961BE9936925DA9F8 /* SUIBootcampContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8C19474548C0222A9A4DC07 /* SUIBootcampContentView.swift */; };
 		06A9F0CDF377B9559E4FBEB7 /* CryptoCourseLaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26FD5E04EEFAADFBF9ED835C /* CryptoCourseLaunchView.swift */; };
@@ -22,11 +24,13 @@
 		0A9463D53688951A21BEC1CF /* CryptoCoursePortfolioView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 358FC0B079B7199DCC025C68 /* CryptoCoursePortfolioView.swift */; };
 		0AA27E592B1C24D29B24C7E8 /* ContinuedCourseDownloadWithCombine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE0552195D63E4A96920B416 /* ContinuedCourseDownloadWithCombine.swift */; };
 		0B358353B127770765A348DD /* ViewBuilderBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5F4C67826B4AF641AB4E02D /* ViewBuilderBootcamp.swift */; };
+		0D38548F5B5A5E97EEB2C69F /* BankCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 510E92956FD4E60B5CFC918F /* BankCarousel.swift */; };
 		0E171860D43F43C071FAE524 /* ContinuedCourseDownloadingImagesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B6DECBD5E2B12713D523B4F /* ContinuedCourseDownloadingImagesViewModel.swift */; };
 		0EAA568485D90DA4EEF71C75 /* CryptoCoursePortfolioDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 322D88B5D9471B170C563DEA /* CryptoCoursePortfolioDataService.swift */; };
 		0EB4EB3C418456764F1C4065 /* MapCourseLocationsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E193519C8F8F1A78483E6AF0 /* MapCourseLocationsViewModel.swift */; };
 		0EBA43F8FD7ED9899D0175C2 /* SUIBootcampListSwipeActionsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCBE7B9B64BB458A35053317 /* SUIBootcampListSwipeActionsBootcamp.swift */; };
 		1042F6F7545657DD8B0225A2 /* ContinuedCourseSoundsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CE7D383634744A7290F4B0F /* ContinuedCourseSoundsBootcamp.swift */; };
+		10772D1D7983976D59AFF6EB /* BankRoot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EDFCDCDB979288AD236C3E1 /* BankRoot.swift */; };
 		11A3798274D9E1909C176BC6 /* SUIBootcampStateBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 315A3C5C12F93CAFB3730930 /* SUIBootcampStateBootcamp.swift */; };
 		1208E138F309B610AA0E36AE /* SUIBootcampTextfieldBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABDFB33EA2D79E130C7321A8 /* SUIBootcampTextfieldBootcamp.swift */; };
 		13BAF6D2B0B8137BFF4197CA /* ContinuedCourseCoreDataRelationshipsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DAEA9F83A3338E84B753A84 /* ContinuedCourseCoreDataRelationshipsBootcamp.swift */; };
@@ -38,6 +42,7 @@
 		18DAD50C7DC11317A5C79A9F /* SUIBootcampViewThatFitsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B611C32C3FD96346048BA3FA /* SUIBootcampViewThatFitsBootcamp.swift */; };
 		1A116F93E66BD2FB40CE80B1 /* AdvancedCombineBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BB2523D56B384A5DBEFFE2A /* AdvancedCombineBootcamp.swift */; };
 		1A1E266BDFD78662AE4E1236 /* SUIBootcampFocusStateBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 440F3A4F4AA18F4BD6E94000 /* SUIBootcampFocusStateBootcamp.swift */; };
+		1A8697187E2E64AAD3313E71 /* BankViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D7FFDDF7EF35FB76F2C80AB /* BankViewModel.swift */; };
 		1C2A92A46FF1806076FF4090 /* SUIBootcampTextSelectionBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D4DB2200CA10477065DAB9 /* SUIBootcampTextSelectionBootcamp.swift */; };
 		1C6ADE169639778B141B5F11 /* AdvancedCustomTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D08BC29270F9A2269BBE57 /* AdvancedCustomTabBarView.swift */; };
 		1F39EC91705E003383778852 /* SUIBootcampConditionalBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A8720F29C16839D09E2022C /* SUIBootcampConditionalBootcamp.swift */; };
@@ -48,11 +53,16 @@
 		226592A06C5E999A82CFBBC9 /* SUIBootcampExtractSubviewsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 552FFA1296C07481BFB6261B /* SUIBootcampExtractSubviewsBootcamp.swift */; };
 		234376362447CD6F38D9CB04 /* SUIBootcampContentUnavailableViewBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7E8EC7EAE7480ADD31ECAE3 /* SUIBootcampContentUnavailableViewBootcamp.swift */; };
 		2397F10A0BEBE73528DD70A7 /* CryptoCourseDate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ADAB00F85D55CCF3B59C466 /* CryptoCourseDate.swift */; };
+		242E4C8FF8EF572214EFA958 /* BankStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8094BC430193AAA9B8D19214 /* BankStyle.swift */; };
 		25A05DEEA4464DEF9E31DD64 /* TodoCourseLaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 73FBC072211D6641CC2C4F7E /* TodoCourseLaunchScreen.storyboard */; };
+		26D0967EB0E191DBAD0137C1 /* BankHistory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3382B22E174C115EE1DBDDF8 /* BankHistory.swift */; };
 		294EC2E045BB87DA04FFDA08 /* ConcurrencyCourseRefreshableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED537EEE30B393E6504FA6CC /* ConcurrencyCourseRefreshableBootcamp.swift */; };
 		2A1172B4B72BEDCF842384BF /* ContinuedCourseWeakSelfBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14ED2866AD030D83BF5E4DC7 /* ContinuedCourseWeakSelfBootcamp.swift */; };
+		2A6FB835A2FFD9F86E3173EE /* BankMeter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FFD3D1CCB701A33738E502F /* BankMeter.swift */; };
+		2EA347113C27BF14B33E8648 /* BankExplore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4235CA0E22034C569CDABAD6 /* BankExplore.swift */; };
 		2F42E51CFA0737C58F38CA2E /* SUIBootcampBackgroundMaterialsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70C1190862919A8B09637FE9 /* SUIBootcampBackgroundMaterialsBootcamp.swift */; };
 		31F84D322CBE9B1D70E66341 /* SUIBootcampAnyLayoutBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B360D0B821B1248D5356FAF1 /* SUIBootcampAnyLayoutBootcamp.swift */; };
+		3207FB188EE7177ECF66A8A1 /* BankChat.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA923C02655143D4541C5EBF /* BankChat.swift */; };
 		321D17A1A4697B55D0937D9B /* CryptoCourseXMarkButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = DB7DD91D29C2303EA180E29E /* CryptoCourseXMarkButton.swift */; };
 		33307DCED912C8B94986D1AD /* ConcurrencyCourseSearchableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11A217D62D241E4330A79B1B /* ConcurrencyCourseSearchableBootcamp.swift */; };
 		3361FDFA366B0700C001F22D /* CryptoCourseCircleButtonAnimationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07000286CA407162B5537F8 /* CryptoCourseCircleButtonAnimationView.swift */; };
@@ -66,6 +76,7 @@
 		384CD32E55DD375C9B40B161 /* CryptoCourseCoinDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C2F375E3B2BB613460708F /* CryptoCourseCoinDataService.swift */; };
 		3886CD63E29B1418BB54A8E3 /* CryptoCourseNetworkingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572BC8DC0836430F47CECC58 /* CryptoCourseNetworkingManager.swift */; };
 		3928FE5C4837ADA58226A521 /* CryptoCoursePreviewProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 360F5C7916A395372C2BA2E3 /* CryptoCoursePreviewProvider.swift */; };
+		39E920EF6B9C2F6FF8D37C91 /* BankTerminal.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9905B13FEC0A653A4E81EC3 /* BankTerminal.swift */; };
 		3A11D6E31AC2BD13614790D8 /* ContinuedCoursePhotoModelFileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01FF8C94A5E6247ECE738FDA /* ContinuedCoursePhotoModelFileManager.swift */; };
 		3A554AB1AB00B6E8BF8BF5DC /* TodoCourseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A476772EB54432745C431AF /* TodoCourseListView.swift */; };
 		3B387ED4F6518E08771A8985 /* SUIBootcampStepperBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2184E0D856D1729223C6AABB /* SUIBootcampStepperBootcamp.swift */; };
@@ -84,12 +95,14 @@
 		4D605730586FF278CB469571 /* SUIBootcampStacksBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 975252D8383C5CC947D21CA3 /* SUIBootcampStacksBootcamp.swift */; };
 		4EEBB96E7367CF29A62C54B9 /* SUIBootcampImageBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EFFD58C5E5E2EA5AD64E11F /* SUIBootcampImageBootcamp.swift */; };
 		4FD70AF856BB37E46BA3EB97 /* CryptoCourseStatisticModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C025EA8A9F210EC1A2DBE1C7 /* CryptoCourseStatisticModel.swift */; };
+		50FCDCF68D3C17436F9A21A8 /* BankDetails.swift in Sources */ = {isa = PBXBuildFile; fileRef = 597030B46658EDEFC71E111B /* BankDetails.swift */; };
 		518DCDF21DB0D62D5A4180E4 /* ConcurrencyCourseDownloadImageAsync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D50AEF90CE8BD4F72D26ECF /* ConcurrencyCourseDownloadImageAsync.swift */; };
 		523ED1998E446C19FD762CE5 /* GenericsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D7250E2DA8A09D21202699D /* GenericsBootcamp.swift */; };
 		52F8278F74FBE40E5CB78D1E /* CryptoCourseCircleButtonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 362B16B13D0408C396575DE2 /* CryptoCourseCircleButtonView.swift */; };
 		558A7D8CDB2DD91886BDAA94 /* SUIBootcampListBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B11C1295C5CB6B665D07A6E9 /* SUIBootcampListBootcamp.swift */; };
 		562987253E0BBD6011C4119E /* ContinuedCourseMultipleSheetsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C87E0D8CABA58832DE7B9A65 /* ContinuedCourseMultipleSheetsBootcamp.swift */; };
 		56948E743C3BE19457149C15 /* SUIBootcampGridViewBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4698CE7F5CC32EEF23D7F3 /* SUIBootcampGridViewBootcamp.swift */; };
+		56BDEFC3A12FFEDB6B1DF690 /* BankBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8A2A0AC8C0BC99FECB5B101 /* BankBanner.swift */; };
 		57378600197E2BEA4CAF6B42 /* SUIBootcampProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5F9E1371C7D44C2B01A27B4 /* SUIBootcampProfileView.swift */; };
 		57C5C6CC7603C05601EAB2E1 /* UITestingBootcampView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3548039C44FA9FC990A9D426 /* UITestingBootcampView.swift */; };
 		58CE6190BCB87FDD95FAA9EC /* ContinuedCourseAccessibilityTextBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1305C224F29034AAFC185A60 /* ContinuedCourseAccessibilityTextBootcamp.swift */; };
@@ -98,6 +111,7 @@
 		5A98942A704B563B3D5AA574 /* SubscriptsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAC5188A8CB9EEED95F61F4A /* SubscriptsBootcamp.swift */; };
 		5AE90A171E7400EB3BBEFAE8 /* CryptoCourseCoinImageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 950C43BAB770F4006ECE151E /* CryptoCourseCoinImageService.swift */; };
 		5B4FD7A958F89553BD017F59 /* CustomNavBarContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 01052F20307BD0F6114727CE /* CustomNavBarContainerView.swift */; };
+		5BD88EE45756005C0864A9B0 /* BankRewards.swift in Sources */ = {isa = PBXBuildFile; fileRef = E424FD0ACD2434559A3E5CB2 /* BankRewards.swift */; };
 		5E470C116C613E5832C75BA0 /* ContinuedCourseVisualEffectBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B210301E7BA93AF44362EC84 /* ContinuedCourseVisualEffectBootcamp.swift */; };
 		5E912F327D86CF18C1F10BE7 /* SUIBootcampColorsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76492EA856E81480605C995E /* SUIBootcampColorsBootcamp.swift */; };
 		5F6CE74EE176B4C74D2DAF2C /* CryptoCourseCoinModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8548382F41BC398A7022F5B1 /* CryptoCourseCoinModel.swift */; };
@@ -106,11 +120,14 @@
 		62F4F5AD366BE2C9DE69C1B5 /* ContinuedCourseHapticsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A867C6001577769CAAEFBDF /* ContinuedCourseHapticsBootcamp.swift */; };
 		62F775BECEF9ABF52958D77F /* SUIBootcampTabViewBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF2B49B5FB638C67BEF6555 /* SUIBootcampTabViewBootcamp.swift */; };
 		65C14704B9F94E5B4441B316 /* ContinuedCourseDragGestureBootcamp2.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8356FFAD4DB31DC6B202793 /* ContinuedCourseDragGestureBootcamp2.swift */; };
+		65FFD6478DA5CE2D6CEDAC6B /* TinkoffBankApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71351AD75A31477EDC22555D /* TinkoffBankApp.swift */; };
 		674FBD95015D3E62176C770D /* MatchedGeometryEffectBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AE7B7A906B5001B9DE6FC2E /* MatchedGeometryEffectBootcamp.swift */; };
 		689E8678155BE79B83060D08 /* ConcurrencyCoursePhotoPickerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B65AF7042CF919C4AEBBC3D /* ConcurrencyCoursePhotoPickerBootcamp.swift */; };
 		6926125F7E91E0188F6D2C34 /* NewMockDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55AD0215F55E4865C4B44BD2 /* NewMockDataService.swift */; };
+		697B41EB485458CE8D822BF3 /* BankPayments.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43FF0B0CFB13DAF012F6F38 /* BankPayments.swift */; };
 		69A63B7F6385856529762816 /* MapCourseLocationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0F96293AFB4795BA30DF6A8 /* MapCourseLocationDetailView.swift */; };
 		6B29547B63B8A7AB2EECBC63 /* ContinuedCourseDownloadWithEscapingBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72E9F60293EA8F79C81DB7CE /* ContinuedCourseDownloadWithEscapingBootcamp.swift */; };
+		6B750DFA41548ABB057A6E24 /* BankDeposit.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE61861B6A3CB1B64154981C /* BankDeposit.swift */; };
 		6BE06F4C756D356ABC10122D /* MapCourseLocationMapAnnotationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6733718B77B5282A4280F636 /* MapCourseLocationMapAnnotationView.swift */; };
 		6C28814A18E10E5C9BB338C5 /* SUIBootcampShapesBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E3F473D2605210C398518A /* SUIBootcampShapesBootcamp.swift */; };
 		6C639C685DA4D272DD8EBF39 /* SUIBootcampDarkModeBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BBF90BFF9FAA9DD6F4D8FEF7 /* SUIBootcampDarkModeBootcamp.swift */; };
@@ -122,6 +139,7 @@
 		73BBDD9877F86AC76B6C3F64 /* SUIBootcampNativePopoverBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10EDE3BF3356AA248414F71 /* SUIBootcampNativePopoverBootcamp.swift */; };
 		74D62CCF4E991FDF81AE64FE /* ContinuedCourseLocalNotificationBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B123CC1B91E454E5B32E7645 /* ContinuedCourseLocalNotificationBootcamp.swift */; };
 		75280F2C0510F2987F13C938 /* ContinuedCourseSubscriberBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06EE650E99AFFADBA7E63956 /* ContinuedCourseSubscriberBootcamp.swift */; };
+		754766E9BC8DAF7059AFAA72 /* BankHome.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB861C889E98C8EC66FE9086 /* BankHome.swift */; };
 		75EBF37103AE6BB426FFEC93 /* ContinuedCourseTypealiasBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 844C872117C81C58579C8519 /* ContinuedCourseTypealiasBootcamp.swift */; };
 		79CDC47C9E598B576CCB17A3 /* SUIBootcampSheetsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C71FDBE47F81C1163FF74A8 /* SUIBootcampSheetsBootcamp.swift */; };
 		7AB3F3C372606BED27C1B692 /* TodoCourseListRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EFD736629FDD529DAF1E538 /* TodoCourseListRowView.swift */; };
@@ -147,6 +165,7 @@
 		8D2179C9A2FCA306A9007097 /* UIViewControllerRepresentableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60CE34CE038D4A03789FF86D /* UIViewControllerRepresentableBootcamp.swift */; };
 		8DFB33069DFBB3F6D970C7DE /* ContinuedCourseFileManagerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD0207F4C241A2CC90924F5F /* ContinuedCourseFileManagerBootcamp.swift */; };
 		8F8466B5AEBD2C0846C433F8 /* SUIBootcampActionsheetBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95E1F865F1E4EF65FF4870AC /* SUIBootcampActionsheetBootcamp.swift */; };
+		8FF0E78179CEF3405308D52F /* BankAccountRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25199C449252037D2720DD0B /* BankAccountRow.swift */; };
 		8FF54697A05E9CB242105DD0 /* KeypathsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2467227147F38D6293490043 /* KeypathsBootcamp.swift */; };
 		9045348C300BC7F9E21E8C4A /* ConcurrencyCourseActorsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85D7BDDBF7F2C0DBD1941207 /* ConcurrencyCourseActorsBootcamp.swift */; };
 		9121789F8ACD0998E4E7F6E2 /* AdvancedAppTabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 086FC68BE915C80854293FF2 /* AdvancedAppTabBarView.swift */; };
@@ -155,6 +174,7 @@
 		93E7FBEB41C1D7F986FF3240 /* FuturesBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D576E8E474F1F86E2999953 /* FuturesBootcamp.swift */; };
 		964250FFC33D0359EA53F72A /* CloudKitUserBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 430EB9D0C8357C6107E61747 /* CloudKitUserBootcamp.swift */; };
 		9689BAAAF9276D9F3CEAFE08 /* PropertyWrapperBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F4A5E41EA9D5B6FDF53A59F /* PropertyWrapperBootcamp.swift */; };
+		9A4DA5C2E36E998BB1B570E7 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 22BD7935A27D461E452B567E /* Foundation.framework */; };
 		9B91C833F907B77F389483F4 /* MapCourseLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7F22FEEA4BF079B1A34E257 /* MapCourseLocation.swift */; };
 		9CAA1AC1E3A52BCD5F959826 /* SUIBootcampAnimationTimingBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15F3AF4974A6563D8186DF29 /* SUIBootcampAnimationTimingBootcamp.swift */; };
 		9D5E6718C8BFFE327850224F /* SUIBootcampNavigationStackBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BF44EE13E53B29611740F07 /* SUIBootcampNavigationStackBootcamp.swift */; };
@@ -163,6 +183,7 @@
 		A1A1951022B3F4ADFE001B95 /* SUIBootcampEnvironmentObjectBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CA09BC588473E865997AADC /* SUIBootcampEnvironmentObjectBootcamp.swift */; };
 		A44CAF50E55FDC66EBD0042D /* CryptoCourseString.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA08B5AE0E3DDFA36AF346F2 /* CryptoCourseString.swift */; };
 		A642CBDEE1B27D36CE4A7C84 /* SUIBootcampOnAppearBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9261A49C9BB60A3F7123DE59 /* SUIBootcampOnAppearBootcamp.swift */; };
+		A6DDA05C588B33B697A789A2 /* BankEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAFDC29A8C1B6A0A6DF0A9D9 /* BankEntry.swift */; };
 		A95DC8DFBE9876FE57F95007 /* ContinuedCourseDownloadingImagesBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D173B3DC8FDB34B26E9E63A /* ContinuedCourseDownloadingImagesBootcamp.swift */; };
 		A95EA20EFF9AFED408D5B934 /* UnitTestingBootcampViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F7020AD672DB0BB526E965 /* UnitTestingBootcampViewModel.swift */; };
 		A9686CD711AE6E4760B4594B /* AnimateableDataBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E8766B6E3A7A30E8690B5E0 /* AnimateableDataBootcamp.swift */; };
@@ -674,6 +695,7 @@
 		B0E3EF94E70DF4AD0F047D8E /* SUIBootcampTernaryBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86EC416242F9A74BBF91A569 /* SUIBootcampTernaryBootcamp.swift */; };
 		B12FA8FD2B66D2906624F3B0 /* ContinuedCourseRotationGestureBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1547FA51C2E86E4CA9AFD8A1 /* ContinuedCourseRotationGestureBootcamp.swift */; };
 		B2B70E0828239954C24F71D2 /* SUIBootcampGradientsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 610A5497A00EEA8DDF1BA758 /* SUIBootcampGradientsBootcamp.swift */; };
+		B42D0F7C095787B17822A7A9 /* BankTile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85208855541848D4B625D861 /* BankTile.swift */; };
 		B4D8C2B1D148541AF28B203D /* SUIBootcampInitializerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B8BD2DC4AA5F2BA4F1D52A /* SUIBootcampInitializerBootcamp.swift */; };
 		B90825E9FA7DE7D1C61913AB /* ProtocolsBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F14611903AA73CA3168F523 /* ProtocolsBootcamp.swift */; };
 		BA78FDDB14D4637CD4902E2E /* ContinuedCourseAlignmentGuideBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2272773F869F6FB0C9588873 /* ContinuedCourseAlignmentGuideBootcamp.swift */; };
@@ -702,12 +724,15 @@
 		D0B5AA631A51DFEBD232B821 /* CryptoCourseChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1960E629550D2E6CF4977FF6 /* CryptoCourseChartView.swift */; };
 		D117E0B9E8AF84FEBAD45070 /* PortfolioContainer.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 5543041845F7FF7E1C453F96 /* PortfolioContainer.xcdatamodeld */; };
 		D2265DC6CE34C6BBE1D8C705 /* MapCourseLocationPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F4F49071F380EA7A7BBC375 /* MapCourseLocationPreviewView.swift */; };
+		D33F4190E8A70BDD6E97C6BF /* BankAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 926E7B28A71CF2CE45C0E4E4 /* BankAccount.swift */; };
 		D42097A8EF9C2914A354051F /* SUIBootcampViewModelBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56635E8B3BC5386F4533BB7D /* SUIBootcampViewModelBootcamp.swift */; };
 		D45E2F76E710CE2ED89FDB57 /* CustomShapesBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 009E825E36E85CD178A00758 /* CustomShapesBootcamp.swift */; };
 		D6A803E7A4024C06F507A698 /* SUIBootcampResizableSheetBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492E54BE92B08A0CBB845FA4 /* SUIBootcampResizableSheetBootcamp.swift */; };
+		D6C1977D79D52C7EE6CF81A4 /* BankOffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42AC7F6450BD413278378732 /* BankOffer.swift */; };
 		D8591A80BBB83729479B620E /* ContinuedCourseCodableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9393120F42BB29383575DE40 /* ContinuedCourseCodableBootcamp.swift */; };
 		D8641B41A1332F2AFEEC04EC /* CryptoCourseCoinDetailDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B43D29955E1ABDAB3B39D26B /* CryptoCourseCoinDetailDataService.swift */; };
 		D89DDF34BD79C74C4ABC7115 /* ContinuedCourseGeometryReaderBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89408360D9FAC8094D63451A /* ContinuedCourseGeometryReaderBootcamp.swift */; };
+		D8BFA57E106B591FB5EB7B57 /* BankTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 512469427D9AB78AF9F832BC /* BankTransfer.swift */; };
 		DA3ADE626B79294F0E33DD35 /* tada.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = 17FB0C3CBC41E49A9B54A9F5 /* tada.mp3 */; };
 		DB1A9F8E0F9B67FFFE18F6A4 /* ContinuedCourseEscapingBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFCA90A9781EA88559B52550 /* ContinuedCourseEscapingBootcamp.swift */; };
 		DCDD6C60EF63405BDC2D08E9 /* SUIBootcampObservableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83F5B702C99638561A87C1D2 /* SUIBootcampObservableBootcamp.swift */; };
@@ -717,6 +742,7 @@
 		DE4DE98A42088096C5064560 /* CryptoCourseHomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D904F1C3D49CF5F3720BC4C /* CryptoCourseHomeViewModel.swift */; };
 		DED3ECE3C328B725BF2C2CD9 /* ContinuedCourseMaskBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5CC6D5F92DBD8397EC47938 /* ContinuedCourseMaskBootcamp.swift */; };
 		E1B81A0767F6CA8260F68A56 /* CryptoCourseDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18181244827E919D947B084B /* CryptoCourseDetailView.swift */; };
+		E4CA260524329420F415D7AD /* BankOffers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EE3D7361AB7C4970C853A0D /* BankOffers.swift */; };
 		E4DDA7AB94D1DEA755BB72D1 /* SUIBootcampPaddingAndSpacerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E474D709D561B1CA278935D /* SUIBootcampPaddingAndSpacerBootcamp.swift */; };
 		E710D03DEEA8CEC7D94381EB /* CloudKitCrudBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7EF536633A8CEC21AB8B2FB6 /* CloudKitCrudBootcamp.swift */; };
 		E717C41285B91DE0993116B7 /* ViewModifierBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A46DE649C45C625ACF7A6BF /* ViewModifierBootcamp.swift */; };
@@ -731,6 +757,7 @@
 		F31DF1B9A0361079543B88ED /* ScrollViewOffsetPreferenceKeyBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E9DFA2519239A79A4C817ED4 /* ScrollViewOffsetPreferenceKeyBootcamp.swift */; };
 		F430547B5D795CD775A83571 /* ConcurrencyCourseTaskGroupBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DC641D8A8EDE5AD6EF0FB33 /* ConcurrencyCourseTaskGroupBootcamp.swift */; };
 		F5481930853A68467283D95C /* MapCourseLocationsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10CC99A9B76B5495526BAE9D /* MapCourseLocationsView.swift */; };
+		F5D8FA892E82C0D4A8E9B485 /* BankActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45E31691763C84F42A3D55C1 /* BankActions.swift */; };
 		F6D3DBEC5EB24CC25A19C161 /* SUIBootcampDatePickerBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D8164B971A2A89108127F9B /* SUIBootcampDatePickerBootcamp.swift */; };
 		F77641CF0C78D88E33F30AED /* TodoCourseNoItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD74B2533B6235E76DA4F82D /* TodoCourseNoItemsView.swift */; };
 		F7A0325F1D4D3B8AF82495CD /* ConcurrencyCourseAsyncLetBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F82557A70B673573E5343CC6 /* ConcurrencyCourseAsyncLetBootcamp.swift */; };
@@ -741,6 +768,7 @@
 		FA550A967250532786555240 /* CustomNavBarPreferenceKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D29FCB07963A4E0FBD755A0 /* CustomNavBarPreferenceKeys.swift */; };
 		FA6C525CD6DD47AA0055200B /* ContinuedCourseDragGestureBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DBE051B67751DB5767AF17A /* ContinuedCourseDragGestureBootcamp.swift */; };
 		FAD75344007E59AFF538A56E /* SUIBootcampAppStorageBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82325AA292B178BABC2D2FBE /* SUIBootcampAppStorageBootcamp.swift */; };
+		FC835AF0EFA663F663F8BD64 /* BankSummary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B935FF81FF4230088952AED /* BankSummary.swift */; };
 		FCA119D0718EB128225C9154 /* DependencyInjectionBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E3EB1CEBBF28C16EFE5AE5 /* DependencyInjectionBootcamp.swift */; };
 		FD27BC8F384EA5ED79EB20CD /* UIViewRepresentableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB9A3A2FFE56596D8C083F0 /* UIViewRepresentableBootcamp.swift */; };
 		FD3A6725A2BA9916B4D2A8DE /* CryptoCourseHapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38EAF515EF779C70809AB2F8 /* CryptoCourseHapticManager.swift */; };
@@ -831,8 +859,10 @@
 		2184E0D856D1729223C6AABB /* SUIBootcampStepperBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampStepperBootcamp.swift; sourceTree = "<group>"; };
 		2272773F869F6FB0C9588873 /* ContinuedCourseAlignmentGuideBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseAlignmentGuideBootcamp.swift; sourceTree = "<group>"; };
 		2294320C6870A19602F99E3D /* CryptoCourseLaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; path = CryptoCourseLaunchScreen.storyboard; sourceTree = "<group>"; };
+		22BD7935A27D461E452B567E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		2456DFD60EBA947FFFAC5A31 /* MapCourseLocationsDataService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MapCourseLocationsDataService.swift; sourceTree = "<group>"; };
 		2467227147F38D6293490043 /* KeypathsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeypathsBootcamp.swift; sourceTree = "<group>"; };
+		25199C449252037D2720DD0B /* BankAccountRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAccountRow.swift; sourceTree = "<group>"; };
 		25B98F6DFBAA74305CEB73EE /* AdvancedCustomTabBarContainerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AdvancedCustomTabBarContainerView.swift; sourceTree = "<group>"; };
 		26FD5E04EEFAADFBF9ED835C /* CryptoCourseLaunchView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseLaunchView.swift; sourceTree = "<group>"; };
 		286D72B44E733207484173AA /* SUIBootcampContextMenuBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampContextMenuBootcamp.swift; sourceTree = "<group>"; };
@@ -843,7 +873,9 @@
 		2D135A1080B14ADD774302F0 /* SUIBootcampBindingBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampBindingBootcamp.swift; sourceTree = "<group>"; };
 		2D84E36B166688C7BA87664E /* SUIBootcampPickerBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampPickerBootcamp.swift; sourceTree = "<group>"; };
 		2DAEA9F83A3338E84B753A84 /* ContinuedCourseCoreDataRelationshipsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseCoreDataRelationshipsBootcamp.swift; sourceTree = "<group>"; };
+		2E31D52E374893C12C2DCCA7 /* BankCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCard.swift; sourceTree = "<group>"; };
 		2F4A5E41EA9D5B6FDF53A59F /* PropertyWrapperBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PropertyWrapperBootcamp.swift; sourceTree = "<group>"; };
+		2FFD3D1CCB701A33738E502F /* BankMeter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankMeter.swift; sourceTree = "<group>"; };
 		30EFF55B6DDEB85A6A0F81F8 /* CryptoCourseDetailViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseDetailViewModel.swift; sourceTree = "<group>"; };
 		315A3C5C12F93CAFB3730930 /* SUIBootcampStateBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampStateBootcamp.swift; sourceTree = "<group>"; };
 		31C152EDC11BEEA3FFB3376B /* ContinuedCoursePhotoModelDataService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCoursePhotoModelDataService.swift; sourceTree = "<group>"; };
@@ -853,22 +885,27 @@
 		32B5AEA246E98E1C679E83F3 /* badum.mp3 */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = audio.mp3; path = badum.mp3; sourceTree = "<group>"; };
 		3360C8F2CE4A7F156459C1E1 /* ContinuedCoursePhotoModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCoursePhotoModel.swift; sourceTree = "<group>"; };
 		336CA2C5ADA60ECEC3423FAF /* CustomNavBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomNavBarView.swift; sourceTree = "<group>"; };
+		3382B22E174C115EE1DBDDF8 /* BankHistory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankHistory.swift; sourceTree = "<group>"; };
 		33D0D0E399AE0D097BD03D0D /* ContinuedCourseLongPressGestureBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseLongPressGestureBootcamp.swift; sourceTree = "<group>"; };
 		3548039C44FA9FC990A9D426 /* UITestingBootcampView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UITestingBootcampView.swift; sourceTree = "<group>"; };
 		358FC0B079B7199DCC025C68 /* CryptoCoursePortfolioView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCoursePortfolioView.swift; sourceTree = "<group>"; };
 		360F5C7916A395372C2BA2E3 /* CryptoCoursePreviewProvider.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCoursePreviewProvider.swift; sourceTree = "<group>"; };
 		362B16B13D0408C396575DE2 /* CryptoCourseCircleButtonView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseCircleButtonView.swift; sourceTree = "<group>"; };
 		38EAF515EF779C70809AB2F8 /* CryptoCourseHapticManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseHapticManager.swift; sourceTree = "<group>"; };
+		3B935FF81FF4230088952AED /* BankSummary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankSummary.swift; sourceTree = "<group>"; };
 		3C6AE6EF77977413DCB753DF /* CustomOperatorBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomOperatorBootcamp.swift; sourceTree = "<group>"; };
 		3D576E8E474F1F86E2999953 /* FuturesBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FuturesBootcamp.swift; sourceTree = "<group>"; };
 		3D904F1C3D49CF5F3720BC4C /* CryptoCourseHomeViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseHomeViewModel.swift; sourceTree = "<group>"; };
 		3E51DE8A7D56EBCD5716653E /* ContinuedCourseAccessibilityColorsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseAccessibilityColorsBootcamp.swift; sourceTree = "<group>"; };
 		3FFC93302C3A2CAEDEC03341 /* CryptoCourseMarketDataService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseMarketDataService.swift; sourceTree = "<group>"; };
+		4235CA0E22034C569CDABAD6 /* BankExplore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankExplore.swift; sourceTree = "<group>"; };
+		42AC7F6450BD413278378732 /* BankOffer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankOffer.swift; sourceTree = "<group>"; };
 		42C72B5A51C50488E7C73C7B /* ConcurrencyCourseGlobalActorBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseGlobalActorBootcamp.swift; sourceTree = "<group>"; };
 		430EB9D0C8357C6107E61747 /* CloudKitUserBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CloudKitUserBootcamp.swift; sourceTree = "<group>"; };
 		4329D747C0A04096A325449C /* SUIBootcampAnimationBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampAnimationBootcamp.swift; sourceTree = "<group>"; };
 		440F3A4F4AA18F4BD6E94000 /* SUIBootcampFocusStateBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampFocusStateBootcamp.swift; sourceTree = "<group>"; };
 		449425DC150361DA5CC097B4 /* SUIBootcampFrameBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampFrameBootcamp.swift; sourceTree = "<group>"; };
+		45E31691763C84F42A3D55C1 /* BankActions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankActions.swift; sourceTree = "<group>"; };
 		465D6D470E91453E1B01D8BC /* SUIBootcampToggleBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampToggleBootcamp.swift; sourceTree = "<group>"; };
 		46CE3E5435C6F910E97F8D9A /* SUIBootcampTextBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTextBootcamp.swift; sourceTree = "<group>"; };
 		47379CAEA5449804952870CF /* SUIBootcampIntroView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampIntroView.swift; sourceTree = "<group>"; };
@@ -877,7 +914,12 @@
 		4A867C6001577769CAAEFBDF /* ContinuedCourseHapticsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseHapticsBootcamp.swift; sourceTree = "<group>"; };
 		4A8720F29C16839D09E2022C /* SUIBootcampConditionalBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampConditionalBootcamp.swift; sourceTree = "<group>"; };
 		4C35404BEA53D32B64C21C8A /* SUIBootcampSafeAreaBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampSafeAreaBootcamp.swift; sourceTree = "<group>"; };
+		4D7FFDDF7EF35FB76F2C80AB /* BankViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankViewModel.swift; sourceTree = "<group>"; };
 		4DF19B151878FBAB91D9DE8E /* ButtonStyleBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ButtonStyleBootcamp.swift; sourceTree = "<group>"; };
+		4EDFCDCDB979288AD236C3E1 /* BankRoot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRoot.swift; sourceTree = "<group>"; };
+		4EE3D7361AB7C4970C853A0D /* BankOffers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankOffers.swift; sourceTree = "<group>"; };
+		510E92956FD4E60B5CFC918F /* BankCarousel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCarousel.swift; sourceTree = "<group>"; };
+		512469427D9AB78AF9F832BC /* BankTransfer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankTransfer.swift; sourceTree = "<group>"; };
 		51A98601A56FB93520AC0DF9 /* ConcurrencyCourseAsyncAwaitBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseAsyncAwaitBootcamp.swift; sourceTree = "<group>"; };
 		5350DCC8D0474BCFF0B92800 /* SwiftConcurrencyBootcamp.xcodeproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.pb-project"; path = SwiftConcurrencyBootcamp.xcodeproj; sourceTree = "<group>"; };
 		552FFA1296C07481BFB6261B /* SUIBootcampExtractSubviewsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampExtractSubviewsBootcamp.swift; sourceTree = "<group>"; };
@@ -885,6 +927,7 @@
 		56635E8B3BC5386F4533BB7D /* SUIBootcampViewModelBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampViewModelBootcamp.swift; sourceTree = "<group>"; };
 		56CA34A25961237426161A26 /* MapCourseLocationsListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MapCourseLocationsListView.swift; sourceTree = "<group>"; };
 		572BC8DC0836430F47CECC58 /* CryptoCourseNetworkingManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseNetworkingManager.swift; sourceTree = "<group>"; };
+		597030B46658EDEFC71E111B /* BankDetails.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDetails.swift; sourceTree = "<group>"; };
 		5A73AB4B913DD20A81115679 /* SUIBootcampNavigationSplitViewBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampNavigationSplitViewBootcamp.swift; sourceTree = "<group>"; };
 		5A8774DADFE72021D044F0CB /* SUIBootcampGroupBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampGroupBootcamp.swift; sourceTree = "<group>"; };
 		5BEC7047C182AAFD04863BAE /* CryptoCourseCoinLogoView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseCoinLogoView.swift; sourceTree = "<group>"; };
@@ -904,6 +947,7 @@
 		6F196FB59B6C39DE6CF4C664 /* CryptoCourseHomeStatsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseHomeStatsView.swift; sourceTree = "<group>"; };
 		6F4F49071F380EA7A7BBC375 /* MapCourseLocationPreviewView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MapCourseLocationPreviewView.swift; sourceTree = "<group>"; };
 		70C1190862919A8B09637FE9 /* SUIBootcampBackgroundMaterialsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampBackgroundMaterialsBootcamp.swift; sourceTree = "<group>"; };
+		71351AD75A31477EDC22555D /* TinkoffBankApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TinkoffBankApp.swift; sourceTree = "<group>"; };
 		71BC6E45CF235C3C5959E17C /* SUIBootcampButtonsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampButtonsBootcamp.swift; sourceTree = "<group>"; };
 		72C22742ADF34B1A7355B142 /* SUIBootcampScrollViewBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampScrollViewBootcamp.swift; sourceTree = "<group>"; };
 		72E3558DE968FB675B5FAEE8 /* SUIBootcampToolbarBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampToolbarBootcamp.swift; sourceTree = "<group>"; };
@@ -912,6 +956,7 @@
 		7416C15E94982AF200C8D0BC /* ConcurrencyCourseDoCatchTryThrowsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseDoCatchTryThrowsBootcamp.swift; sourceTree = "<group>"; };
 		76492EA856E81480605C995E /* SUIBootcampColorsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampColorsBootcamp.swift; sourceTree = "<group>"; };
 		76F661144B38C6F5E8492823 /* GeometryPreferenceKeyBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GeometryPreferenceKeyBootcamp.swift; sourceTree = "<group>"; };
+		775507A9594EB25529F3D250 /* TinkoffBank.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TinkoffBank.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		798C8658FEFFFC805FAEDAF2 /* PreferenceKeyBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PreferenceKeyBootcamp.swift; sourceTree = "<group>"; };
 		7A476772EB54432745C431AF /* TodoCourseListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodoCourseListView.swift; sourceTree = "<group>"; };
 		7D29FCB07963A4E0FBD755A0 /* CustomNavBarPreferenceKeys.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomNavBarPreferenceKeys.swift; sourceTree = "<group>"; };
@@ -926,12 +971,14 @@
 		7F48AC47FD8852E43ECD4A72 /* CryptoCourseStatisticView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseStatisticView.swift; sourceTree = "<group>"; };
 		7FB7B8138838F00E076D8D09 /* CryptoCourseHomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseHomeView.swift; sourceTree = "<group>"; };
 		807BCE131DFBF950E0BEC2E8 /* SUIBootcampSpacerBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampSpacerBootcamp.swift; sourceTree = "<group>"; };
+		8094BC430193AAA9B8D19214 /* BankStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankStyle.swift; sourceTree = "<group>"; };
 		81C8E7FBB038BF8F6D09C899 /* ErrorAlertBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ErrorAlertBootcamp.swift; sourceTree = "<group>"; };
 		82325AA292B178BABC2D2FBE /* SUIBootcampAppStorageBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampAppStorageBootcamp.swift; sourceTree = "<group>"; };
 		83839D2D50A6217988068672 /* CryptoCourseSearchBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseSearchBarView.swift; sourceTree = "<group>"; };
 		83F5B702C99638561A87C1D2 /* SUIBootcampObservableBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampObservableBootcamp.swift; sourceTree = "<group>"; };
 		844C872117C81C58579C8519 /* ContinuedCourseTypealiasBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseTypealiasBootcamp.swift; sourceTree = "<group>"; };
 		84EAC48421B04313FA07A746 /* TodoCourseListViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodoCourseListViewModel.swift; sourceTree = "<group>"; };
+		85208855541848D4B625D861 /* BankTile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankTile.swift; sourceTree = "<group>"; };
 		8548382F41BC398A7022F5B1 /* CryptoCourseCoinModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseCoinModel.swift; sourceTree = "<group>"; };
 		85D7BDDBF7F2C0DBD1941207 /* ConcurrencyCourseActorsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseActorsBootcamp.swift; sourceTree = "<group>"; };
 		86EC416242F9A74BBF91A569 /* SUIBootcampTernaryBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTernaryBootcamp.swift; sourceTree = "<group>"; };
@@ -942,10 +989,12 @@
 		8B65AF7042CF919C4AEBBC3D /* ConcurrencyCoursePhotoPickerBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCoursePhotoPickerBootcamp.swift; sourceTree = "<group>"; };
 		8E59E425FAFD9FC586417C29 /* TodoList.xcodeproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.pb-project"; path = TodoList.xcodeproj; sourceTree = "<group>"; };
 		8EA9D4E2001AFC7F190CEA97 /* SUIBootcampControlGroupMenuBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampControlGroupMenuBootcamp.swift; sourceTree = "<group>"; };
+		8EAC668DE5D6813DFB2AA158 /* BankPanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankPanel.swift; sourceTree = "<group>"; };
 		8F14611903AA73CA3168F523 /* ProtocolsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProtocolsBootcamp.swift; sourceTree = "<group>"; };
 		8F927756FCAB7A14D6E6C01E /* SUIBootcampAnimationUpdatedBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampAnimationUpdatedBootcamp.swift; sourceTree = "<group>"; };
 		91B8BD2DC4AA5F2BA4F1D52A /* SUIBootcampInitializerBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampInitializerBootcamp.swift; sourceTree = "<group>"; };
 		9261A49C9BB60A3F7123DE59 /* SUIBootcampOnAppearBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampOnAppearBootcamp.swift; sourceTree = "<group>"; };
+		926E7B28A71CF2CE45C0E4E4 /* BankAccount.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAccount.swift; sourceTree = "<group>"; };
 		9393120F42BB29383575DE40 /* ContinuedCourseCodableBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseCodableBootcamp.swift; sourceTree = "<group>"; };
 		946823A7992BF99E81F5C402 /* ConcurrencyCourseSendableBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseSendableBootcamp.swift; sourceTree = "<group>"; };
 		950C43BAB770F4006ECE151E /* CryptoCourseCoinImageService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseCoinImageService.swift; sourceTree = "<group>"; };
@@ -1475,6 +1524,8 @@
 		B611C32C3FD96346048BA3FA /* SUIBootcampViewThatFitsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampViewThatFitsBootcamp.swift; sourceTree = "<group>"; };
 		B6C4FDED0E9E0A2EE59C6564 /* SUIBootcampIconsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampIconsBootcamp.swift; sourceTree = "<group>"; };
 		B7F58D6501F32780D7C719F2 /* ContinuedCourseArraysBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseArraysBootcamp.swift; sourceTree = "<group>"; };
+		BA923C02655143D4541C5EBF /* BankChat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankChat.swift; sourceTree = "<group>"; };
+		BAFDC29A8C1B6A0A6DF0A9D9 /* BankEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankEntry.swift; sourceTree = "<group>"; };
 		BB4698CE7F5CC32EEF23D7F3 /* SUIBootcampGridViewBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampGridViewBootcamp.swift; sourceTree = "<group>"; };
 		BBF90BFF9FAA9DD6F4D8FEF7 /* SUIBootcampDarkModeBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampDarkModeBootcamp.swift; sourceTree = "<group>"; };
 		C025EA8A9F210EC1A2DBE1C7 /* CryptoCourseStatisticModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseStatisticModel.swift; sourceTree = "<group>"; };
@@ -1508,6 +1559,7 @@
 		E15FF567A23B565325B23FF8 /* CryptoCourseCoinDetailModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseCoinDetailModel.swift; sourceTree = "<group>"; };
 		E193519C8F8F1A78483E6AF0 /* MapCourseLocationsViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MapCourseLocationsViewModel.swift; sourceTree = "<group>"; };
 		E3BE0EFBC04F0C845A79125B /* ContinuedCourseDownloadingImageView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseDownloadingImageView.swift; sourceTree = "<group>"; };
+		E424FD0ACD2434559A3E5CB2 /* BankRewards.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRewards.swift; sourceTree = "<group>"; };
 		E4682C9CE1EC1BD711549E81 /* CryptoCourseSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseSettingsView.swift; sourceTree = "<group>"; };
 		E4970049F5AA3CDACDA1E989 /* ContinuedCourseAccessibilityVoiceOverBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseAccessibilityVoiceOverBootcamp.swift; sourceTree = "<group>"; };
 		E5F9E1371C7D44C2B01A27B4 /* SUIBootcampProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampProfileView.swift; sourceTree = "<group>"; };
@@ -1519,21 +1571,26 @@
 		E9DFA2519239A79A4C817ED4 /* ScrollViewOffsetPreferenceKeyBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ScrollViewOffsetPreferenceKeyBootcamp.swift; sourceTree = "<group>"; };
 		EA6477E996CD46AFBCE3D7CE /* CryptoCourseLocalFileManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseLocalFileManager.swift; sourceTree = "<group>"; };
 		EAB857912FC5732EE1D82DFD /* CustomNavLink.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CustomNavLink.swift; sourceTree = "<group>"; };
+		EB861C889E98C8EC66FE9086 /* BankHome.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankHome.swift; sourceTree = "<group>"; };
 		ED537EEE30B393E6504FA6CC /* ConcurrencyCourseRefreshableBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseRefreshableBootcamp.swift; sourceTree = "<group>"; };
 		ED9EF72ECBB8E27A883CA518 /* SUIBootcampTransitionBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTransitionBootcamp.swift; sourceTree = "<group>"; };
 		EDB9A3A2FFE56596D8C083F0 /* UIViewRepresentableBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = UIViewRepresentableBootcamp.swift; sourceTree = "<group>"; };
 		F00A2071796A36D4D13F5885 /* SUIBootcampAsyncImageBoocamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampAsyncImageBoocamp.swift; sourceTree = "<group>"; };
 		F0E3EB1CEBBF28C16EFE5AE5 /* DependencyInjectionBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DependencyInjectionBootcamp.swift; sourceTree = "<group>"; };
 		F3853B1D2A06A5F294D02706 /* SwiftfulThinkingBootcamp.xcodeproj */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = "wrapper.pb-project"; path = SwiftfulThinkingBootcamp.xcodeproj; sourceTree = "<group>"; };
+		F43FF0B0CFB13DAF012F6F38 /* BankPayments.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankPayments.swift; sourceTree = "<group>"; };
 		F6B013307E2927608DF11438 /* CryptoCourseColor.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CryptoCourseColor.swift; sourceTree = "<group>"; };
 		F7512B9BEAC71F03DEED2E94 /* AppNavBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppNavBarView.swift; sourceTree = "<group>"; };
 		F7E8EC7EAE7480ADD31ECAE3 /* SUIBootcampContentUnavailableViewBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampContentUnavailableViewBootcamp.swift; sourceTree = "<group>"; };
 		F7F22FEEA4BF079B1A34E257 /* MapCourseLocation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MapCourseLocation.swift; sourceTree = "<group>"; };
 		F82557A70B673573E5343CC6 /* ConcurrencyCourseAsyncLetBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConcurrencyCourseAsyncLetBootcamp.swift; sourceTree = "<group>"; };
+		F8A2A0AC8C0BC99FECB5B101 /* BankBanner.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankBanner.swift; sourceTree = "<group>"; };
 		F8B83291480BAF75114E1BD5 /* TodoCourseAddView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TodoCourseAddView.swift; sourceTree = "<group>"; };
 		F8C19474548C0222A9A4DC07 /* SUIBootcampContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampContentView.swift; sourceTree = "<group>"; };
+		F9905B13FEC0A653A4E81EC3 /* BankTerminal.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankTerminal.swift; sourceTree = "<group>"; };
 		FAAC32A6546E923EFBACF797 /* ContinuedCourseDownloadingImagesRow.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContinuedCourseDownloadingImagesRow.swift; sourceTree = "<group>"; };
 		FAC5188A8CB9EEED95F61F4A /* SubscriptsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SubscriptsBootcamp.swift; sourceTree = "<group>"; };
+		FE61861B6A3CB1B64154981C /* BankDeposit.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDeposit.swift; sourceTree = "<group>"; };
 		FF1F51ED51376381A36777D6 /* SUIBootcampTextEditorBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTextEditorBootcamp.swift; sourceTree = "<group>"; };
 		FF6CD24A85D36E4C647F1240 /* SUIBootcampModelBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampModelBootcamp.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -1546,6 +1603,14 @@
 				ACFFF5612FF30500005E8C87 /* SwiftfulUI in Frameworks */,
 				ACFFF5632FF30500005E8C87 /* SwiftfulRouting in Frameworks */,
 				ACFFF5652FF30500005E8C87 /* SDWebImageSwiftUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C689805AA6E4674D58EDC8ED /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A4DA5C2E36E998BB1B570E7 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -1832,6 +1897,14 @@
 			path = "58 Button Styles";
 			sourceTree = "<group>";
 		};
+		2613AAF625811EEF8C400864 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8E10C422F31C17356014A724 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		27ECD2E3E28D0B6391DD7A21 /* 01 Swift Basics */ = {
 			isa = PBXGroup;
 			children = (
@@ -1924,6 +1997,17 @@
 				2F4A5E41EA9D5B6FDF53A59F /* PropertyWrapperBootcamp.swift */,
 			);
 			path = "30 Property Wrappers Part 1";
+			sourceTree = "<group>";
+		};
+		368EBB0B555EA85B9678245D /* Account */ = {
+			isa = PBXGroup;
+			children = (
+				597030B46658EDEFC71E111B /* BankDetails.swift */,
+				3382B22E174C115EE1DBDDF8 /* BankHistory.swift */,
+				E424FD0ACD2434559A3E5CB2 /* BankRewards.swift */,
+			);
+			name = Account;
+			path = Account;
 			sourceTree = "<group>";
 		};
 		371D3B37366766E83BE9FB60 /* Utilities */ = {
@@ -2092,6 +2176,16 @@
 			path = "32 Subscripts";
 			sourceTree = "<group>";
 		};
+		4BAF595E08A7FBAD81102B87 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				926E7B28A71CF2CE45C0E4E4 /* BankAccount.swift */,
+				BAFDC29A8C1B6A0A6DF0A9D9 /* BankEntry.swift */,
+			);
+			name = Model;
+			path = Model;
+			sourceTree = "<group>";
+		};
 		4BF2D1D9A15C816703AE4339 /* 02 SwiftUI Bootcamp */ = {
 			isa = PBXGroup;
 			children = (
@@ -2242,6 +2336,22 @@
 			path = DownloadingImages;
 			sourceTree = "<group>";
 		};
+		55FCCA8CD25EC417CC0814D1 /* DesignSystem */ = {
+			isa = PBXGroup;
+			children = (
+				25199C449252037D2720DD0B /* BankAccountRow.swift */,
+				F8A2A0AC8C0BC99FECB5B101 /* BankBanner.swift */,
+				2E31D52E374893C12C2DCCA7 /* BankCard.swift */,
+				510E92956FD4E60B5CFC918F /* BankCarousel.swift */,
+				2FFD3D1CCB701A33738E502F /* BankMeter.swift */,
+				8EAC668DE5D6813DFB2AA158 /* BankPanel.swift */,
+				8094BC430193AAA9B8D19214 /* BankStyle.swift */,
+				85208855541848D4B625D861 /* BankTile.swift */,
+			);
+			name = DesignSystem;
+			path = DesignSystem;
+			sourceTree = "<group>";
+		};
 		5649B44AF63C2247C1EA92FC /* 32 Alerts */ = {
 			isa = PBXGroup;
 			children = (
@@ -2300,6 +2410,21 @@
 				D7ADCF4B42D83A3823A52E42 /* SUIBootcampTapGestureBootcamp.swift */,
 			);
 			path = "47 Tap Gesture";
+			sourceTree = "<group>";
+		};
+		619556D89417F82992BA14B9 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				45E31691763C84F42A3D55C1 /* BankActions.swift */,
+				BA923C02655143D4541C5EBF /* BankChat.swift */,
+				4235CA0E22034C569CDABAD6 /* BankExplore.swift */,
+				EB861C889E98C8EC66FE9086 /* BankHome.swift */,
+				42AC7F6450BD413278378732 /* BankOffer.swift */,
+				4EE3D7361AB7C4970C853A0D /* BankOffers.swift */,
+				3B935FF81FF4230088952AED /* BankSummary.swift */,
+			);
+			name = Home;
+			path = Home;
 			sourceTree = "<group>";
 		};
 		62200E80C8EC67C5D30E01CB /* 23 URLSession and Combine */ = {
@@ -2487,6 +2612,18 @@
 			path = "71 Grid";
 			sourceTree = "<group>";
 		};
+		7CB82FF7EA85E2DD95783CC9 /* Payments */ = {
+			isa = PBXGroup;
+			children = (
+				FE61861B6A3CB1B64154981C /* BankDeposit.swift */,
+				F43FF0B0CFB13DAF012F6F38 /* BankPayments.swift */,
+				F9905B13FEC0A653A4E81EC3 /* BankTerminal.swift */,
+				512469427D9AB78AF9F832BC /* BankTransfer.swift */,
+			);
+			name = Payments;
+			path = Payments;
+			sourceTree = "<group>";
+		};
 		7E74AA85E747496A6E530851 /* 08 Generics */ = {
 			isa = PBXGroup;
 			children = (
@@ -2610,6 +2747,14 @@
 				1547FA51C2E86E4CA9AFD8A1 /* ContinuedCourseRotationGestureBootcamp.swift */,
 			);
 			path = "03 Rotation Gesture";
+			sourceTree = "<group>";
+		};
+		8E10C422F31C17356014A724 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				22BD7935A27D461E452B567E /* Foundation.framework */,
+			);
+			name = iOS;
 			sourceTree = "<group>";
 		};
 		8EFA54A3860377F7557E8BC6 /* 08 Mask */ = {
@@ -3237,6 +3382,14 @@
 		AC318D8730D2C6CA00FDD42B /* TinkoffBank */ = {
 			isa = PBXGroup;
 			children = (
+				368EBB0B555EA85B9678245D /* Account */,
+				4EDFCDCDB979288AD236C3E1 /* BankRoot.swift */,
+				4D7FFDDF7EF35FB76F2C80AB /* BankViewModel.swift */,
+				55FCCA8CD25EC417CC0814D1 /* DesignSystem */,
+				619556D89417F82992BA14B9 /* Home */,
+				4BAF595E08A7FBAD81102B87 /* Model */,
+				7CB82FF7EA85E2DD95783CC9 /* Payments */,
+				71351AD75A31477EDC22555D /* TinkoffBankApp.swift */,
 			);
 			path = TinkoffBank;
 			sourceTree = "<group>";
@@ -3611,6 +3764,7 @@
 				AC72FA622B513E2C009E60AB /* ForTests */,
 				AC72FA612B513E2C009E60AB /* Products */,
 				ACA9EC13309362C100B5C92E /* Recovered References */,
+				2613AAF625811EEF8C400864 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -3618,6 +3772,7 @@
 			isa = PBXGroup;
 			children = (
 				AC72FA602B513E2C009E60AB /* ForTests.app */,
+				775507A9594EB25529F3D250 /* TinkoffBank.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -6056,6 +6211,23 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		5485CDA4A3FE71A9B286FD5A /* TinkoffBank */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 16FA067BD335298348E73ED0 /* Build configuration list for PBXNativeTarget "TinkoffBank" */;
+			buildPhases = (
+				E7A12675D87294E8611480AC /* Sources */,
+				C689805AA6E4674D58EDC8ED /* Frameworks */,
+				BE8D3B5574B8578F7775AA38 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TinkoffBank;
+			productName = TinkoffBank;
+			productReference = 775507A9594EB25529F3D250 /* TinkoffBank.app */;
+			productType = "com.apple.product-type.application";
+		};
 		AC72FA5F2B513E2C009E60AB /* ForTests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = AC72FA6E2B513E2E009E60AB /* Build configuration list for PBXNativeTarget "ForTests" */;
@@ -6138,6 +6310,7 @@
 			projectRoot = "";
 			targets = (
 				AC72FA5F2B513E2C009E60AB /* ForTests */,
+				5485CDA4A3FE71A9B286FD5A /* TinkoffBank */,
 			);
 		};
 /* End PBXProject section */
@@ -6198,6 +6371,13 @@
 				F054039EE0D7C3610475488E /* CryptoCourseLaunchScreen.storyboard in Resources */,
 				CF793821526F8C5C1829B84C /* badum.mp3 in Resources */,
 				DA3ADE626B79294F0E33DD35 /* tada.mp3 in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BE8D3B5574B8578F7775AA38 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -6940,9 +7120,66 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E7A12675D87294E8611480AC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50FCDCF68D3C17436F9A21A8 /* BankDetails.swift in Sources */,
+				26D0967EB0E191DBAD0137C1 /* BankHistory.swift in Sources */,
+				5BD88EE45756005C0864A9B0 /* BankRewards.swift in Sources */,
+				10772D1D7983976D59AFF6EB /* BankRoot.swift in Sources */,
+				1A8697187E2E64AAD3313E71 /* BankViewModel.swift in Sources */,
+				8FF0E78179CEF3405308D52F /* BankAccountRow.swift in Sources */,
+				56BDEFC3A12FFEDB6B1DF690 /* BankBanner.swift in Sources */,
+				039056FB3A48FD9A7BBDF7C6 /* BankCard.swift in Sources */,
+				0D38548F5B5A5E97EEB2C69F /* BankCarousel.swift in Sources */,
+				2A6FB835A2FFD9F86E3173EE /* BankMeter.swift in Sources */,
+				025FBA426A7BC2A8EBFDA34B /* BankPanel.swift in Sources */,
+				242E4C8FF8EF572214EFA958 /* BankStyle.swift in Sources */,
+				B42D0F7C095787B17822A7A9 /* BankTile.swift in Sources */,
+				F5D8FA892E82C0D4A8E9B485 /* BankActions.swift in Sources */,
+				3207FB188EE7177ECF66A8A1 /* BankChat.swift in Sources */,
+				2EA347113C27BF14B33E8648 /* BankExplore.swift in Sources */,
+				754766E9BC8DAF7059AFAA72 /* BankHome.swift in Sources */,
+				D6C1977D79D52C7EE6CF81A4 /* BankOffer.swift in Sources */,
+				E4CA260524329420F415D7AD /* BankOffers.swift in Sources */,
+				FC835AF0EFA663F663F8BD64 /* BankSummary.swift in Sources */,
+				D33F4190E8A70BDD6E97C6BF /* BankAccount.swift in Sources */,
+				A6DDA05C588B33B697A789A2 /* BankEntry.swift in Sources */,
+				6B750DFA41548ABB057A6E24 /* BankDeposit.swift in Sources */,
+				697B41EB485458CE8D822BF3 /* BankPayments.swift in Sources */,
+				39E920EF6B9C2F6FF8D37C91 /* BankTerminal.swift in Sources */,
+				D8BFA57E106B591FB5EB7B57 /* BankTransfer.swift in Sources */,
+				65FFD6478DA5CE2D6CEDAC6B /* TinkoffBankApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
+		0931B74982851AE2CBE54BA1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemo;
+				PRODUCT_NAME = TinkoffBank;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
 		AC72FA6C2B513E2E009E60AB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -7132,9 +7369,42 @@
 			};
 			name = Release;
 		};
+		BA896C350EB7D0F1C8F2B1AD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ForTests.BankDemo;
+				PRODUCT_NAME = TinkoffBank;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		16FA067BD335298348E73ED0 /* Build configuration list for PBXNativeTarget "TinkoffBank" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA896C350EB7D0F1C8F2B1AD /* Release */,
+				0931B74982851AE2CBE54BA1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		AC72FA5B2B513E2C009E60AB /* Build configuration list for PBXProject "ForTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

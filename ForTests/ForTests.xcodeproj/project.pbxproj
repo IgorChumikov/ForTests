@@ -3234,6 +3234,23 @@
 			path = Coordinator;
 			sourceTree = "<group>";
 		};
+		AC318D8730D2C6CA00FDD42B /* TinkoffBank */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = TinkoffBank;
+			sourceTree = "<group>";
+		};
+		AC318D8830D2C6F300FDD42B /* Apps */ = {
+			isa = PBXGroup;
+			children = (
+				AC318D8730D2C6CA00FDD42B /* TinkoffBank */,
+				AC20C0012FBA6001008E9B67 /* CursorTest */,
+				AC0E23812E8D6BAB00CEC1DF /* ForTestViews */,
+			);
+			path = Apps;
+			sourceTree = "<group>";
+		};
 		AC366EAC2C20345D0029AA9A /* Menu */ = {
 			isa = PBXGroup;
 			children = (
@@ -4021,9 +4038,8 @@
 		AC9611A12DDB22D900398A1F /* App */ = {
 			isa = PBXGroup;
 			children = (
+				AC318D8830D2C6F300FDD42B /* Apps */,
 				AC8A4F083026114C0098FEF4 /* Studies */,
-				AC20C0012FBA6001008E9B67 /* CursorTest */,
-				AC0E23812E8D6BAB00CEC1DF /* ForTestViews */,
 			);
 			path = App;
 			sourceTree = "<group>";

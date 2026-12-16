@@ -4,13 +4,14 @@ struct BankRoot: View {
   @State private var model = BankViewModel()
   var body: some View {
     TabView {
-      Tab("Главная", systemImage: "house.fill") { NavigationStack { BankHome() } }
-      Tab("Платежи", systemImage: "arrow.left.arrow.right") { NavigationStack { BankPayments() } }
-      Tab("Город", systemImage: "building.2.fill") {
+      SwiftUI.Tab("Главная", systemImage: "shield.lefthalf.filled") { NavigationStack { BankHome() } }
+      SwiftUI.Tab("Платежи", systemImage: "circle.hexagongrid.fill") { NavigationStack { BankPayments() } }
+      SwiftUI.Tab("Город", systemImage: "diamond.fill") {
         NavigationStack { ScrollView { BankExplore() }.navigationTitle("Город") }
       }
-      Tab("Чат", systemImage: "message.fill") { NavigationStack { BankChat() } }
-      Tab("Витрина", systemImage: "square.grid.2x2.fill") {
+      SwiftUI.Tab("Чат", systemImage: "bubble.left.fill") { NavigationStack { BankChat() } }.badge(
+        model.unread)
+      SwiftUI.Tab("Витрина", systemImage: "square.grid.2x2.fill") {
         NavigationStack { ScrollView { BankExplore(shop: true) }.navigationTitle("Витрина") }
       }
     }

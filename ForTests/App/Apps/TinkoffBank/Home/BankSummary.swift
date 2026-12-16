@@ -4,29 +4,41 @@ struct BankSummary: View {
   @Environment(BankViewModel.self) private var model
   var index: Int?
   var body: some View {
-    let expenses = model.entries.filter { entry in
-      (index == nil || entry.account == index) && entry.amount < 0
-    }.map { -$0.amount }
-    HStack(spacing: 12) {
+    let expenses = model.monthlyExpenses(index: index)
+    HStack(spacing: BankStyle.Spacing.medium) {
       NavigationLink {
         BankHistory(filter: index)
       } label: {
         BankPanel {
-          Text("Операции").font(.headline)
-          Text(expenses.reduce(0, +).rubles).font(.headline)
-          BankMeter(values: expenses.map(Double.init))
+          VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
+            Text(index == nil ? "Все операции" : "По счёту").font(BankStyle.Typography.title)
+            Text(monthTitle).font(BankStyle.Typography.detail)
+            Text(expenses.reduce(0, +).rubles).font(BankStyle.Typography.detail)
+            Spacer(minLength: BankStyle.Spacing.small)
+            BankMeter(values: expenses.map(Double.init), colors: BankStyle.Colors.chart)
+          }.frame(minHeight: BankStyle.Spacing.summary)
         }
       }
       NavigationLink {
         BankRewards()
       } label: {
         BankPanel {
-          Text("Кэшбэк").font(.headline)
-          Text(model.accounts[index ?? 0].bonus.rubles).font(.headline)
-          BankMeter(values: [2, 1, 1], colors: [.indigo, .mint, .orange])
+          VStack(alignment: .leading, spacing: BankStyle.Spacing.small) {
+            Text("Кэшбэк и бонусы").font(BankStyle.Typography.title).multilineTextAlignment(
+              .leading)
+            Spacer(minLength: BankStyle.Spacing.small)
+            BankPartnerMarks()
+          }.frame(minHeight: BankStyle.Spacing.summary)
         }
       }
     }.buttonStyle(.plain)
+  }
+  private var monthTitle: String {
+    let months = [
+      "январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре",
+      "октябре", "ноябре", "декабре",
+    ]
+    return "Трат в " + months[Calendar(identifier: .gregorian).component(.month, from: .now) - 1]
   }
 }
 #Preview("Светлая") { NavigationStack { BankSummary() }.environment(BankViewModel()) }

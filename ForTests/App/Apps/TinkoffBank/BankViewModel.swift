@@ -22,6 +22,16 @@ import SwiftUI
       account: 1, title: "Зарплата", category: "Доходы", amount: 68000,
       date: .now.addingTimeInterval(-604800)),
   ]
+  var unread = 1
+  func monthlyExpenses(index: Int?) -> [Int] {
+    let rows = entries.filter { entry in
+      entry.amount < 0 && (index == nil || entry.account == index)
+        && Calendar.current.isDate(entry.date, equalTo: .now, toGranularity: .month)
+    }
+    return Dictionary(grouping: rows, by: \.category).values.map { group in
+      group.reduce(0) { $0 - $1.amount }
+    }.sorted(by: >)
+  }
   var expanded = false
   var selected = 0
   var sheet: BankSheet?

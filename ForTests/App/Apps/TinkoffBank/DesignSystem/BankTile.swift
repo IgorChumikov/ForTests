@@ -8,11 +8,13 @@ struct BankTile: View {
   var body: some View {
     Button(action: action) {
       VStack(spacing: BankStyle.Spacing.small) {
-        Image(systemName: icon).font(.title3.bold()).foregroundStyle(tint)
-          .frame(maxWidth: .infinity, minHeight: 48).background(
-            tint.opacity(0.11), in: .rect(cornerRadius: BankStyle.CornerRadius.tile))
-        Text(title).font(.caption).multilineTextAlignment(.center).lineLimit(2, reservesSpace: true)
-          .minimumScaleFactor(0.8)
+        Image(systemName: icon).font(BankStyle.Typography.action).foregroundStyle(tint)
+          .frame(maxWidth: .infinity, minHeight: BankStyle.Spacing.button).background(
+            BankStyle.Colors.surface, in: .rect(cornerRadius: BankStyle.CornerRadius.tile))
+        Text(title).font(BankStyle.Typography.small).multilineTextAlignment(.center).lineLimit(
+          2, reservesSpace: true
+        )
+        .minimumScaleFactor(0.8)
       }
     }.buttonStyle(.plain)
   }

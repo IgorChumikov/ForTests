@@ -6,9 +6,11 @@ struct BankPanel<Content: View>: View {
   var body: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.medium, content: content)
       .frame(maxWidth: .infinity, alignment: .leading)
-      .padding(BankStyle.Spacing.page)
+      .padding(BankStyle.Spacing.inset)
       .background(fill, in: .rect(cornerRadius: BankStyle.CornerRadius.panel))
-      .shadow(color: BankStyle.Shadows.color, radius: BankStyle.Shadows.radius, y: 4)
+      .shadow(
+        color: BankStyle.Shadows.color, radius: BankStyle.Shadows.radius,
+        y: BankStyle.Shadows.offset)
   }
 }
 #Preview {

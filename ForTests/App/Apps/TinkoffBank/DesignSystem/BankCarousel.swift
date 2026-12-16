@@ -1,10 +1,11 @@
 import SwiftUI
 
 struct BankCarousel<Content: View>: View {
+  var spacing = BankStyle.Spacing.medium
   @ViewBuilder var content: () -> Content
   var body: some View {
     ScrollView(.horizontal) {
-      HStack(spacing: BankStyle.Spacing.medium, content: content).scrollTargetLayout()
+      HStack(spacing: spacing, content: content).scrollTargetLayout()
     }.scrollIndicators(.hidden).scrollTargetBehavior(.viewAligned)
   }
 }

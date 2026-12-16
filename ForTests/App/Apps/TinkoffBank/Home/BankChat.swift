@@ -19,7 +19,7 @@ struct BankChat: View {
           draft = ""
         }.disabled(draft.isEmpty)
       }.padding()
-    }.navigationTitle("Чат")
+    }.navigationTitle("Чат").onAppear { model.unread = 0 }
   }
 }
 #Preview("Светлая") { NavigationStack { BankChat() }.environment(BankViewModel()) }

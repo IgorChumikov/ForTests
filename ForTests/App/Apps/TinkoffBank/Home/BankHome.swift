@@ -6,31 +6,17 @@ struct BankHome: View {
   @Environment(\.accessibilityReduceMotion) private var reduceMotion
   var body: some View {
     ScrollView {
-      VStack(spacing: 16) {
-        HStack {
-          Image(systemName: "person.crop.circle.fill").font(.largeTitle).foregroundStyle(.teal)
-          Text("Игорь").font(.title2.bold())
-          Spacer()
-          NavigationLink {
-            BankRewards()
-          } label: {
-            Image(systemName: "gift.fill").font(.title2)
-          }
-        }
-        TextField("Поиск по счетам", text: $query).textFieldStyle(.roundedBorder)
+      VStack(spacing: BankStyle.Spacing.headerTop) {
+        BankProfile(name: "Игорь", query: $query) { BankRewards() }
         if query.isEmpty {
-          BankCarousel {
-            ForEach(["Сервисы", "Банкоматы", "Открытия"], id: \.self) { title in
+          BankCarousel(spacing: BankStyle.Spacing.small) {
+            ForEach(stories, id: \.title) { story in
               NavigationLink {
-                ScrollView { BankExplore() }.navigationTitle(title)
+                ScrollView { BankExplore(shop: story.icon == "bag.fill") }.navigationTitle(
+                  story.title)
               } label: {
-                VStack(alignment: .leading) {
-                  Image(systemName: title == "Банкоматы" ? "map.fill" : "sparkles").font(.title2)
-                  Text(title).font(.caption.bold())
-                }.frame(width: 100, height: 84).background(
-                  .indigo.gradient, in: .rect(cornerRadius: 20)
-                ).foregroundStyle(.white)
-              }
+                BankStory(title: story.title, image: story.image, icon: story.icon)
+              }.buttonStyle(.plain)
             }
           }
           BankSummary()
@@ -48,7 +34,7 @@ struct BankHome: View {
             BankPanel {
               BankAccountRow(
                 name: account.name, balance: account.balance.rubles, icon: account.icon,
-                cards: account.cards, badge: account.bonus > 0 ? account.bonus.rubles : nil)
+                cards: account.cards, badge: account.id < 2 ? account.bonus.rubles : nil)
               if account.id == 2 {
                 Label("Скоро доставим", systemImage: "shippingbox").font(.footnote).padding(10)
                   .frame(maxWidth: .infinity, alignment: .leading).background(
@@ -61,7 +47,9 @@ struct BankHome: View {
           Button(
             model.expanded ? "Скрыть счета" : "Ещё счета",
             systemImage: model.expanded ? "eye.slash" : "eye"
-          ) { withAnimation(reduceMotion ? nil : .snappy) { model.expanded.toggle() } }.buttonStyle(
+          ) {
+            withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) { model.expanded.toggle() }
+          }.buttonStyle(
             .bordered)
           NavigationLink {
             BankDeposit()
@@ -77,11 +65,17 @@ struct BankHome: View {
         }) {
           ContentUnavailableView.search(text: query)
         }
-      }.padding()
+      }.padding(BankStyle.Spacing.inset)
     }.background(BankStyle.Colors.canvas).scrollDismissesKeyboard(.interactively)
-      .navigationTitle("Главная").navigationBarTitleDisplayMode(.inline).toolbarBackground(
-        .visible, for: .navigationBar)
+      .toolbar(.hidden, for: .navigationBar)
   }
+  private let stories = [
+    (title: "Сервисы и продукты", image: "wallet.bifold.fill", icon: "creditcard.fill"),
+    (title: "Ближайшие банкоматы", image: "map.fill", icon: "mappin.circle.fill"),
+    (title: "Выходные в Париже", image: "mountain.2.fill", icon: "airplane"),
+    (title: "Маршруты Рима", image: "building.columns.fill", icon: "map.fill"),
+    (title: "Скидки недели", image: "gift.fill", icon: "bag.fill"),
+  ]
 }
 #Preview("Светлая") { NavigationStack { BankHome() }.environment(BankViewModel()) }
 #Preview("Тёмная") {

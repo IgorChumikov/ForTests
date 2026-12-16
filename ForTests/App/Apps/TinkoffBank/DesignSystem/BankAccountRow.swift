@@ -7,23 +7,27 @@ struct BankAccountRow: View {
   let cards: [String]
   var badge: String?
   var body: some View {
-    HStack(alignment: .top, spacing: 12) {
-      Image(systemName: icon).font(.title).foregroundStyle(.teal).accessibilityHidden(true)
-      VStack(alignment: .leading, spacing: 8) {
+    HStack(alignment: .top, spacing: BankStyle.Spacing.medium) {
+      Image(systemName: icon).font(.largeTitle).symbolRenderingMode(.palette).foregroundStyle(
+        .white, BankStyle.Colors.accent
+      ).accessibilityHidden(true)
+      VStack(alignment: .leading, spacing: BankStyle.Spacing.compact) {
         HStack {
           Text(balance).font(BankStyle.Typography.amount)
           Spacer(minLength: 4)
           if let badge {
-            Text(badge).font(.caption.bold()).padding(5).background(
-              .mint.opacity(0.18), in: .capsule)
+            Label(badge, systemImage: "crown.fill").font(BankStyle.Typography.small.bold())
+              .foregroundStyle(.white).padding(.horizontal, BankStyle.Spacing.compact).padding(
+                .vertical, BankStyle.Spacing.tiny
+              ).background(BankStyle.Colors.reward, in: .capsule)
           }
         }
-        Text(name).font(.subheadline)
+        Text(name).font(BankStyle.Typography.detail)
         if !cards.isEmpty {
-          BankCarousel {
+          BankCarousel(spacing: BankStyle.Spacing.compact) {
             ForEach(cards, id: \.self) { digits in
-              BankCard(digits: digits, color: digits == cards.first ? .teal : .indigo).frame(
-                width: 52)
+              BankCard(digits: digits).frame(
+                width: BankStyle.Spacing.thumbnail)
             }
           }
         }

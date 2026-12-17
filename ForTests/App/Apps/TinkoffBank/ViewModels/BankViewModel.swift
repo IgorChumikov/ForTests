@@ -81,6 +81,16 @@ final class BankViewModel {
     return isAccountListExpanded ? accounts : Array(accounts.prefix(Constants.collapsedAccountCount))
   }
 
+  /// Счета, которые видны на главном экране всегда.
+  var primaryAccounts: [BankAccount] {
+    Array(accounts.prefix(Constants.collapsedAccountCount))
+  }
+
+  /// Счета под кнопкой «Скрытые счета».
+  var hiddenAccounts: [BankAccount] {
+    Array(accounts.dropFirst(Constants.collapsedAccountCount))
+  }
+
   func showsBonusBadge(for account: BankAccount) -> Bool {
     accounts.prefix(Constants.collapsedAccountCount).contains { $0.id == account.id }
   }

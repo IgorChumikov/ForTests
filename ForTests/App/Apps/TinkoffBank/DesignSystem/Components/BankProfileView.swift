@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Шапка главного экрана: профиль, метка демо-бренда, бонусы и поиск.
+/// Шапка главного экрана: профиль, бонусы и поиск.
 struct BankProfileView<Destination: View>: View {
   // MARK: - Public Properties
 
@@ -15,7 +15,6 @@ struct BankProfileView<Destination: View>: View {
       HStack(spacing: BankStyle.Spacing.small) {
         profile
         Spacer(minLength: BankStyle.Spacing.small)
-        brandBadge
         bonusesLink
       }
       BankSearchFieldView(text: $query)
@@ -28,39 +27,35 @@ struct BankProfileView<Destination: View>: View {
   private var profile: some View {
     HStack(spacing: BankStyle.Spacing.small) {
       Image(systemName: "person.crop.circle.fill")
-        .font(.title)
+        .resizable()
         .foregroundStyle(BankStyle.Colors.accent)
+        .frame(width: BankStyle.Size.thumbnail, height: BankStyle.Size.thumbnail)
+        .padding(BankStyle.Spacing.tiny / 2)
+        .overlay { Circle().stroke(BankStyle.Colors.pro, lineWidth: BankStyle.Spacing.tiny / 2) }
         .accessibilityHidden(true)
       VStack(alignment: .leading, spacing: .zero) {
         HStack(spacing: BankStyle.Spacing.tiny) {
-          Text(name).font(BankStyle.Typography.cardTitle)
+          Text(name).font(.title2.bold())
           Image(systemName: "chevron.right")
-            .font(BankStyle.Typography.small)
+            .font(BankStyle.Typography.body.bold())
             .accessibilityHidden(true)
         }
         Text("PRO")
-          .font(BankStyle.Typography.micro)
-          .padding(.horizontal, BankStyle.Spacing.compact)
+          .font(BankStyle.Typography.small.weight(.heavy))
+          .padding(.horizontal, BankStyle.Spacing.small)
+          .padding(.vertical, BankStyle.Spacing.tiny / 2)
           .foregroundStyle(.black)
           .background(BankStyle.Colors.pro, in: .capsule)
       }
     }
   }
 
-  private var brandBadge: some View {
-    Text("БАНК · ДЕМО")
-      .font(BankStyle.Typography.small.bold())
-      .padding(.horizontal, BankStyle.Spacing.medium)
-      .padding(.vertical, BankStyle.Spacing.tiny)
-      .foregroundStyle(.black)
-      .background(BankStyle.Colors.brand, in: .capsule)
-  }
-
   private var bonusesLink: some View {
     NavigationLink(destination: destination) {
       Image(systemName: "gift.fill")
+        .font(.title3)
         .foregroundStyle(.white)
-        .frame(width: BankStyle.Size.avatar, height: BankStyle.Size.avatar)
+        .frame(width: BankStyle.Size.thumbnail, height: BankStyle.Size.thumbnail)
         .background(BankStyle.Colors.gift, in: .circle)
     }
     .accessibilityLabel("Бонусы")

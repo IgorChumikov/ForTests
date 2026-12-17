@@ -12,7 +12,7 @@ struct BankCardView: View {
 
   /// Оформление карты демо-набора. Карты без особого дизайна получают пейзаж.
   private enum Design {
-    case leaf, hexagons, chevrons, globe, landscape
+    case leaf, hexagons, chevrons, globe, verified, landscape
 
     init(digits: String) {
       switch digits {
@@ -20,6 +20,7 @@ struct BankCardView: View {
       case "1184": self = .hexagons
       case "2715": self = .chevrons
       case "9342": self = .globe
+      case "9392", "8373": self = .verified
       default: self = .landscape
       }
     }
@@ -31,6 +32,7 @@ struct BankCardView: View {
       case .chevrons: 2
       case .globe: 3
       case .landscape: 4
+      case .verified: 5
       }
     }
 
@@ -41,6 +43,7 @@ struct BankCardView: View {
       case .chevrons: "chevron.right.2"
       case .globe: "globe"
       case .landscape: "mountain.2.fill"
+      case .verified: "checkmark.circle"
       }
     }
   }
@@ -77,7 +80,13 @@ struct BankCardView: View {
 
   @ViewBuilder
   private var decoration: some View {
-    if design == .landscape {
+    if design == .verified {
+      Image(systemName: design.symbol)
+        .font(.caption.bold())
+        .foregroundStyle(.white)
+        .padding(BankStyle.Spacing.tiny)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+    } else if design == .landscape {
       Image(systemName: design.symbol)
         .resizable()
         .scaledToFill()

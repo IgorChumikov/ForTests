@@ -121,6 +121,12 @@ struct BankViewModelTests {
 
   // MARK: - Accounts
 
+  @Test func accountsSplitIntoPrimaryAndHidden() {
+    // Then
+    #expect(sut.primaryAccounts.map(\.id) == [0, 1])
+    #expect(sut.hiddenAccounts.map(\.id) == [2])
+  }
+
   @Test func visibleAccountsDependOnExpansionAndQuery() {
     // Then
     #expect(sut.visibleAccounts(matching: "").count == 2)

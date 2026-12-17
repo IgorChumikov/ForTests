@@ -1,13 +1,17 @@
 import SwiftUI
 
-/// Вкладка «Главная»: профиль, сторис, сводка трат, быстрые действия и счета.
+/// Вкладка «Главная»: профиль, сторис, сводка трат, быстрые действия, счета и подборки.
 struct BankHomeView: View {
   // MARK: - Constants
 
   private enum Constants {
     static let userName = "Игорь"
     static let deliveryAccountID = 2
-    static let deliveryFillOpacity = 0.22
+    static let deliveryFillOpacity = 0.3
+    static let mobilePhone = BankContact.format(phone: "977 214 63 08")
+    static let mobileIcon = "simcard.fill"
+    static let otherBanksIcon = "building.columns.fill"
+    static let otherBanksBadge = "checkmark.circle.fill"
   }
 
   // MARK: - Private Properties
@@ -21,30 +25,41 @@ struct BankHomeView: View {
   // MARK: - Body
 
   var body: some View {
-    ScrollView {
+    BankCollapsingScrollView(threshold: BankStyle.Size.collapse * 2) {
       VStack(spacing: BankStyle.Spacing.headerTop) {
         BankProfileView(name: Constants.userName, query: $query) {
           BankRewardsView()
         }
-        if !isSearching {
+        if isSearching {
+          accounts(bank.visibleAccounts(matching: query))
+          emptySearchResult
+        } else {
           stories
           BankSummaryView()
           BankActionsView()
-        }
-        accounts
-        if isSearching {
-          emptySearchResult
-        } else {
+          accounts(bank.primaryAccounts)
+          mobileRow
           expandButton
+          if bank.isAccountListExpanded {
+            accounts(bank.hiddenAccounts)
+          }
           otherBanksLink
           BankOffersView()
         }
       }
-      .padding(BankStyle.Spacing.inset)
+      .padding(BankStyle.Spacing.page)
+    } bar: {
+      BankNavigationBarView(title: String(localized: "Главная")) {
+        NavigationLink {
+          BankRewardsView()
+        } label: {
+          Image(systemName: "gift.fill")
+            .font(.title2)
+            .foregroundStyle(BankStyle.Colors.accent)
+        }
+        .accessibilityLabel("Бонусы")
+      }
     }
-    .background(BankStyle.Colors.canvas)
-    .scrollDismissesKeyboard(.interactively)
-    .toolbar(.hidden, for: .navigationBar)
   }
 
   // MARK: - UI Components
@@ -55,7 +70,9 @@ struct BankHomeView: View {
         NavigationLink {
           ScrollView {
             BankExploreView(kind: story.isShopping ? .shopping : .travel)
+              .padding(.vertical, BankStyle.Spacing.page)
           }
+          .background(BankStyle.Colors.canvas)
           .navigationTitle(story.title)
         } label: {
           BankStoryView(story: story)
@@ -65,27 +82,39 @@ struct BankHomeView: View {
     }
   }
 
-  private var accounts: some View {
-    ForEach(bank.visibleAccounts(matching: query)) { account in
-      NavigationLink {
-        BankDetailsView(accountID: account.id)
-      } label: {
-        accountPanel(for: account)
+  private var mobileRow: some View {
+    Button {
+      bank.alertMessage = String(localized: "Демо: мобильная связь недоступна")
+    } label: {
+      BankPanelView {
+        BankAccountRowView(
+          name: String(localized: "Мобильная связь"),
+          balance: Constants.mobilePhone,
+          icon: Constants.mobileIcon,
+          cards: []
+        )
       }
-      .buttonStyle(.plain)
     }
+    .buttonStyle(.plain)
   }
 
   private var expandButton: some View {
-    Button(
-      bank.isAccountListExpanded ? "Скрыть счета" : "Ещё счета",
-      systemImage: bank.isAccountListExpanded ? "eye.slash" : "eye"
-    ) {
+    Button {
       withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
         bank.isAccountListExpanded.toggle()
       }
+    } label: {
+      Label(
+        bank.isAccountListExpanded ? "Скрыть" : "Скрытые счета",
+        systemImage: bank.isAccountListExpanded ? "eye.slash.fill" : "eye.fill"
+      )
+      .font(BankStyle.Typography.body.weight(.medium))
+      .foregroundStyle(.primary)
+      .padding(.horizontal, BankStyle.Spacing.page)
+      .frame(minHeight: BankStyle.Size.compactButton)
+      .background(BankStyle.Colors.inset, in: .capsule)
     }
-    .buttonStyle(.bordered)
+    .buttonStyle(.plain)
   }
 
   private var otherBanksLink: some View {
@@ -93,13 +122,35 @@ struct BankHomeView: View {
       BankDepositView()
     } label: {
       BankPanelView {
-        Label("Другие банки", systemImage: "building.columns")
-          .font(BankStyle.Typography.cardTitle)
-        Text("Ваши счета и карты")
-          .font(BankStyle.Typography.body)
+        HStack(spacing: BankStyle.Spacing.page) {
+          otherBanksIcon
+          VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
+            Text("Другие банки")
+              .font(BankStyle.Typography.heading)
+            Text("Ваши счета и карты")
+              .font(.body)
+          }
+          Spacer(minLength: .zero)
+        }
       }
     }
     .buttonStyle(.plain)
+  }
+
+  private var otherBanksIcon: some View {
+    Image(systemName: Constants.otherBanksIcon)
+      .font(.title3)
+      .foregroundStyle(.white)
+      .frame(width: BankStyle.Size.thumbnail, height: BankStyle.Size.thumbnail)
+      .background(Color(.systemGray3), in: .circle)
+      .overlay(alignment: .bottomTrailing) {
+        Image(systemName: Constants.otherBanksBadge)
+          .font(BankStyle.Typography.body.bold())
+          .foregroundStyle(.white, Color(.systemGray))
+          .background(.white, in: .circle)
+          .offset(x: BankStyle.Spacing.tiny, y: BankStyle.Spacing.tiny)
+      }
+      .accessibilityHidden(true)
   }
 
   @ViewBuilder
@@ -111,6 +162,17 @@ struct BankHomeView: View {
 
   // MARK: - Private Methods
 
+  private func accounts(_ list: [BankAccount]) -> some View {
+    ForEach(list) { account in
+      NavigationLink {
+        BankDetailsView(accountID: account.id)
+      } label: {
+        accountPanel(for: account)
+      }
+      .buttonStyle(.plain)
+    }
+  }
+
   private func accountPanel(for account: BankAccount) -> some View {
     BankPanelView {
       BankAccountRowView(
@@ -118,19 +180,32 @@ struct BankHomeView: View {
         balance: account.balance.rubles,
         icon: account.icon,
         cards: account.cards,
-        badge: bank.showsBonusBadge(for: account) ? account.bonus.rubles : nil
+        badge: badge(for: account),
+        isMuted: bank.hiddenAccounts.contains { $0.id == account.id },
+        isVerified: account.isVerified
       )
       if account.id == Constants.deliveryAccountID {
-        Label("Скоро доставим", systemImage: "shippingbox")
-          .font(BankStyle.Typography.label)
-          .padding(BankStyle.Spacing.regular)
+        Text("Скоро доставим")
+          .font(.body)
+          .padding(BankStyle.Spacing.page)
           .frame(maxWidth: .infinity, alignment: .leading)
           .background(
-            .yellow.opacity(Constants.deliveryFillOpacity),
-            in: .rect(cornerRadius: BankStyle.CornerRadius.tile)
+            BankStyle.Colors.brand.opacity(Constants.deliveryFillOpacity),
+            in: .rect(cornerRadius: BankStyle.CornerRadius.large)
           )
+          .padding(.top, BankStyle.Spacing.small)
       }
     }
+  }
+
+  private func badge(for account: BankAccount) -> BankAccountRowView.Badge? {
+    if bank.showsBonusBadge(for: account) {
+      return .bonus(account.bonus.rubles)
+    }
+    if account.points > 0 {
+      return .points(account.points.formatted())
+    }
+    return account.incomeText.map { .income($0) }
   }
 }
 

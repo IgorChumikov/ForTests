@@ -185,16 +185,6 @@
         }
       }
     },
-    "БАНК · ДЕМО" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "БАНК · ДЕМО"
-          }
-        }
-      }
-    },
     "Банк для близких" : {
       "localizations" : {
         "ru" : {
@@ -211,6 +201,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Безопасность"
+          }
+        }
+      }
+    },
+    "Билеты на поезд от 595 ₽" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Билеты на поезд от 595 ₽"
+          }
+        }
+      }
+    },
+    "Большая распродажа" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Большая распродажа"
           }
         }
       }
@@ -281,6 +291,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "В избранное"
+          }
+        }
+      }
+    },
+    "В путешествие" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В путешествие"
           }
         }
       }
@@ -635,6 +655,16 @@
         }
       }
     },
+    "Демо: мобильная связь недоступна" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: мобильная связь недоступна"
+          }
+        }
+      }
+    },
     "Демо: настройки ленты недоступны" : {
       "localizations" : {
         "ru" : {
@@ -651,6 +681,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Демо: переводы доступны только на российские номера"
+          }
+        }
+      }
+    },
+    "Демо: раздел путешествий недоступен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: раздел путешествий недоступен"
           }
         }
       }
@@ -725,16 +765,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Для бизнеса"
-          }
-        }
-      }
-    },
-    "До 10% за путешествия" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "До 10% за путешествия"
           }
         }
       }
@@ -825,16 +855,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ещё"
-          }
-        }
-      }
-    },
-    "Ещё счета" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ещё счета"
           }
         }
       }
@@ -949,16 +969,6 @@
         }
       }
     },
-    "Зимние скидки" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Зимние скидки"
-          }
-        }
-      }
-    },
     "Игры" : {
       "localizations" : {
         "ru" : {
@@ -1009,12 +1019,12 @@
         }
       }
     },
-    "Инвестиции" : {
+    "Инвестиции от 5 ₽" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Инвестиции"
+            "value" : "Инвестиции от 5 ₽"
           }
         }
       }
@@ -1179,6 +1189,16 @@
         }
       }
     },
+    "Кэшбэк до 30% и скидки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кэшбэк до 30% и скидки"
+          }
+        }
+      }
+    },
     "Кэшбэк и бонусы" : {
       "localizations" : {
         "ru" : {
@@ -1219,12 +1239,22 @@
         }
       }
     },
-    "Мой дом · Добавить платежи" : {
+    "Можно добавить платежи" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Мой дом · Добавить платежи"
+            "value" : "Можно добавить платежи"
+          }
+        }
+      }
+    },
+    "Мой дом" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мой дом"
           }
         }
       }
@@ -1929,12 +1959,12 @@
         }
       }
     },
-    "Популярные маршруты" : {
+    "Популярные ж/д маршруты" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Популярные маршруты"
+            "value" : "Популярные ж/д маршруты"
           }
         }
       }
@@ -1949,12 +1979,32 @@
         }
       }
     },
+    "Посмотреть" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посмотреть"
+          }
+        }
+      }
+    },
     "Пособия" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пособия"
+          }
+        }
+      }
+    },
+    "Праздничные подарки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Праздничные подарки"
           }
         }
       }
@@ -2205,16 +2255,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Скрыть"
-          }
-        }
-      }
-    },
-    "Скрыть счета" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Скрыть счета"
           }
         }
       }
@@ -2479,6 +2519,16 @@
         }
       }
     },
+    "Хочу" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хочу"
+          }
+        }
+      }
+    },
     "Чат" : {
       "localizations" : {
         "ru" : {
@@ -2634,6 +2684,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "октябре"
+          }
+        }
+      }
+    },
+    "от %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "от %@"
           }
         }
       }

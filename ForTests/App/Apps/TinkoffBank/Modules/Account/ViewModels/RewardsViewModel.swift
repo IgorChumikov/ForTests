@@ -44,7 +44,7 @@ final class RewardsViewModel {
   // MARK: - Initialization
 
   /// - Parameter monthName: Месяц в предложном падеже для заголовков предложений: «декабре».
-  init(monthName: String = Date.now.prepositionalMonthName()) {
+  init(monthName: String = BankDemoDate.now().prepositionalMonthName()) {
     offerSource = Self.sampleOffers(monthName: monthName)
   }
 

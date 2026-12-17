@@ -6,6 +6,8 @@ struct BankChatBubbleView: View {
 
   let message: BankChatMessage
   var authorTitle = String(localized: "Ассистент поддержки")
+  /// Подпись дня в шапке сообщения поддержки, например «Сегодня». Без неё — дата.
+  var dateTitle: String?
   var onAction: (String) -> Void = { _ in }
 
   // MARK: - Private Properties
@@ -67,8 +69,14 @@ struct BankChatBubbleView: View {
     HStack(spacing: BankStyle.Spacing.compact) {
       Text(authorTitle)
         .foregroundStyle(BankStyle.Colors.accent)
-      Text(message.date, format: .dateTime.day().month(.wide))
-        .foregroundStyle(.secondary)
+      Group {
+        if let dateTitle {
+          Text(dateTitle)
+        } else {
+          Text(message.date, format: .dateTime.day().month(.wide))
+        }
+      }
+      .foregroundStyle(.secondary)
     }
     .font(BankStyle.Typography.caption)
     .lineLimit(1)

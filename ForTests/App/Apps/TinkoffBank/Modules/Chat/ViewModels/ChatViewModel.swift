@@ -50,6 +50,18 @@ final class ChatViewModel {
 
   // MARK: - Public Methods
 
+  /// Подпись дня по реальной дате: «Сегодня», «Вчера» или «14 января».
+  func title(for date: Date) -> String {
+    if calendar.isDate(date, inSameDayAs: now()) {
+      return String(localized: "Сегодня")
+    }
+    if let yesterday = calendar.date(byAdding: .day, value: -1, to: now()),
+      calendar.isDate(date, inSameDayAs: yesterday) {
+      return String(localized: "Вчера")
+    }
+    return date.formatted(.dateTime.day().month(.wide).locale(Locale(identifier: "ru_RU")))
+  }
+
   /// Отправляет черновик и очищает поле ввода.
   func sendDraft() {
     let text = draft.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -116,7 +128,7 @@ extension ChatViewModel {
         text: """
           **Полис можно оформить заранее**
 
-          Стоимость страховки может вырасти в следующем году. Купите полис сейчас \
+          Стоимость страховки может вырасти уже весной. Купите полис сейчас \
           и выберите дату, с которой он начнёт действовать.
 
           В сервисе сравнения:
@@ -125,13 +137,13 @@ extension ChatViewModel {
           • рассчитаем цену за пару минут с учётом вашей истории;
           • покажем итоговую сумму без скрытых комиссий.
           """,
-        date: date(daysAgo: 17, hour: 16, minute: 34),
+        date: date(daysAgo: 4, hour: 16, minute: 34),
         action: "Оформить полис"
       ),
       BankChatMessage(
         author: .support,
         text: "Расскажите, что вы думаете о накопительном счёте. Это поможет нам стать лучше.",
-        date: date(daysAgo: 8, hour: 16, minute: 13),
+        date: date(daysAgo: 1, hour: 16, minute: 13),
         action: "Рассказать"
       ),
     ]

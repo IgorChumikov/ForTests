@@ -17,7 +17,9 @@ struct BankChatView: View {
         ForEach(model.days) { day in
           dateSeparator(day.date)
           ForEach(day.messages) { message in
-            BankChatBubbleView(message: message) { model.sendAction($0) }
+            BankChatBubbleView(message: message, dateTitle: model.title(for: message.date)) {
+              model.sendAction($0)
+            }
               .transition(.move(edge: .bottom).combined(with: .opacity))
               .id(message.id)
           }
@@ -72,7 +74,7 @@ struct BankChatView: View {
   // MARK: - Private Methods
 
   private func dateSeparator(_ date: Date) -> some View {
-    Text(date, format: .dateTime.day().month(.wide))
+    Text(model.title(for: date))
       .font(BankStyle.Typography.caption.weight(.medium))
       .foregroundStyle(.secondary)
       .padding(.vertical, BankStyle.Spacing.tiny)

@@ -12,7 +12,7 @@ struct BankSummaryView: View {
   @Environment(BankViewModel.self) private var bank
 
   private var monthTitle: String {
-    String(localized: "Трат в \(Date.now.prepositionalMonthName())")
+    String(localized: "Трат в \(bank.today.prepositionalMonthName())")
   }
 
   // MARK: - Body

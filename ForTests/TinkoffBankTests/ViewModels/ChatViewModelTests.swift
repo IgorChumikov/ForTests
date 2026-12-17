@@ -78,4 +78,12 @@ struct ChatViewModelTests {
     #expect(days.count == 2)
     #expect(days.map { $0.messages.count } == [1, 2])
   }
+
+  @Test func dayTitlesUseTodayAndYesterday() {
+    let sut = makeSUT()
+
+    #expect(sut.title(for: TestClock.now) == "Сегодня")
+    #expect(sut.title(for: TestClock.date(daysAgo: 1)) == "Вчера")
+    #expect(sut.title(for: TestClock.date(daysAgo: 3)) != "Вчера")
+  }
 }

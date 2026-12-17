@@ -34,7 +34,7 @@ struct BankRewardOfferCardView: View {
 
 #Preview {
   BankRewardOfferCardView(
-    offer: RewardsViewModel.sampleOffers(monthName: "декабре")[0]
+    offer: RewardsViewModel.sampleOffers(monthName: "январе")[0]
   )
   .padding()
 }

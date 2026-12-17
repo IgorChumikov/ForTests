@@ -17,7 +17,7 @@ struct BankDepositAccountRowView: View {
         .background(BankStyle.Colors.accent, in: .circle)
         .accessibilityHidden(true)
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-        Text(account.balance.rubles)
+        Text(account.balanceText)
           .font(BankStyle.Typography.heading)
           .foregroundStyle(.primary)
         Text(account.name)

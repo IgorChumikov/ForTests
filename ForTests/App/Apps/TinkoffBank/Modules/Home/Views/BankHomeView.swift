@@ -179,7 +179,7 @@ struct BankHomeView: View {
     BankPanelView {
       BankAccountRowView(
         name: account.name,
-        balance: account.balance.rubles,
+        balance: account.balanceText,
         icon: account.icon,
         cards: account.cards,
         badge: badge(for: account),

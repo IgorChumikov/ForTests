@@ -91,14 +91,14 @@ final class ExploreViewModel {
     Item(
       title: "Поезд в Санкт-Петербург",
       price: 1198,
-      details: "20 дек · из Москвы",
+      details: "20 янв · из Москвы",
       symbol: "moon.stars.fill",
       colors: [Color(red: 0.95, green: 0.6, blue: 0.45), Color(red: 0.24, green: 0.2, blue: 0.45)]
     ),
     Item(
       title: "Поезд в Казань",
       price: 1800,
-      details: "22 дек · из Москвы",
+      details: "22 янв · из Москвы",
       symbol: "building.2.fill",
       colors: [Color(red: 0.45, green: 0.75, blue: 0.7), Color(red: 0.1, green: 0.3, blue: 0.35)]
     ),

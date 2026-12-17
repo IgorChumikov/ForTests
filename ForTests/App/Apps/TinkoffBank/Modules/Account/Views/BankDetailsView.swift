@@ -70,7 +70,7 @@ struct BankDetailsView: View {
       .padding()
     }
     .background(BankStyle.Colors.canvas)
-    .navigationTitle(account.name + " · " + account.balance.rubles)
+    .navigationTitle(account.name + " · " + account.balanceText)
     .navigationBarTitleDisplayMode(.inline)
     .toolbarRole(.editor)
     .confirmationDialog("Изменить статус карты?", isPresented: $isConfirmingCardStatus) {
@@ -83,7 +83,7 @@ struct BankDetailsView: View {
     BankPanelView(fill: .indigo) {
       TextField("Название", text: name)
         .font(BankStyle.Typography.cardTitle)
-      Text(account.balance.rubles)
+      Text(account.balanceText)
         .font(.largeTitle.bold())
       BankCarouselView {
         ForEach(account.cards, id: \.self) { digits in
@@ -175,7 +175,7 @@ struct BankDetailsView: View {
       NavigationLink("Выписка по счёту") { BankHistoryView(accountID: accountID) }
       Button("Тариф") { bank.alertMessage = String(localized: "Обслуживание · 0 ₽ в месяц") }
       Button("Заказать справку") {
-        bank.alertMessage = String(localized: "Остаток на счёте · \(account.balance.rubles)")
+        bank.alertMessage = String(localized: "Остаток на счёте · \(account.balanceText)")
       }
       Button("Услуги") { bank.alertMessage = String(localized: "Уведомления подключены") }
       if !account.cards.isEmpty {

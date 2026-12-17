@@ -36,6 +36,9 @@ final class BankViewModel {
   var presentedSheet: BankSheet?
   var alertMessage: String?
 
+  /// Текущая дата приложения: в демо — 15 января 2027 года.
+  var today: Date { now() }
+
   var selectedAccount: BankAccount {
     accounts[accountIndex(for: selectedAccountID) ?? 0]
   }
@@ -56,7 +59,7 @@ final class BankViewModel {
     accounts: [BankAccount] = BankAccount.samples,
     entries: [BankEntry]? = nil,
     calendar: Calendar = .current,
-    now: @escaping () -> Date = { .now }
+    now: @escaping () -> Date = BankDemoDate.now
   ) {
     self.accounts = accounts
     self.entries = entries ?? BankEntry.samples(relativeTo: now())
@@ -144,7 +147,7 @@ final class BankViewModel {
       .sorted { $0.date > $1.date }
   }
 
-  /// Заголовок секции: «Сегодня», «Вчера» или дата вида «14 декабря».
+  /// Заголовок секции: «Сегодня», «Вчера» или дата вида «14 января».
   func title(for day: BankEntryDay) -> String {
     if calendar.isDate(day.date, inSameDayAs: now()) {
       return String(localized: "Сегодня")

@@ -196,7 +196,7 @@ struct BankCardDetailsView: View {
   private func cardFace(_ cardDigits: String) -> some View {
     BankCardFaceView(
       digits: cardDigits,
-      balance: bank.account(forCard: cardDigits)?.balance.rubles ?? "",
+      balance: bank.account(forCard: cardDigits)?.balanceText ?? "",
       settings: bank.settings(forCard: cardDigits)
     )
     .overlay(alignment: .trailing) {
@@ -278,7 +278,7 @@ struct BankCardDetailsView: View {
         VStack(alignment: .leading, spacing: BankStyle.Spacing.small) {
           Text("Операции по карте")
             .font(BankStyle.Typography.heading)
-          Text("Трат в \(Date.now.prepositionalMonthName()) \(expenses.reduce(0, +).rubles)")
+          Text("Трат в \(bank.today.prepositionalMonthName()) \(expenses.reduce(0, +).rubles)")
             .font(.body)
           BankMeterView(values: expenses.map(Double.init), colors: BankStyle.Colors.chart)
             .padding(.top, BankStyle.Spacing.small)
@@ -364,7 +364,7 @@ struct BankCardDetailsView: View {
         }
         BankAccountRowView(
           name: account.name,
-          balance: account.balance.rubles,
+          balance: account.balanceText,
           icon: account.icon,
           cards: []
         )

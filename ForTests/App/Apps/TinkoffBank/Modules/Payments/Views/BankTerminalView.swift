@@ -91,7 +91,7 @@ struct BankTerminalView: View {
       Picker("Счёт", selection: $bank.selectedAccountID) {
         ForEach(bank.accounts) { Text($0.name).tag($0.id) }
       }
-      Button(isBalanceHidden ? String(localized: "Показать баланс") : bank.selectedAccount.balance.rubles) {
+      Button(isBalanceHidden ? String(localized: "Показать баланс") : bank.selectedAccount.balanceText) {
         isBalanceHidden.toggle()
       }
     }

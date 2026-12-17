@@ -30,7 +30,7 @@ struct BankEntry: Identifiable, Hashable {
 // MARK: - Samples
 
 extension BankEntry {
-  /// Тестовые операции, привязанные к дате `now`.
+  /// Тестовые операции за последние две недели до `now`; в демо это 1–15 января 2027.
   static func samples(relativeTo now: Date) -> [BankEntry] {
     let day: TimeInterval = 86_400
     let yesterday = now.addingTimeInterval(-day)
@@ -88,7 +88,7 @@ extension BankEntry {
         title: "Билеты на поезд",
         category: "Путешествия",
         amount: -10588,
-        date: now.addingTimeInterval(-2 * day),
+        date: now.addingTimeInterval(-3 * day),
         icon: "tram.fill",
         tint: .blue,
         bonus: 105
@@ -98,7 +98,7 @@ extension BankEntry {
         title: "Кофейня",
         category: "Рестораны",
         amount: -390,
-        date: now.addingTimeInterval(-3 * day),
+        date: now.addingTimeInterval(-4 * day),
         icon: "cup.and.saucer.fill",
         tint: .brown,
         bonus: 4
@@ -108,7 +108,7 @@ extension BankEntry {
         title: "Кэшбэк",
         category: "Бонусы",
         amount: 1200,
-        date: now.addingTimeInterval(-3 * day),
+        date: now.addingTimeInterval(-4 * day),
         icon: "percent",
         tint: .purple
       ),
@@ -117,9 +117,49 @@ extension BankEntry {
         title: "Зарплата",
         category: "Доходы",
         amount: 68000,
-        date: now.addingTimeInterval(-7 * day),
+        date: now.addingTimeInterval(-5 * day),
         icon: "briefcase.fill",
         tint: BankStyle.Colors.positive
+      ),
+      BankEntry(
+        accountID: 1,
+        title: "Аптека",
+        category: "Медицина",
+        amount: -640,
+        date: now.addingTimeInterval(-2 * day),
+        icon: "pills.fill",
+        tint: .mint,
+        bonus: 6
+      ),
+      BankEntry(
+        accountID: 0,
+        title: "Такси",
+        category: "Транспорт",
+        amount: -520,
+        date: now.addingTimeInterval(-6 * day),
+        icon: "car.fill",
+        tint: .yellow,
+        bonus: 5
+      ),
+      BankEntry(
+        accountID: 1,
+        title: "Подписка на музыку",
+        category: "Развлечения",
+        amount: -299,
+        date: now.addingTimeInterval(-10 * day),
+        icon: "music.note",
+        tint: .pink,
+        bonus: 3
+      ),
+      BankEntry(
+        accountID: 0,
+        title: "Кинотеатр",
+        category: "Развлечения",
+        amount: -900,
+        date: now.addingTimeInterval(-13 * day),
+        icon: "film.fill",
+        tint: .red,
+        bonus: 9
       ),
     ]
   }

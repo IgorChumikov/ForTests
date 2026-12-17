@@ -75,7 +75,7 @@ struct BankEntryRowView: View {
 
 #Preview {
   VStack(spacing: BankStyle.Spacing.small) {
-    ForEach(BankEntry.samples(relativeTo: .now)) { entry in
+    ForEach(BankEntry.samples(relativeTo: BankDemoDate.start)) { entry in
       BankEntryRowView(
         entry: entry,
         accountName: "Дебетовая карта",

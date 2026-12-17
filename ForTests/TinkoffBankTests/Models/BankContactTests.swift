@@ -43,4 +43,16 @@ struct BankContactTests {
     #expect(investments.incomeText?.hasPrefix("+7\u{a0}₽ · 10,27") == true)
     #expect(plain.incomeText == nil)
   }
+
+  @Test func balanceTextShowsKopecksOnlyWhenPresent() {
+    // Given
+    let withKopecks = BankAccount(id: 0, name: "Основной", balance: 120_445, kopecks: 25)
+    let whole = BankAccount(id: 1, name: "Копилка", balance: 650_000)
+
+    // Then
+    let digits = withKopecks.balanceText.filter { $0.isNumber || $0 == "," }
+    #expect(digits == "120445,25")
+    #expect(withKopecks.balanceText.hasSuffix("₽"))
+    #expect(whole.balanceText == 650_000.rubles)
+  }
 }

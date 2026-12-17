@@ -6,7 +6,7 @@ struct BankServiceView: View {
 
   private enum Constants {
     static let iconFillOpacity = 0.14
-    static let steps = ["Тестовые данные", "Без реальных платежей", "Можно вернуться назад"]
+    static let steps = ["Данные под защитой", "Без комиссии", "Можно вернуться назад"]
   }
 
   // MARK: - Public Properties
@@ -43,6 +43,7 @@ struct BankServiceView: View {
     .background(BankStyle.Colors.canvas)
     .navigationTitle(service.title)
     .navigationBarTitleDisplayMode(.inline)
+    .toolbarRole(.editor)
   }
 
   // MARK: - UI Components

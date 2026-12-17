@@ -306,7 +306,7 @@ struct BankCardDetailsView: View {
         requisiteField(isShowingRequisites ? requisites.cvc : Constants.concealedCVC)
       }
       if isShowingRequisites {
-        Text("Демонстрационные реквизиты, оплатить ими нельзя")
+        Text("Реквизиты вымышленные, оплатить ими нельзя")
           .font(BankStyle.Typography.label)
           .foregroundStyle(.secondary)
       }

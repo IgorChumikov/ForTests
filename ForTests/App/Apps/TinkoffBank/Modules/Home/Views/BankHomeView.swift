@@ -76,6 +76,7 @@ struct BankHomeView: View {
           }
           .background(BankStyle.Colors.canvas)
           .navigationTitle(story.title)
+          .toolbarRole(.editor)
         } label: {
           BankStoryView(story: story)
         }

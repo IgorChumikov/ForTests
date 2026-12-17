@@ -135,7 +135,7 @@ struct BankRewardsView: View {
     BankPanelView {
       Text("Приглашайте друзей")
         .font(BankStyle.Typography.heading)
-      ShareLink(item: String(localized: "Попробуйте демо банка")) {
+      ShareLink(item: String(localized: "Попробуйте T-банк")) {
         Label("Поделиться", systemImage: "square.and.arrow.up")
           .font(BankStyle.Typography.body)
       }

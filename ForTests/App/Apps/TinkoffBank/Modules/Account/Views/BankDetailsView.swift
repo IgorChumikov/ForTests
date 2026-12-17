@@ -157,13 +157,13 @@ struct BankDetailsView: View {
 
   private var requisitesPanel: some View {
     BankPanelView {
-      ShareLink(item: String(localized: "Демо · Договор \(contractNumber)")) {
+      ShareLink(item: String(localized: "Договор \(contractNumber)")) {
         Label("Реквизиты · \(contractNumber)", systemImage: "square.and.arrow.up")
       }
       HStack(spacing: BankStyle.Spacing.small) {
         Button("QR-код") { bank.presentedSheet = .scan }
         Spacer(minLength: .zero)
-        ShareLink(item: "https://example.com/demo/\(accountID)") { Text("Ссылка") }
+        ShareLink(item: "https://example.com/account/\(accountID)") { Text("Ссылка") }
       }
     }
   }

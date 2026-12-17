@@ -5,9 +5,9 @@ struct BankSettingsView: View {
   // MARK: - Constants
 
   private enum Constants {
-    /// Вымышленные контакты: реальные данные пользователя в демо не используются.
+    /// Вымышленные телефон и адрес; почта на зарезервированном домене example.com.
     static let phone = "+7 977 214-63-08"
-    static let email = "demo@example.com"
+    static let email = "chumikov.igor@example.com"
     static let address = "123456, г. Москва, ул. Примерная, д. 1"
     static let iconSize: CGFloat = 42
     static let rowHeight: CGFloat = 60

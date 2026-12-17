@@ -155,6 +155,7 @@ struct BankUserProfileView: View {
     }
     .background(BankStyle.Colors.page)
     .navigationTitle("Документы")
+    .toolbarRole(.editor)
   }
 
   private var helpPanel: some View {
@@ -190,6 +191,7 @@ struct BankUserProfileView: View {
   private func documentTile(_ document: BankDocument) -> some View {
     BankProfileTileView(
       title: document.title,
+      subtitle: document.owner,
       icon: "person.text.rectangle.fill",
       tint: document.kind == .passport ? Constants.passportTint : Constants.foreignPassportTint,
       style: .inset

@@ -33,6 +33,7 @@ struct BankDepositView: View {
         BankDepositAmountView(source: source)
       }
     }
+    .toolbarRole(.editor)
   }
 
   // MARK: - UI Components
@@ -85,7 +86,7 @@ struct BankDepositView: View {
       } label: {
         BankDepositActionCardView(title: String(localized: "По QR-коду"), symbol: Constants.qrSymbol)
       }
-      ShareLink(item: String(localized: "Демо-сбор · \(Constants.collectionAmount.rubles)")) {
+      ShareLink(item: String(localized: "Сбор · \(Constants.collectionAmount.rubles)")) {
         BankDepositActionCardView(
           title: String(localized: "Создать сбор денег"),
           symbol: Constants.collectionSymbol

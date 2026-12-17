@@ -725,36 +725,6 @@
         }
       }
     },
-    "Демо · Договор %@" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо · Договор %@"
-          }
-        }
-      }
-    },
-    "Демо-сбор · %@" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо-сбор · %@"
-          }
-        }
-      }
-    },
-    "Демонстрационные реквизиты, оплатить ими нельзя" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демонстрационные реквизиты, оплатить ими нельзя"
-          }
-        }
-      }
-    },
     "Детали счёта" : {
       "localizations" : {
         "ru" : {
@@ -855,6 +825,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Добавить карту для близких"
+          }
+        }
+      }
+    },
+    "Договор %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Договор %@"
           }
         }
       }
@@ -2389,12 +2369,12 @@
         }
       }
     },
-    "Попробуйте демо банка" : {
+    "Попробуйте T-банк" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Попробуйте демо банка"
+            "value" : "Попробуйте T-банк"
           }
         }
       }
@@ -2649,6 +2629,16 @@
         }
       }
     },
+    "Реквизиты вымышленные, оплатить ими нельзя" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реквизиты вымышленные, оплатить ими нельзя"
+          }
+        }
+      }
+    },
     "Рестораны" : {
       "localizations" : {
         "ru" : {
@@ -2675,6 +2665,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Самое выгодное сегодня"
+          }
+        }
+      }
+    },
+    "Сбор · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сбор · %@"
           }
         }
       }

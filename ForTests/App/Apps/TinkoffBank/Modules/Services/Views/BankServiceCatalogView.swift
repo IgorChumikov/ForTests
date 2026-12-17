@@ -45,6 +45,7 @@ struct BankServiceCatalogView: View {
     .background(BankStyle.Colors.canvas)
     .navigationTitle(title)
     .navigationBarTitleDisplayMode(.inline)
+    .toolbarRole(.editor)
     .toolbar(.visible, for: .navigationBar)
     .searchable(text: $query, prompt: "Поиск")
   }

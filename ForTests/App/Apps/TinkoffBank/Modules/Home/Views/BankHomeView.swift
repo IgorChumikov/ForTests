@@ -86,7 +86,7 @@ struct BankHomeView: View {
 
   private var mobileRow: some View {
     Button {
-      bank.alertMessage = String(localized: "Демо: мобильная связь недоступна")
+      bank.showUnavailable()
     } label: {
       BankPanelView {
         BankAccountRowView(

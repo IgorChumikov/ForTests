@@ -38,9 +38,9 @@ struct BankChatView: View {
     .background(BankStyle.Colors.page)
     .safeAreaInset(edge: .top, spacing: .zero) {
       BankChatHeaderView {
-        bank.alertMessage = String(localized: "Демо: звонок в поддержку недоступен")
+        bank.showUnavailable()
       } onVideoCall: {
-        bank.alertMessage = String(localized: "Демо: видеозвонок недоступен")
+        bank.showUnavailable()
       }
     }
     .safeAreaInset(edge: .bottom, spacing: .zero) {

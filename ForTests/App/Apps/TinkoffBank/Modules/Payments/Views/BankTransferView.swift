@@ -90,7 +90,7 @@ struct BankTransferView: View {
   private var searchBar: some View {
     HStack(spacing: BankStyle.Spacing.small) {
       Button {
-        bank.alertMessage = String(localized: "Демо: переводы доступны только на российские номера")
+        bank.showUnavailable()
       } label: {
         HStack(spacing: BankStyle.Spacing.small) {
           Text(Constants.countryFlag)
@@ -111,7 +111,7 @@ struct BankTransferView: View {
           .autocorrectionDisabled()
           .submitLabel(.search)
         Button("Сканировать номер", systemImage: Constants.scanIcon) {
-          bank.alertMessage = String(localized: "Демо: сканирование номера недоступно")
+          bank.showUnavailable()
         }
         .labelStyle(.iconOnly)
         .font(.title3)

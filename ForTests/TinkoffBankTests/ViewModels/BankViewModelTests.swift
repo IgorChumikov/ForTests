@@ -157,6 +157,14 @@ struct BankViewModelTests {
     #expect(sut.account(withID: 1)?.isBlocked == true)
   }
 
+  @Test func showUnavailableUsesAbroadMessage() {
+    // When
+    sut.showUnavailable()
+
+    // Then
+    #expect(sut.alertMessage == "Вы сейчас находитесь за границей, данный функционал не работает")
+  }
+
   @Test func depositButtonTitleNamesPayrollAccount() {
     #expect(sut.depositButtonTitle(forAccountID: 0) == "Пополнить\nПолучка")
     #expect(sut.depositButtonTitle(forAccountID: 1) == "Пополнить\nсчёт")

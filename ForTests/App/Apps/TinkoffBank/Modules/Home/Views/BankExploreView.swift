@@ -52,7 +52,7 @@ struct BankExploreView: View {
     }
     .bankBleed(BankStyle.Spacing.page)
     Button("В путешествие") {
-      bank.alertMessage = String(localized: "Демо: раздел путешествий недоступен")
+      bank.showUnavailable()
     }
     .buttonStyle(.bankPrimary)
   }

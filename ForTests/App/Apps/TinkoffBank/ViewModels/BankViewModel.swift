@@ -20,6 +20,11 @@ final class BankViewModel {
     static let installmentThreshold = 2000
   }
 
+  /// Текст для функций, которых нет в приложении.
+  static let unavailableMessage = String(
+    localized: "Вы сейчас находитесь за границей, данный функционал не работает"
+  )
+
   // MARK: - Public Properties
 
   var accounts: [BankAccount]
@@ -312,6 +317,11 @@ final class BankViewModel {
     isDailyBonusClaimed = true
   }
 
+  /// Показывает сообщение о том, что функция сейчас не работает.
+  func showUnavailable() {
+    alertMessage = Self.unavailableMessage
+  }
+
   func markMessagesAsRead() {
     unreadMessageCount = 0
   }
@@ -368,6 +378,6 @@ final class BankViewModel {
 
   private func finishOperation(amount: Int) {
     presentedSheet = nil
-    alertMessage = String(localized: "Демооперация выполнена на \(amount.rubles)")
+    alertMessage = String(localized: "Операция выполнена на \(amount.rubles)")
   }
 }

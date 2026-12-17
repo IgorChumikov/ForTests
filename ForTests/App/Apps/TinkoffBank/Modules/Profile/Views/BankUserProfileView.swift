@@ -31,7 +31,7 @@ struct BankUserProfileView: View {
         shortcuts
         documentsPanel
         Button {
-          demo(String(localized: "Демо: подборка вакансий недоступна"))
+          bank.showUnavailable()
         } label: {
           BankProfileLinkView(
             title: String(localized: "Моя карьера"),
@@ -51,7 +51,7 @@ struct BankUserProfileView: View {
         }
         .buttonStyle(.plain)
         Button {
-          demo(String(localized: "Демо: отзывы недоступны"))
+          bank.showUnavailable()
         } label: {
           BankProfileLinkView(
             title: String(localized: "Отзывы"),
@@ -84,7 +84,7 @@ struct BankUserProfileView: View {
     }
     .confirmationDialog("Выйти из приложения?", isPresented: $isConfirmingLogout, titleVisibility: .visible) {
       Button("Выйти", role: .destructive) {
-        demo(String(localized: "Демо: выход недоступен, данные хранятся только на устройстве"))
+        bank.showUnavailable()
       }
     }
   }
@@ -113,7 +113,7 @@ struct BankUserProfileView: View {
         )
       }
       Button {
-        demo(String(localized: "Демо: справки по счетам формируются в отделении"))
+        bank.showUnavailable()
       } label: {
         BankProfileTileView(
           title: String(localized: "Справки"),
@@ -138,7 +138,7 @@ struct BankUserProfileView: View {
       }
       .bankBleed(BankStyle.Spacing.inset)
       insetButton("Добавить документ") {
-        demo(String(localized: "Демо: добавление документов недоступно"))
+        bank.showUnavailable()
       }
     }
   }
@@ -161,7 +161,7 @@ struct BankUserProfileView: View {
     BankPanelView {
       BankSectionHeaderView(title: String(localized: "Помощь")) {
         Button("Все темы") {
-          demo(String(localized: "Задайте вопрос во вкладке «Чат» — ассистент подскажет"))
+          inform(String(localized: "Задайте вопрос во вкладке «Чат» — ассистент подскажет"))
         }
         .font(.body)
       }
@@ -216,11 +216,11 @@ struct BankUserProfileView: View {
     if topic.opensCard, let digits = bank.allCards.first {
       bank.presentedSheet = .card(digits: digits)
     } else {
-      demo(String(localized: "Справка «\(topic.title)» — демо"))
+      bank.showUnavailable()
     }
   }
 
-  private func demo(_ message: String) {
+  private func inform(_ message: String) {
     bank.alertMessage = message
   }
 }

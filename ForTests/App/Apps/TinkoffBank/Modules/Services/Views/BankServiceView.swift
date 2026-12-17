@@ -34,7 +34,7 @@ struct BankServiceView: View {
         }
         steps
         Button("Продолжить") {
-          bank.alertMessage = "Демо: сервис «\(service.title)» не подключён"
+          bank.showUnavailable()
         }
         .buttonStyle(.bankPrimary)
       }

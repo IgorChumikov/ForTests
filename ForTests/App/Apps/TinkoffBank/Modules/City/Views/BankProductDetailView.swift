@@ -35,7 +35,7 @@ struct BankProductDetailView: View {
       .frame(maxWidth: .infinity)
       Button("Купить за \(product.price.rubles)") {
         dismiss()
-        bank.alertMessage = String(localized: "Демо: заказ «\(product.name)» не оформляется")
+        bank.showUnavailable()
       }
       .buttonStyle(.bankPrimary)
     }

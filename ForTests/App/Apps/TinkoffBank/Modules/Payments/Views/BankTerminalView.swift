@@ -76,8 +76,6 @@ struct BankTerminalView: View {
       Button("Закрыть", systemImage: "xmark.circle.fill") { dismiss() }
         .labelStyle(.iconOnly)
       Spacer(minLength: .zero)
-      Text("Демо")
-        .font(BankStyle.Typography.caption)
     }
   }
 

@@ -26,7 +26,7 @@ struct BankCardSettingsView: View {
         .accessibilityAddTraits(.isHeader)
         .padding(.bottom, BankStyle.Spacing.small)
       linkRow("Изменить ПИН-код") {
-        bank.alertMessage = String(localized: "Демо: смена ПИН-кода недоступна")
+        bank.showUnavailable()
       }
       toggleRow("ПИН-код при оплате картой", keyPath: \.isPinRequired)
       linkRow("Оповещения об операциях", subtitle: String(localized: "Подключены")) {

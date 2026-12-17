@@ -95,7 +95,7 @@ struct BankHistoryView: View {
         if !isSearchVisible { filter.query = "" }
       }
       Button("Настройки", systemImage: "gearshape.fill") {
-        bank.alertMessage = String(localized: "Демо: настройки ленты недоступны")
+        bank.showUnavailable()
       }
     }
   }

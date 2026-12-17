@@ -100,7 +100,7 @@ struct BankSettingsView: View {
         Spacer(minLength: .zero)
         if let accessory {
           Button(accessory) {
-            bank.alertMessage = String(localized: "Демо: раздел недоступен")
+            bank.showUnavailable()
           }
           .font(.body)
         }
@@ -115,7 +115,7 @@ struct BankSettingsView: View {
 
   private func row(_ title: LocalizedStringKey, subtitle: String? = nil, icon: String) -> some View {
     Button {
-      bank.alertMessage = String(localized: "Демо: настройка недоступна")
+      bank.showUnavailable()
     } label: {
       rowLabel(title, subtitle: subtitle, icon: icon)
     }

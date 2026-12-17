@@ -65,7 +65,7 @@ extension BankAccount {
     BankAccount(id: 2, name: "Дебетовая карта", balance: 676_695, cards: ["8844"], points: 101),
     BankAccount(id: 3, name: "Накопительный счёт", balance: 650_000, icon: "tray.and.arrow.up.fill", income: 253),
     BankAccount(id: 4, name: "Инвестиции", balance: 245_000, icon: "briefcase.fill", income: 7, yieldPercent: 10.27),
-    BankAccount(id: 5, name: "Цифровой счёт", balance: 366, kopecks: 45, icon: "cube.transparent.fill"),
+    BankAccount(id: 5, name: "Цифровой счёт", balance: 366_000, kopecks: 45, icon: "cube.transparent.fill"),
     BankAccount(id: 6, name: "Платёжный счёт", balance: 45_000, cards: ["9392", "8373"], isVerified: true),
   ]
 }

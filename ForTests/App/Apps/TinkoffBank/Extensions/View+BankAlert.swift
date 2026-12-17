@@ -1,10 +1,10 @@
 import SwiftUI
 
 extension View {
-  /// Показывает демо-алерт, пока `message` не равно `nil`, и сбрасывает его при закрытии.
+  /// Показывает алерт с текстом `message`, пока он не равен `nil`, и сбрасывает его при закрытии.
   func bankAlert(message: Binding<String?>) -> some View {
     alert(
-      "Демо",
+      message.wrappedValue ?? "",
       isPresented: Binding(
         get: { message.wrappedValue != nil },
         set: { isPresented in
@@ -13,8 +13,6 @@ extension View {
       )
     ) {
       Button("Закрыть", role: .cancel) {}
-    } message: {
-      Text(message.wrappedValue ?? "")
     }
   }
 }

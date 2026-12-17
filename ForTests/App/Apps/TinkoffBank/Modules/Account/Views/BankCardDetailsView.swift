@@ -209,7 +209,7 @@ struct BankCardDetailsView: View {
 
   private var designButton: some View {
     Button {
-      bank.alertMessage = String(localized: "Демо: смена дизайна карты недоступна")
+      bank.showUnavailable()
     } label: {
       Image(systemName: "paintbrush.pointed.fill")
         .font(.title3)

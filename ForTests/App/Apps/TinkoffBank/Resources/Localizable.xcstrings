@@ -181,12 +181,42 @@
         }
       }
     },
+    "Бонус за сегодня получен, заходите завтра" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бонус за сегодня получен, заходите завтра"
+          }
+        }
+      }
+    },
     "Бонусы" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Бонусы"
+          }
+        }
+      }
+    },
+    "Бонусы за участие\nв промоакциях" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бонусы за участие\nв промоакциях"
+          }
+        }
+      }
+    },
+    "Бонусы и кэшбэк за покупки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бонусы и кэшбэк за покупки"
           }
         }
       }
@@ -665,16 +695,6 @@
         }
       }
     },
-    "До завтра!" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "До завтра!"
-          }
-        }
-      }
-    },
     "Добавить" : {
       "localizations" : {
         "ru" : {
@@ -851,6 +871,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Зарплата"
+          }
+        }
+      }
+    },
+    "Засчитано дней: %lld из %lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Засчитано дней: %lld из %lld"
+          }
+        }
+      }
+    },
+    "Заходите %lld дней и получите подарок" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заходите %lld дней и получите подарок"
           }
         }
       }
@@ -1215,12 +1255,12 @@
         }
       }
     },
-    "Нет предложений" : {
+    "Ничего не нашлось" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нет предложений"
+            "value" : "Ничего не нашлось"
           }
         }
       }
@@ -1231,6 +1271,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Новогодние скидки в Шопинге"
+          }
+        }
+      }
+    },
+    "Новые" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Новые"
           }
         }
       }
@@ -1535,6 +1585,26 @@
         }
       }
     },
+    "Повышенный кэшбэк\nв %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повышенный кэшбэк\nв %@"
+          }
+        }
+      }
+    },
+    "Повышенный кэшбэк\nна топливо" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Повышенный кэшбэк\nна топливо"
+          }
+        }
+      }
+    },
     "Подарки" : {
       "localizations" : {
         "ru" : {
@@ -1685,16 +1755,6 @@
         }
       }
     },
-    "Получить бонус" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Получить бонус"
-          }
-        }
-      }
-    },
     "Пополнить\n%@" : {
       "localizations" : {
         "ru" : {
@@ -1741,6 +1801,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Попробуйте демо банка"
+          }
+        }
+      }
+    },
+    "Популярные бренды" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Популярные бренды"
           }
         }
       }
@@ -1891,6 +1961,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Рестораны"
+          }
+        }
+      }
+    },
+    "Самое выгодное сегодня" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Самое выгодное сегодня"
+          }
+        }
+      }
+    },
+    "Свернуть" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свернуть"
           }
         }
       }

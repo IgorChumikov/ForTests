@@ -7,6 +7,25 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		4C16647F5FBB0117C3FE7F04 /* RewardsViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B77E3FAE63AD98BDC73DC865 /* RewardsViewModelTests.swift */; };
+		2F76F8743507B218C91EDB9F /* BankBrandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC0EA2177D3E4B530BA825F /* BankBrandView.swift */; };
+		2A40577FD895E90E63FDB39C /* BankBrandView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDC0EA2177D3E4B530BA825F /* BankBrandView.swift */; };
+		8252A40C14790D24176F99A2 /* BankDailyCashbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B7DFB2311657B50F256B81 /* BankDailyCashbackView.swift */; };
+		318425FA930D200B8D131C2E /* BankDailyCashbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B7DFB2311657B50F256B81 /* BankDailyCashbackView.swift */; };
+		4E5E599B08FD737F2AF9008D /* BankRewardOfferCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546DBCA22D8C64E7DD3AB318 /* BankRewardOfferCardView.swift */; };
+		78EE26DCD8A723FD7A5CA7B1 /* BankRewardOfferCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 546DBCA22D8C64E7DD3AB318 /* BankRewardOfferCardView.swift */; };
+		8A3F5CE13E2605C3FFEC8566 /* BankRewardCategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4C3F311C187A59B0CEE6614 /* BankRewardCategoryView.swift */; };
+		21D12CE4860FA6C58D65150E /* BankRewardCategoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4C3F311C187A59B0CEE6614 /* BankRewardCategoryView.swift */; };
+		28FEA7EEFD4CF6BE8361DF4C /* BankMarkStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12BB93C41C2A023CB0EB5C1B /* BankMarkStackView.swift */; };
+		1112093EAA6DD3FAE4AE3767 /* BankMarkStackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12BB93C41C2A023CB0EB5C1B /* BankMarkStackView.swift */; };
+		3EA4AC8B7BD808D4769A4480 /* BankBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD20E105838C75825271701 /* BankBrand.swift */; };
+		C5B39501A8E5E4524DDCF0E8 /* BankBrand.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DD20E105838C75825271701 /* BankBrand.swift */; };
+		065E588BD2320A8B9C53626F /* BankRewardOffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E16F010A87B4180E838F0BD1 /* BankRewardOffer.swift */; };
+		0ED238AF57C9567A4EA83B5D /* BankRewardOffer.swift in Sources */ = {isa = PBXBuildFile; fileRef = E16F010A87B4180E838F0BD1 /* BankRewardOffer.swift */; };
+		2F390EEEBE304E499E52118D /* BankRewardCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933DD309A021534A4C9C0F52 /* BankRewardCategory.swift */; };
+		CAE0E956218C16C3E8CE3CBB /* BankRewardCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 933DD309A021534A4C9C0F52 /* BankRewardCategory.swift */; };
+		358F69A274AB55D7E74AFCB2 /* BankMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3B9510205616DD181D71B7 /* BankMark.swift */; };
+		0ED170ABCBDEC20D232335FA /* BankMark.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C3B9510205616DD181D71B7 /* BankMark.swift */; };
 		D1E155260A85DB862D31DC0A /* BankEntryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91646AC004E2DAF0E6D05B18 /* BankEntryTests.swift */; };
 		185263630720786B62C77357 /* BankHistoryOfferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31BC73863AA66875ED7798E6 /* BankHistoryOfferView.swift */; };
 		711D32FE2F2475038DF3F507 /* BankHistoryOfferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 31BC73863AA66875ED7798E6 /* BankHistoryOfferView.swift */; };
@@ -989,6 +1008,16 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B77E3FAE63AD98BDC73DC865 /* RewardsViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RewardsViewModelTests.swift; sourceTree = "<group>"; };
+		BDC0EA2177D3E4B530BA825F /* BankBrandView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankBrandView.swift; sourceTree = "<group>"; };
+		59B7DFB2311657B50F256B81 /* BankDailyCashbackView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDailyCashbackView.swift; sourceTree = "<group>"; };
+		546DBCA22D8C64E7DD3AB318 /* BankRewardOfferCardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRewardOfferCardView.swift; sourceTree = "<group>"; };
+		B4C3F311C187A59B0CEE6614 /* BankRewardCategoryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRewardCategoryView.swift; sourceTree = "<group>"; };
+		12BB93C41C2A023CB0EB5C1B /* BankMarkStackView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankMarkStackView.swift; sourceTree = "<group>"; };
+		2DD20E105838C75825271701 /* BankBrand.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankBrand.swift; sourceTree = "<group>"; };
+		E16F010A87B4180E838F0BD1 /* BankRewardOffer.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRewardOffer.swift; sourceTree = "<group>"; };
+		933DD309A021534A4C9C0F52 /* BankRewardCategory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankRewardCategory.swift; sourceTree = "<group>"; };
+		7C3B9510205616DD181D71B7 /* BankMark.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankMark.swift; sourceTree = "<group>"; };
 		91646AC004E2DAF0E6D05B18 /* BankEntryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BankEntryTests.swift; sourceTree = "<group>"; };
 		31BC73863AA66875ED7798E6 /* BankHistoryOfferView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankHistoryOfferView.swift; sourceTree = "<group>"; };
 		CE5A5322DC4C97B4E92B16D3 /* BankMenuChipView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankMenuChipView.swift; sourceTree = "<group>"; };
@@ -1907,6 +1936,7 @@
 		E282D29C570AA5FD61EDBEF2 /* ViewModels */ = {
 			isa = PBXGroup;
 			children = (
+				B77E3FAE63AD98BDC73DC865 /* RewardsViewModelTests.swift */,
 				4BE7630A534EA99CB16D63EA /* BankTransferViewModelTests.swift */,
 				9D7EE166DFCBABF80958E168 /* BankViewModelTests.swift */,
 				B7E758852E942766A0481AF0 /* ChatViewModelTests.swift */,
@@ -1938,6 +1968,7 @@
 		7C006821598312F202EB72C3 /* Components */ = {
 			isa = PBXGroup;
 			children = (
+				12BB93C41C2A023CB0EB5C1B /* BankMarkStackView.swift */,
 				CE5A5322DC4C97B4E92B16D3 /* BankMenuChipView.swift */,
 				89C8E7B2F1D711B547635538 /* BankAccountRowView.swift */,
 				A21E048E89273805BBE06173 /* BankAssistantAvatarView.swift */,
@@ -1998,6 +2029,10 @@
 		0E6F594D6A1DFBA82050AEC3 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				2DD20E105838C75825271701 /* BankBrand.swift */,
+				E16F010A87B4180E838F0BD1 /* BankRewardOffer.swift */,
+				933DD309A021534A4C9C0F52 /* BankRewardCategory.swift */,
+				7C3B9510205616DD181D71B7 /* BankMark.swift */,
 				266405C1CA1D72340D2618F9 /* BankEntryDay.swift */,
 				A00D84BA392F0D8B077A0FF1 /* BankHistoryPeriod.swift */,
 				439F314D77A08A8535EA13F5 /* BankAccount.swift */,
@@ -2027,6 +2062,10 @@
 		B851D914CAB91B1BA3D8F8B6 /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				BDC0EA2177D3E4B530BA825F /* BankBrandView.swift */,
+				59B7DFB2311657B50F256B81 /* BankDailyCashbackView.swift */,
+				546DBCA22D8C64E7DD3AB318 /* BankRewardOfferCardView.swift */,
+				B4C3F311C187A59B0CEE6614 /* BankRewardCategoryView.swift */,
 				31BC73863AA66875ED7798E6 /* BankHistoryOfferView.swift */,
 				862A97A5BCBAFA3C9FF735C2 /* BankDetailsView.swift */,
 				0323D6F5B4D01C11D78609E7 /* BankEntryRowView.swift */,
@@ -6980,6 +7019,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4C16647F5FBB0117C3FE7F04 /* RewardsViewModelTests.swift in Sources */,
 				D1E155260A85DB862D31DC0A /* BankEntryTests.swift in Sources */,
 				F28174B0AC3C72DFC0D9D138 /* TestClock.swift in Sources */,
 				F36EE1ADF866807CF4032D7A /* BankAccount+Stub.swift in Sources */,
@@ -6997,6 +7037,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2F76F8743507B218C91EDB9F /* BankBrandView.swift in Sources */,
+				8252A40C14790D24176F99A2 /* BankDailyCashbackView.swift in Sources */,
+				4E5E599B08FD737F2AF9008D /* BankRewardOfferCardView.swift in Sources */,
+				8A3F5CE13E2605C3FFEC8566 /* BankRewardCategoryView.swift in Sources */,
+				28FEA7EEFD4CF6BE8361DF4C /* BankMarkStackView.swift in Sources */,
+				3EA4AC8B7BD808D4769A4480 /* BankBrand.swift in Sources */,
+				065E588BD2320A8B9C53626F /* BankRewardOffer.swift in Sources */,
+				2F390EEEBE304E499E52118D /* BankRewardCategory.swift in Sources */,
+				358F69A274AB55D7E74AFCB2 /* BankMark.swift in Sources */,
 				711D32FE2F2475038DF3F507 /* BankHistoryOfferView.swift in Sources */,
 				32357FB9E69A3C26BA11F7E0 /* BankMenuChipView.swift in Sources */,
 				1AF531C70E30B68C84104B37 /* BankEntryDay.swift in Sources */,
@@ -7821,6 +7870,15 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2A40577FD895E90E63FDB39C /* BankBrandView.swift in Sources */,
+				318425FA930D200B8D131C2E /* BankDailyCashbackView.swift in Sources */,
+				78EE26DCD8A723FD7A5CA7B1 /* BankRewardOfferCardView.swift in Sources */,
+				21D12CE4860FA6C58D65150E /* BankRewardCategoryView.swift in Sources */,
+				1112093EAA6DD3FAE4AE3767 /* BankMarkStackView.swift in Sources */,
+				C5B39501A8E5E4524DDCF0E8 /* BankBrand.swift in Sources */,
+				0ED238AF57C9567A4EA83B5D /* BankRewardOffer.swift in Sources */,
+				CAE0E956218C16C3E8CE3CBB /* BankRewardCategory.swift in Sources */,
+				0ED170ABCBDEC20D232335FA /* BankMark.swift in Sources */,
 				185263630720786B62C77357 /* BankHistoryOfferView.swift in Sources */,
 				7AFE6A813535178BA81E4022 /* BankMenuChipView.swift in Sources */,
 				E0F70B74E4EA0B1C67275EBC /* BankEntryDay.swift in Sources */,

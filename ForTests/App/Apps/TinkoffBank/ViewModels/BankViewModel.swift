@@ -15,6 +15,8 @@ final class BankViewModel {
     static let transferCategory = "Переводы"
     static let incomeCategory = "Доходы"
     static let depositTitle = "Пополнение"
+    /// Траты от этой суммы можно перевести в рассрочку.
+    static let installmentThreshold = 2000
   }
 
   // MARK: - Public Properties
@@ -100,22 +102,58 @@ final class BankViewModel {
   func monthlyExpenses(accountID: Int?) -> [Int] {
     let currentDate = now()
     let expenses = entries.filter { entry in
-      entry.amount < 0
+      entry.isExpense
         && (accountID == nil || entry.accountID == accountID)
         && calendar.isDate(entry.date, equalTo: currentDate, toGranularity: .month)
     }
-    return Dictionary(grouping: expenses, by: \.category).values
-      .map { group in group.reduce(0) { $0 - $1.amount } }
-      .sorted(by: >)
+    return totalsByCategory(of: expenses)
   }
 
   func entries(matching filter: BankHistoryFilter) -> [BankEntry] {
     entries.filter { entry in
-      (filter.accountID == nil || entry.accountID == filter.accountID)
+      isEntry(entry, relatedTo: filter.accountID)
         && (filter.category == nil || entry.category == filter.category)
         && (filter.query.isEmpty || entry.title.localizedCaseInsensitiveContains(filter.query))
-        && (!filter.isTodayOnly || calendar.isDate(entry.date, inSameDayAs: now()))
+        && isEntry(entry, in: filter.period)
     }
+  }
+
+  /// Операции по дням, от новых к старым.
+  func entryDays(matching filter: BankHistoryFilter) -> [BankEntryDay] {
+    Dictionary(grouping: entries(matching: filter)) { calendar.startOfDay(for: $0.date) }
+      .map { BankEntryDay(date: $0.key, entries: $0.value.sorted { $0.date > $1.date }) }
+      .sorted { $0.date > $1.date }
+  }
+
+  /// Заголовок секции: «Сегодня», «Вчера» или дата вида «14 декабря».
+  func title(for day: BankEntryDay) -> String {
+    if calendar.isDate(day.date, inSameDayAs: now()) {
+      return String(localized: "Сегодня")
+    }
+    if let yesterday = calendar.date(byAdding: .day, value: -1, to: now()),
+      calendar.isDate(day.date, inSameDayAs: yesterday) {
+      return String(localized: "Вчера")
+    }
+    return day.date.formatted(.dateTime.day().month(.wide).locale(Locale(identifier: "ru_RU")))
+  }
+
+  /// Подпись фильтра периода: «Сегодня», название текущего месяца или «Весь период».
+  func title(for period: BankHistoryPeriod) -> String {
+    switch period {
+    case .today: String(localized: "Сегодня")
+    case .month: now().standaloneMonthName(calendar: calendar)
+    case .all: String(localized: "Весь период")
+    }
+  }
+
+  /// Суммы трат или доходов по категориям, по убыванию. Переводы между своими счетами не учитываются.
+  func totalsByCategory(of entries: [BankEntry], isIncome: Bool) -> [Int] {
+    totalsByCategory(of: entries.filter { isIncome ? $0.isIncome : $0.isExpense })
+  }
+
+  /// Траты, которые можно перевести в рассрочку.
+  func installmentCandidates(in entries: [BankEntry]) -> [BankEntry] {
+    entries.filter { $0.isExpense && -$0.amount >= Constants.installmentThreshold }
   }
 
   func open(_ sheet: BankSheet, forAccountID id: Int) {
@@ -219,6 +257,26 @@ final class BankViewModel {
       return false
     }
     return true
+  }
+
+  private func isEntry(_ entry: BankEntry, in period: BankHistoryPeriod) -> Bool {
+    switch period {
+    case .today: calendar.isDate(entry.date, inSameDayAs: now())
+    case .month: calendar.isDate(entry.date, equalTo: now(), toGranularity: .month)
+    case .all: true
+    }
+  }
+
+  /// Операция относится к счёту, если списана с него или зачислена на него переводом.
+  private func isEntry(_ entry: BankEntry, relatedTo accountID: Int?) -> Bool {
+    guard let accountID else { return true }
+    return entry.accountID == accountID || entry.targetAccountID == accountID
+  }
+
+  private func totalsByCategory(of entries: [BankEntry]) -> [Int] {
+    Dictionary(grouping: entries, by: \.category).values
+      .map { group in group.reduce(0) { $0 + abs($1.amount) } }
+      .sorted(by: >)
   }
 
   private func withdraw(_ amount: Int, at index: Int, title: String) {

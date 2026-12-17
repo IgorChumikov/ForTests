@@ -72,6 +72,7 @@ struct BankDetailsView: View {
     .background(BankStyle.Colors.canvas)
     .navigationTitle(account.name + " · " + account.balance.rubles)
     .navigationBarTitleDisplayMode(.inline)
+    .toolbarRole(.editor)
     .confirmationDialog("Изменить статус карты?", isPresented: $isConfirmingCardStatus) {
       Button("Подтвердить") { bank.toggleCardBlocking(accountID: accountID) }
     }

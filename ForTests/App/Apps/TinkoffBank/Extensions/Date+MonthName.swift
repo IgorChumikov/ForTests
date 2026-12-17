@@ -10,6 +10,15 @@ extension Date {
     return Self.prepositionalMonths[month - 1]
   }
 
+  /// Название месяца в именительном падеже с заглавной буквы: «Декабрь».
+  func standaloneMonthName(calendar: Calendar = Calendar(identifier: .gregorian)) -> String {
+    let formatter = DateFormatter()
+    formatter.calendar = calendar
+    formatter.locale = Locale(identifier: "ru_RU")
+    formatter.setLocalizedDateFormatFromTemplate("LLLL")
+    return formatter.string(from: self).capitalized(with: formatter.locale)
+  }
+
   private static let prepositionalMonths = [
     String(localized: "январе", comment: "Месяц в предложном падеже: «в январе»"),
     String(localized: "феврале", comment: "Месяц в предложном падеже: «в феврале»"),

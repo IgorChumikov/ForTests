@@ -5,5 +5,5 @@ struct BankHistoryFilter: Equatable {
   var accountID: Int?
   var category: String?
   var query = ""
-  var isTodayOnly = false
+  var period = BankHistoryPeriod.month
 }

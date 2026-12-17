@@ -12,4 +12,15 @@ struct DateMonthNameTests {
     // Then
     #expect(name == "декабре")
   }
+
+  @Test func standaloneMonthNameIsCapitalizedNominative() {
+    // Given
+    let sut = TestClock.now
+
+    // When
+    let name = sut.standaloneMonthName(calendar: TestClock.calendar)
+
+    // Then
+    #expect(name == "Декабрь")
+  }
 }

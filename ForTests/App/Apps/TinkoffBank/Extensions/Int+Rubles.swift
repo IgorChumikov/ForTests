@@ -9,4 +9,13 @@ extension Int {
         .locale(Locale(identifier: "ru_RU"))
     )
   }
+
+  /// Сумма со знаком и типографским минусом: «+1 487 ₽», «−800 ₽», «0 ₽».
+  var signedRubles: String {
+    switch signum() {
+    case 1: "+" + rubles
+    case -1: "\u{2212}" + (-self).rubles
+    default: rubles
+    }
+  }
 }

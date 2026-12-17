@@ -51,6 +51,16 @@
         }
       }
     },
+    "+%lld" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld"
+          }
+        }
+      }
+    },
     "+7" : {
       "localizations" : {
         "ru" : {
@@ -261,6 +271,16 @@
         }
       }
     },
+    "Верните до 13% от расходов на лечение и обучение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Верните до 13% от расходов на лечение и обучение"
+          }
+        }
+      }
+    },
     "Вернём %@ баллов" : {
       "localizations" : {
         "ru" : {
@@ -331,6 +351,16 @@
         }
       }
     },
+    "Все категории" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все категории"
+          }
+        }
+      }
+    },
     "Все лимиты" : {
       "localizations" : {
         "ru" : {
@@ -367,6 +397,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Все счета"
+          }
+        }
+      }
+    },
+    "Все счета и карты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все счета и карты"
+          }
+        }
+      }
+    },
+    "Вчера" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вчера"
           }
         }
       }
@@ -521,6 +571,16 @@
         }
       }
     },
+    "Демо: настройки ленты недоступны" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: настройки ленты недоступны"
+          }
+        }
+      }
+    },
     "Демооперация выполнена на %@" : {
       "localizations" : {
         "ru" : {
@@ -537,6 +597,40 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Детали счёта"
+          }
+        }
+      }
+    },
+    "Для %lld операций на сумму %@" : {
+      "localizations" : {
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Для %lld операции на сумму %@"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Для %lld операций на сумму %@"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Для %lld операций на сумму %@"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Для %lld операций на сумму %@"
+                }
+              }
+            }
           }
         }
       }
@@ -617,6 +711,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Доставка из магазинов"
+          }
+        }
+      }
+    },
+    "Доступна рассрочка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступна рассрочка"
           }
         }
       }
@@ -1091,6 +1195,16 @@
         }
       }
     },
+    "Настройки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки"
+          }
+        }
+      }
+    },
     "Не удалось получить ответ. Попробуйте ещё раз." : {
       "localizations" : {
         "ru" : {
@@ -1337,6 +1451,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переводы до 1 000 000 ₽ за операцию"
+          }
+        }
+      }
+    },
+    "Период" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Период"
           }
         }
       }
@@ -1741,16 +1865,6 @@
         }
       }
     },
-    "Рассрочка" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Рассрочка"
-          }
-        }
-      }
-    },
     "Регулярные" : {
       "localizations" : {
         "ru" : {
@@ -1971,12 +2085,12 @@
         }
       }
     },
-    "Счета" : {
+    "Счета и карты" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Счета"
+            "value" : "Счета и карты"
           }
         }
       }
@@ -2254,6 +2368,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "марте"
+          }
+        }
+      }
+    },
+    "на счёт" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "на счёт"
           }
         }
       }

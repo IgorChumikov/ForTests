@@ -149,7 +149,7 @@ struct BankViewModelTests {
   @Test func entriesMatchingFilterCombinesConditions() {
     // Given
     var filter = BankHistoryFilter(accountID: 0)
-    filter.isTodayOnly = true
+    filter.period = .today
 
     // When
     let entries = sut.entries(matching: filter)
@@ -203,5 +203,64 @@ struct BankViewModelTests {
 
     // Then
     #expect(sut.unreadMessageCount == 0)
+  }
+
+  // MARK: - History
+
+  @Test func defaultPeriodShowsCurrentMonthOnly() {
+    // Given
+    var filter = BankHistoryFilter()
+
+    // When
+    let month = sut.entries(matching: filter).map(\.title)
+    filter.period = .all
+    let all = sut.entries(matching: filter).map(\.title)
+
+    // Then
+    #expect(!month.contains("Отель"))
+    #expect(all.contains("Отель"))
+  }
+
+  @Test func entryDaysAreGroupedAndTitledRelativeToNow() {
+    // Given
+    let filter = BankHistoryFilter()
+
+    // When
+    let days = sut.entryDays(matching: filter)
+
+    // Then
+    #expect(days.map { sut.title(for: $0) } == ["Сегодня", "Вчера", "14 декабря"])
+    #expect(days.first?.total == -500)
+  }
+
+  @Test func periodTitleUsesMonthName() {
+    // When
+    let title = sut.title(for: .month)
+
+    // Then
+    #expect(title == "Декабрь")
+  }
+
+  @Test func totalsByCategoryExcludeInternalTransfers() {
+    // Given
+    let entries = BankEntry.stubs + [
+      BankEntry(accountID: 0, title: "Между счетами", category: "Переводы", amount: -700, targetAccountID: 1),
+    ]
+
+    // When
+    let expenses = sut.totalsByCategory(of: entries, isIncome: false)
+    let income = sut.totalsByCategory(of: entries, isIncome: true)
+
+    // Then
+    #expect(expenses == [9000, 400, 200])
+    #expect(income == [5000])
+  }
+
+  @Test func installmentCandidatesAreLargeExpenses() {
+    // When
+    let candidates = sut.installmentCandidates(in: BankEntry.stubs)
+
+    // Then
+    #expect(candidates.map(\.title) == ["Отель"])
   }
 }

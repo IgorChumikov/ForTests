@@ -27,6 +27,8 @@ enum BankStyle {
     static let reward = Color(white: 0.22)
     static let inset = Color.secondary.opacity(0.09)
     static let chart: [Color] = [.cyan, .orange, .pink, .yellow, .blue, .gray]
+    /// Доли доходов: от тёмного бирюзового к светлому.
+    static let incomeChart: [Color] = [Color(red: 0.16, green: 0.5, blue: 0.52), .cyan, .mint]
     static let card: [Color] = [.teal, .blue, Color(white: 0.19), .black, .brown]
     static let partners: [Color] = [.red, .orange, .black]
     /// Taiga UI `--tui-const-green`.

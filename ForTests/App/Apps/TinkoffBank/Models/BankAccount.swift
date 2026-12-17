@@ -43,7 +43,7 @@ extension BankAccount {
       id: 0,
       name: "Получка",
       balance: 5000,
-      cards: ["1906", "1184", "2715", "9342"],
+      cards: ["1906"],
       bonus: 63
     ),
     BankAccount(id: 1, name: "Основной", balance: 12800, cards: ["0724"]),

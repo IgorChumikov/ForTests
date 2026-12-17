@@ -984,6 +984,7 @@
 		4F9BDEEBE167132991FC5AA5 /* BankCardSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */; };
 		2987AAF95041CA2D1F9520E5 /* BankCardSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */; };
 		6B8F8CD68BADE951D8AE0F66 /* BankCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B733E17ECA191433057DE3A /* BankCardTests.swift */; };
+		10CC0141A298D27B2995135E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 78BA4AA5F0783FDFB6876966 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -1915,6 +1916,7 @@
 		23E20EC16B2DC10F26311D74 /* BankCardFaceView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardFaceView.swift; sourceTree = "<group>"; };
 		1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardSettingsView.swift; sourceTree = "<group>"; };
 		3B733E17ECA191433057DE3A /* BankCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardTests.swift; sourceTree = "<group>"; };
+		78BA4AA5F0783FDFB6876966 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1949,6 +1951,7 @@
 		9D6F325B1A3423D122D6C322 /* Resources */ = {
 			isa = PBXGroup;
 			children = (
+				78BA4AA5F0783FDFB6876966 /* Assets.xcassets */,
 				528516228D26BA62C1617371 /* Localizable.xcstrings */,
 			);
 			path = Resources;
@@ -7073,6 +7076,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				10CC0141A298D27B2995135E /* Assets.xcassets in Resources */,
 				2656CC61D7B06715BE0D7D3A /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -8117,7 +8121,7 @@
 				DEVELOPMENT_LANGUAGE = ru;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Банк Демо";
+				INFOPLIST_KEY_CFBundleDisplayName = "T-банк";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
@@ -8332,7 +8336,7 @@
 				DEVELOPMENT_LANGUAGE = ru;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleDisplayName = "Банк Демо";
+				INFOPLIST_KEY_CFBundleDisplayName = "T-банк";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.0;

@@ -40,6 +40,7 @@ struct BankRootView: View {
     .bankAlert(message: $bank.alertMessage)
     .environment(bank)
     .tint(BankStyle.Colors.accent)
+    .preferredColorScheme(bank.theme.colorScheme)
     .environment(\.locale, Constants.locale)
   }
 

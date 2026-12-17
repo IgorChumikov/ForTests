@@ -28,6 +28,7 @@ final class BankViewModel {
   /// Настройки карт по последним цифрам номера.
   private(set) var cardSettings: [String: BankCardSettings] = [:]
   var unreadMessageCount = 1
+  var theme: BankAppTheme = .system
   var isAccountListExpanded = false
   var selectedAccountID: Int
   var cashbackAccountID: Int

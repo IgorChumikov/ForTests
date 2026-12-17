@@ -29,6 +29,8 @@ struct BankHomeView: View {
       VStack(spacing: BankStyle.Spacing.headerTop) {
         BankProfileView(name: Constants.userName, query: $query) {
           BankRewardsView()
+        } profileDestination: {
+          BankUserProfileView(name: Constants.userName)
         }
         if isSearching {
           accounts(bank.visibleAccounts(matching: query))

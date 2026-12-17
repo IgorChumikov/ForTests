@@ -1,12 +1,14 @@
 import SwiftUI
 
 /// Шапка главного экрана: профиль, бонусы и поиск.
-struct BankProfileView<Destination: View>: View {
+struct BankProfileView<Destination: View, Profile: View>: View {
   // MARK: - Public Properties
 
   let name: String
   @Binding var query: String
   @ViewBuilder var destination: () -> Destination
+  /// Экран профиля, открывается по нажатию на аватар и имя.
+  @ViewBuilder var profileDestination: () -> Profile
 
   // MARK: - Body
 
@@ -25,11 +27,15 @@ struct BankProfileView<Destination: View>: View {
   // MARK: - UI Components
 
   private var profile: some View {
+    NavigationLink(destination: profileDestination) {
+      profileLabel
+    }
+    .buttonStyle(.plain)
+  }
+
+  private var profileLabel: some View {
     HStack(spacing: BankStyle.Spacing.small) {
-      Image(systemName: "person.crop.circle.fill")
-        .resizable()
-        .foregroundStyle(BankStyle.Colors.accent)
-        .frame(width: BankStyle.Size.thumbnail, height: BankStyle.Size.thumbnail)
+      BankAvatarView(size: BankStyle.Size.thumbnail)
         .padding(BankStyle.Spacing.tiny / 2)
         .overlay { Circle().stroke(BankStyle.Colors.pro, lineWidth: BankStyle.Spacing.tiny / 2) }
         .accessibilityHidden(true)
@@ -65,8 +71,11 @@ struct BankProfileView<Destination: View>: View {
 #Preview {
   NavigationStack {
     VStack(spacing: BankStyle.Spacing.page) {
-      BankProfileView(name: "Игорь", query: .constant("")) { Text("Бонусы") }
-      BankProfileView(name: "Игорь", query: .constant("Счёт")) { Text("Бонусы") }
+      BankProfileView(name: "Игорь", query: .constant("")) {
+        Text("Бонусы")
+      } profileDestination: {
+        Text("Профиль")
+      }
     }
     .padding()
   }

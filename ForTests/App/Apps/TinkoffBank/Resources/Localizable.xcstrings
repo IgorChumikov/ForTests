@@ -155,6 +155,16 @@
         }
       }
     },
+    "Адреса" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Адреса"
+          }
+        }
+      }
+    },
     "Ассистент печатает" : {
       "localizations" : {
         "ru" : {
@@ -325,6 +335,16 @@
         }
       }
     },
+    "Ваши данные" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши данные"
+          }
+        }
+      }
+    },
     "Ваши промокоды" : {
       "localizations" : {
         "ru" : {
@@ -381,6 +401,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Вернём %@ баллов"
+          }
+        }
+      }
+    },
+    "Версия %@ (%@)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия %@ (%@)"
           }
         }
       }
@@ -445,6 +475,16 @@
         }
       }
     },
+    "Все ваши покупки у партнёров и билеты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все ваши покупки у партнёров и билеты"
+          }
+        }
+      }
+    },
     "Все категории" : {
       "localizations" : {
         "ru" : {
@@ -485,12 +525,52 @@
         }
       }
     },
+    "Все способы защиты денег" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все способы защиты денег"
+          }
+        }
+      }
+    },
     "Все счета и карты" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Все счета и карты"
+          }
+        }
+      }
+    },
+    "Все темы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все темы"
+          }
+        }
+      }
+    },
+    "Все функции" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все функции"
+          }
+        }
+      }
+    },
+    "Вход в приложение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вход в приложение"
           }
         }
       }
@@ -521,6 +601,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Выбрать подарок"
+          }
+        }
+      }
+    },
+    "Выйти" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти"
+          }
+        }
+      }
+    },
+    "Выйти из приложения" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти из приложения"
+          }
+        }
+      }
+    },
+    "Выйти из приложения?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выйти из приложения?"
           }
         }
       }
@@ -655,6 +765,26 @@
         }
       }
     },
+    "Демо: выход недоступен, данные хранятся только на устройстве" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: выход недоступен, данные хранятся только на устройстве"
+          }
+        }
+      }
+    },
+    "Демо: добавление документов недоступно" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: добавление документов недоступно"
+          }
+        }
+      }
+    },
     "Демо: заказ «%@» не оформляется" : {
       "localizations" : {
         "ru" : {
@@ -685,6 +815,16 @@
         }
       }
     },
+    "Демо: настройка недоступна" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: настройка недоступна"
+          }
+        }
+      }
+    },
     "Демо: настройки ленты недоступны" : {
       "localizations" : {
         "ru" : {
@@ -695,12 +835,42 @@
         }
       }
     },
+    "Демо: отзывы недоступны" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: отзывы недоступны"
+          }
+        }
+      }
+    },
     "Демо: переводы доступны только на российские номера" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Демо: переводы доступны только на российские номера"
+          }
+        }
+      }
+    },
+    "Демо: подборка вакансий недоступна" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: подборка вакансий недоступна"
+          }
+        }
+      }
+    },
+    "Демо: раздел недоступен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: раздел недоступен"
           }
         }
       }
@@ -741,6 +911,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Демо: смена дизайна карты недоступна"
+          }
+        }
+      }
+    },
+    "Демо: справки по счетам формируются в отделении" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: справки по счетам формируются в отделении"
           }
         }
       }
@@ -849,6 +1029,16 @@
         }
       }
     },
+    "Добавить документ" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить документ"
+          }
+        }
+      }
+    },
     "Добавить карту для близких" : {
       "localizations" : {
         "ru" : {
@@ -859,12 +1049,32 @@
         }
       }
     },
+    "Документы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Документы"
+          }
+        }
+      }
+    },
     "Дом" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Дом"
+          }
+        }
+      }
+    },
+    "Дополнительно" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дополнительно"
           }
         }
       }
@@ -885,6 +1095,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Доступна рассрочка"
+          }
+        }
+      }
+    },
+    "Доступы к данным" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доступы к данным"
           }
         }
       }
@@ -959,12 +1179,32 @@
         }
       }
     },
+    "Задайте вопрос во вкладке «Чат» — ассистент подскажет" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Задайте вопрос во вкладке «Чат» — ассистент подскажет"
+          }
+        }
+      }
+    },
     "Закажите в Гастрономе с доставкой на дом" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Закажите в Гастрономе с доставкой на дом"
+          }
+        }
+      }
+    },
+    "Заказать новые и скачать готовые" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заказать новые и скачать готовые"
           }
         }
       }
@@ -1155,6 +1395,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Интернет и ТВ"
+          }
+        }
+      }
+    },
+    "Как в системе" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как в системе"
           }
         }
       }
@@ -1439,6 +1689,16 @@
         }
       }
     },
+    "Моя карьера" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Моя карьера"
+          }
+        }
+      }
+    },
     "Мы рядом 24/7" : {
       "localizations" : {
         "ru" : {
@@ -1569,6 +1829,16 @@
         }
       }
     },
+    "О приложении" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "О приложении"
+          }
+        }
+      }
+    },
     "Обслуживание · 0 ₽ в месяц" : {
       "localizations" : {
         "ru" : {
@@ -1689,6 +1959,16 @@
         }
       }
     },
+    "Оставьте отзыв о покупках и компаниях" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оставьте отзыв о покупках и компаниях"
+          }
+        }
+      }
+    },
     "Осталось %@" : {
       "localizations" : {
         "ru" : {
@@ -1715,6 +1995,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Отели"
+          }
+        }
+      }
+    },
+    "Отзывы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отзывы"
           }
         }
       }
@@ -1949,6 +2239,16 @@
         }
       }
     },
+    "Платежи и переводы" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Платежи и переводы"
+          }
+        }
+      }
+    },
     "По QR-коду" : {
       "localizations" : {
         "ru" : {
@@ -2045,6 +2345,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Подарок близким"
+          }
+        }
+      }
+    },
+    "Подборка вакансий и курсов для вашего развития" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подборка вакансий и курсов для вашего развития"
           }
         }
       }
@@ -2209,6 +2519,16 @@
         }
       }
     },
+    "Помощь" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помощь"
+          }
+        }
+      }
+    },
     "Пополнение" : {
       "localizations" : {
         "ru" : {
@@ -2309,6 +2629,16 @@
         }
       }
     },
+    "Почта" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Почта"
+          }
+        }
+      }
+    },
     "Праздничные подарки" : {
       "localizations" : {
         "ru" : {
@@ -2359,6 +2689,16 @@
         }
       }
     },
+    "Приложение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приложение"
+          }
+        }
+      }
+    },
     "Приятно для близких" : {
       "localizations" : {
         "ru" : {
@@ -2385,6 +2725,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Продолжить"
+          }
+        }
+      }
+    },
+    "Профиль" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Профиль"
           }
         }
       }
@@ -2489,6 +2839,16 @@
         }
       }
     },
+    "Русский" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Русский"
+          }
+        }
+      }
+    },
     "Самое выгодное сегодня" : {
       "localizations" : {
         "ru" : {
@@ -2505,6 +2865,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Свернуть"
+          }
+        }
+      }
+    },
+    "Светлая" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Светлая"
+          }
+        }
+      }
+    },
+    "Связь с банком" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Связь с банком"
           }
         }
       }
@@ -2599,6 +2979,16 @@
         }
       }
     },
+    "Скрытие баланса" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрытие баланса"
+          }
+        }
+      }
+    },
     "Скрытые счета" : {
       "localizations" : {
         "ru" : {
@@ -2685,6 +3075,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сообщение"
+          }
+        }
+      }
+    },
+    "Справка «%@» — демо" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Справка «%@» — демо"
+          }
+        }
+      }
+    },
+    "Справки" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Справки"
           }
         }
       }
@@ -2809,6 +3219,26 @@
         }
       }
     },
+    "Телефон" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Телефон"
+          }
+        }
+      }
+    },
+    "Тема" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тема"
+          }
+        }
+      }
+    },
     "Терминал обнаружен" : {
       "localizations" : {
         "ru" : {
@@ -2865,6 +3295,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Траты"
+          }
+        }
+      }
+    },
+    "Тёмная" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тёмная"
           }
         }
       }
@@ -2929,6 +3369,16 @@
         }
       }
     },
+    "Устройства" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Устройства"
+          }
+        }
+      }
+    },
     "Хочу" : {
       "localizations" : {
         "ru" : {
@@ -2985,6 +3435,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Штрафы"
+          }
+        }
+      }
+    },
+    "Язык" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Язык"
           }
         }
       }

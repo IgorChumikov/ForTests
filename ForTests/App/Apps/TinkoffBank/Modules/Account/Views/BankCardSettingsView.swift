@@ -50,7 +50,7 @@ struct BankCardSettingsView: View {
     }
     .padding(BankStyle.Spacing.page)
     .frame(maxWidth: .infinity, alignment: .leading)
-    .background(BankStyle.Colors.canvas, in: .rect(cornerRadius: BankStyle.CornerRadius.sheet))
+    .background(BankStyle.Colors.inset, in: .rect(cornerRadius: BankStyle.CornerRadius.sheet))
   }
 
   // MARK: - Private Methods

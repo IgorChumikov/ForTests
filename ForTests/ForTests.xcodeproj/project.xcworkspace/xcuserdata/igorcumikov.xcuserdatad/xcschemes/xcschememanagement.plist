@@ -12,7 +12,7 @@
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 10.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>8</integer>
+			<integer>10</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 11.xcscheme</key>
 		<dict>
@@ -22,32 +22,32 @@
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 12.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>11</integer>
+			<integer>13</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 13.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>13</integer>
+			<integer>14</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 14.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>14</integer>
+			<integer>15</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 15.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>15</integer>
+			<integer>16</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 16.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>16</integer>
+			<integer>17</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 17.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>17</integer>
+			<integer>18</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 18.xcscheme</key>
 		<dict>
@@ -117,7 +117,7 @@
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 3.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>9</integer>
+			<integer>3</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 30.xcscheme</key>
 		<dict>
@@ -154,35 +154,55 @@
 			<key>orderHint</key>
 			<integer>37</integer>
 		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 37.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>38</integer>
+		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 38.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>39</integer>
+		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 39.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>40</integer>
+		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground) 4.xcscheme</key>
-		<dict>
-			<key>orderHint</key>
-			<integer>3</integer>
-		</dict>
-		<key>SwiftfulThinkingBasicsBootcamp (Playground) 5.xcscheme</key>
-		<dict>
-			<key>orderHint</key>
-			<integer>4</integer>
-		</dict>
-		<key>SwiftfulThinkingBasicsBootcamp (Playground) 6.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>5</integer>
 		</dict>
-		<key>SwiftfulThinkingBasicsBootcamp (Playground) 7.xcscheme</key>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 40.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
-			<integer>10</integer>
+			<integer>41</integer>
 		</dict>
-		<key>SwiftfulThinkingBasicsBootcamp (Playground) 8.xcscheme</key>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 5.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>6</integer>
 		</dict>
-		<key>SwiftfulThinkingBasicsBootcamp (Playground) 9.xcscheme</key>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 6.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>4</integer>
+		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 7.xcscheme</key>
 		<dict>
 			<key>orderHint</key>
 			<integer>7</integer>
+		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 8.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>8</integer>
+		</dict>
+		<key>SwiftfulThinkingBasicsBootcamp (Playground) 9.xcscheme</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>9</integer>
 		</dict>
 		<key>SwiftfulThinkingBasicsBootcamp (Playground).xcscheme</key>
 		<dict>

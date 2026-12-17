@@ -7,6 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		4D2D04014749632E562B4FF4 /* BankDepositAmountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28BE1249825E9FEEB18C1358 /* BankDepositAmountView.swift */; };
+		097BF37F9C3C175F98963237 /* BankDepositAmountView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28BE1249825E9FEEB18C1358 /* BankDepositAmountView.swift */; };
+		5FEBF838C67A857C83FCBAE2 /* BankDepositActionCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5654E328A8CC0E4657FD01E7 /* BankDepositActionCardView.swift */; };
+		53E3CE3B7F8D5E2F92B0BE7B /* BankDepositActionCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5654E328A8CC0E4657FD01E7 /* BankDepositActionCardView.swift */; };
+		8FF7BF99303F3F17F207C826 /* BankDepositAccountRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609DB76FB3BD7EB39E26B12C /* BankDepositAccountRowView.swift */; };
+		870C5B0C739F5FC34987AC90 /* BankDepositAccountRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 609DB76FB3BD7EB39E26B12C /* BankDepositAccountRowView.swift */; };
+		D21DF5AABEA0BA9E2B5EACE8 /* BankDepositSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = DABF59D690484516F5BC37D1 /* BankDepositSource.swift */; };
+		D6A8AA0FDB8A597E196E2A7F /* BankDepositSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = DABF59D690484516F5BC37D1 /* BankDepositSource.swift */; };
 		58546B92D13A31D2E4A5BA8E /* BankContactTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6D483458C4F763748AE5BCC /* BankContactTests.swift */; };
 		2C38F23FBB419403B093C58A /* BankContactRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BB408E207FA51B6D78A8E4 /* BankContactRowView.swift */; };
 		8C5A4500430FD39D92DFBAEB /* BankContactRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55BB408E207FA51B6D78A8E4 /* BankContactRowView.swift */; };
@@ -1011,6 +1019,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		28BE1249825E9FEEB18C1358 /* BankDepositAmountView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDepositAmountView.swift; sourceTree = "<group>"; };
+		5654E328A8CC0E4657FD01E7 /* BankDepositActionCardView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDepositActionCardView.swift; sourceTree = "<group>"; };
+		609DB76FB3BD7EB39E26B12C /* BankDepositAccountRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDepositAccountRowView.swift; sourceTree = "<group>"; };
+		DABF59D690484516F5BC37D1 /* BankDepositSource.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDepositSource.swift; sourceTree = "<group>"; };
 		C6D483458C4F763748AE5BCC /* BankContactTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankContactTests.swift; sourceTree = "<group>"; };
 		55BB408E207FA51B6D78A8E4 /* BankContactRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankContactRowView.swift; sourceTree = "<group>"; };
 		B77E3FAE63AD98BDC73DC865 /* RewardsViewModelTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RewardsViewModelTests.swift; sourceTree = "<group>"; };
@@ -2035,6 +2047,7 @@
 		0E6F594D6A1DFBA82050AEC3 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				DABF59D690484516F5BC37D1 /* BankDepositSource.swift */,
 				2DD20E105838C75825271701 /* BankBrand.swift */,
 				E16F010A87B4180E838F0BD1 /* BankRewardOffer.swift */,
 				933DD309A021534A4C9C0F52 /* BankRewardCategory.swift */,
@@ -2190,6 +2203,9 @@
 		8D1C25655EDF14FEC7554CBF /* Views */ = {
 			isa = PBXGroup;
 			children = (
+				28BE1249825E9FEEB18C1358 /* BankDepositAmountView.swift */,
+				5654E328A8CC0E4657FD01E7 /* BankDepositActionCardView.swift */,
+				609DB76FB3BD7EB39E26B12C /* BankDepositAccountRowView.swift */,
 				55BB408E207FA51B6D78A8E4 /* BankContactRowView.swift */,
 				26123F508A921102CEF844D0 /* BankDepositView.swift */,
 				1FBAF7EB2EB912981F54EA92 /* BankPaymentsView.swift */,
@@ -7045,6 +7061,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4D2D04014749632E562B4FF4 /* BankDepositAmountView.swift in Sources */,
+				5FEBF838C67A857C83FCBAE2 /* BankDepositActionCardView.swift in Sources */,
+				8FF7BF99303F3F17F207C826 /* BankDepositAccountRowView.swift in Sources */,
+				D21DF5AABEA0BA9E2B5EACE8 /* BankDepositSource.swift in Sources */,
 				2C38F23FBB419403B093C58A /* BankContactRowView.swift in Sources */,
 				2F76F8743507B218C91EDB9F /* BankBrandView.swift in Sources */,
 				8252A40C14790D24176F99A2 /* BankDailyCashbackView.swift in Sources */,
@@ -7879,6 +7899,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				097BF37F9C3C175F98963237 /* BankDepositAmountView.swift in Sources */,
+				53E3CE3B7F8D5E2F92B0BE7B /* BankDepositActionCardView.swift in Sources */,
+				870C5B0C739F5FC34987AC90 /* BankDepositAccountRowView.swift in Sources */,
+				D6A8AA0FDB8A597E196E2A7F /* BankDepositSource.swift in Sources */,
 				8C5A4500430FD39D92DFBAEB /* BankContactRowView.swift in Sources */,
 				2A40577FD895E90E63FDB39C /* BankBrandView.swift in Sources */,
 				318425FA930D200B8D131C2E /* BankDailyCashbackView.swift in Sources */,

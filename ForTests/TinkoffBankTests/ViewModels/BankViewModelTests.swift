@@ -97,6 +97,28 @@ struct BankViewModelTests {
     #expect(sources.map(\.id) == [0, 2])
   }
 
+  @Test func collapsedDepositSourcesShowOneAccount() {
+    // Given
+    sut.selectedAccountID = 1
+
+    // When
+    let sources = sut.depositSources(isExpanded: false)
+
+    // Then
+    #expect(sources.map(\.id) == [0])
+    #expect(sut.hasHiddenDepositSources)
+  }
+
+  @Test func depositSourceMapsToAccountID() {
+    // When
+    let own = BankDepositSource.account(id: 2).accountID
+    let other = BankDepositSource.otherBank.accountID
+
+    // Then
+    #expect(own == 2)
+    #expect(other == nil)
+  }
+
   // MARK: - Accounts
 
   @Test func visibleAccountsDependOnExpansionAndQuery() {

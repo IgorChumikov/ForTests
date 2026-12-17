@@ -11,6 +11,7 @@ final class BankViewModel {
     static let amountRange = 1...1_000_000
     static let cardNumberRange = 1000...9999
     static let collapsedAccountCount = 2
+    static let collapsedDepositSourceCount = 1
     static let payrollAccountName = "Получка"
     static let transferCategory = "Переводы"
     static let incomeCategory = "Доходы"
@@ -94,7 +95,12 @@ final class BankViewModel {
   /// Счета, с которых можно пополнить выбранный.
   func depositSources(isExpanded: Bool) -> [BankAccount] {
     let candidates = accounts.filter { $0.id != selectedAccountID }
-    return isExpanded ? candidates : Array(candidates.prefix(Constants.collapsedAccountCount))
+    return isExpanded ? candidates : Array(candidates.prefix(Constants.collapsedDepositSourceCount))
+  }
+
+  /// В свёрнутом списке источников пополнения есть скрытые счета.
+  var hasHiddenDepositSources: Bool {
+    depositSources(isExpanded: true).count > Constants.collapsedDepositSourceCount
   }
 
   /// Суммы трат текущего месяца по категориям, по убыванию.

@@ -455,16 +455,6 @@
         }
       }
     },
-    "Все счета" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Все счета"
-          }
-        }
-      }
-    },
     "Все счета и карты" : {
       "localizations" : {
         "ru" : {
@@ -481,6 +471,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Вчера"
+          }
+        }
+      }
+    },
+    "Выбрать банк" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выбрать банк"
           }
         }
       }
@@ -819,16 +819,6 @@
         }
       }
     },
-    "Другой банк" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Другой банк"
-          }
-        }
-      }
-    },
     "Ещё" : {
       "localizations" : {
         "ru" : {
@@ -975,6 +965,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Игры"
+          }
+        }
+      }
+    },
+    "Из другого банка" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Из другого банка"
           }
         }
       }
@@ -1259,6 +1259,16 @@
         }
       }
     },
+    "На счёт «%@»" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "На счёт «%@»"
+          }
+        }
+      }
+    },
     "Название" : {
       "localizations" : {
         "ru" : {
@@ -1439,12 +1449,12 @@
         }
       }
     },
-    "Откуда" : {
+    "Откуда пополнить" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Откуда"
+            "value" : "Откуда пополнить"
           }
         }
       }
@@ -1575,6 +1585,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перевод по телефону"
+          }
+        }
+      }
+    },
+    "Перевод через СБП" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевод через СБП"
           }
         }
       }
@@ -1849,6 +1869,16 @@
         }
       }
     },
+    "Пополнение" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пополнение"
+          }
+        }
+      }
+    },
     "Пополнить\n%@" : {
       "localizations" : {
         "ru" : {
@@ -1865,16 +1895,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Пополнить\nсчёт"
-          }
-        }
-      }
-    },
-    "Пополнить · %@" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Пополнить · %@"
           }
         }
       }
@@ -2169,6 +2189,26 @@
         }
       }
     },
+    "Скрытые счета" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрытые счета"
+          }
+        }
+      }
+    },
+    "Скрыть" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрыть"
+          }
+        }
+      }
+    },
     "Скрыть счета" : {
       "localizations" : {
         "ru" : {
@@ -2209,12 +2249,12 @@
         }
       }
     },
-    "Создать сбор" : {
+    "Создать сбор денег" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создать сбор"
+            "value" : "Создать сбор денег"
           }
         }
       }

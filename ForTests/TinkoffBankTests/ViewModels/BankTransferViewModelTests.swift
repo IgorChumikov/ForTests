@@ -43,4 +43,20 @@ struct BankTransferViewModelTests {
     // Then
     #expect(sut.canUseQueryAsPhone)
   }
+
+  @Test func queryPhoneIsFormattedFromLastTenDigits() {
+    // When
+    sut.query = "+7 (900) 111-22-33"
+
+    // Then
+    #expect(sut.queryPhone == "+7 900 111-22-33")
+  }
+
+  @Test func shortQueryHasNoPhone() {
+    // When
+    sut.query = "900"
+
+    // Then
+    #expect(sut.queryPhone == nil)
+  }
 }

@@ -37,7 +37,7 @@ final class PaymentsViewModel {
   init(
     favorites: [BankService] = PaymentsViewModel.sampleFavorites,
     suggestedFavoriteIDs: Set<String> = PaymentsViewModel.sampleSuggestedIDs,
-    contacts: [BankContact] = BankContact.samples,
+    contacts: [BankContact] = BankContact.frequent,
     sections: [BankServiceSection] = PaymentsViewModel.sampleSections
   ) {
     self.favorites = favorites

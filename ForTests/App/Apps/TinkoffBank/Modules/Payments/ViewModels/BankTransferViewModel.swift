@@ -32,6 +32,12 @@ final class BankTransferViewModel {
     query.filter(\.isNumber).count >= Constants.phoneDigitCount
   }
 
+  /// Номер из запроса в формате «+7 900 000-00-01», если в нём набралось десять цифр.
+  var queryPhone: String? {
+    guard canUseQueryAsPhone else { return nil }
+    return BankContact.format(phone: String(query.filter(\.isNumber).suffix(Constants.phoneDigitCount)))
+  }
+
   // MARK: - Initialization
 
   init(recipient: String? = nil, contacts: [BankContact] = BankContact.samples) {

@@ -1,6 +1,16 @@
 {
   "sourceLanguage" : "ru",
   "strings" : {
+    "%@ · %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %@"
+          }
+        }
+      }
+    },
     "%@ · договор %@" : {
       "localizations" : {
         "ru" : {
@@ -31,6 +41,40 @@
         }
       }
     },
+    "%@ и ещё %lld номера" : {
+      "localizations" : {
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ и ещё %lld номер"
+                }
+              },
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ и ещё %lld номера"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ и ещё %lld номеров"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%@ и ещё %lld номера"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "%@, кэшбэк %lld%%, доставка %@" : {
       "localizations" : {
         "ru" : {
@@ -57,16 +101,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "+%lld"
-          }
-        }
-      }
-    },
-    "+7" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "+7"
           }
         }
       }
@@ -611,6 +645,26 @@
         }
       }
     },
+    "Демо: переводы доступны только на российские номера" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: переводы доступны только на российские номера"
+          }
+        }
+      }
+    },
+    "Демо: сканирование номера недоступно" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: сканирование номера недоступно"
+          }
+        }
+      }
+    },
     "Демооперация выполнена на %@" : {
       "localizations" : {
         "ru" : {
@@ -1031,6 +1085,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Когда хочется порадовать близких"
+          }
+        }
+      }
+    },
+    "Код страны %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Код страны %@"
           }
         }
       }
@@ -1465,12 +1529,42 @@
         }
       }
     },
+    "Перевести по номеру" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевести по номеру"
+          }
+        }
+      }
+    },
     "Перевести по номеру телефона" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Перевести по номеру телефона"
+          }
+        }
+      }
+    },
+    "Перевод" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевод"
+          }
+        }
+      }
+    },
+    "Перевод по номеру телефона" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевод по номеру телефона"
           }
         }
       }
@@ -2045,6 +2139,16 @@
         }
       }
     },
+    "Сканировать номер" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сканировать номер"
+          }
+        }
+      }
+    },
     "Скидки партнёров на ваш выбор" : {
       "localizations" : {
         "ru" : {
@@ -2075,12 +2179,12 @@
         }
       }
     },
-    "Сменить получателя" : {
+    "Сменить" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Сменить получателя"
+            "value" : "Сменить"
           }
         }
       }

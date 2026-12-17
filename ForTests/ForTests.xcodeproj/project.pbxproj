@@ -975,6 +975,15 @@
 		FD27BC8F384EA5ED79EB20CD /* UIViewRepresentableBootcamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDB9A3A2FFE56596D8C083F0 /* UIViewRepresentableBootcamp.swift */; };
 		FD3A6725A2BA9916B4D2A8DE /* CryptoCourseHapticManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38EAF515EF779C70809AB2F8 /* CryptoCourseHapticManager.swift */; };
 		FFCC378C4929C83BA726E580 /* CryptoCourseColor.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6B013307E2927608DF11438 /* CryptoCourseColor.swift */; };
+		19156D45F5F6F6561FD7B9F6 /* BankCardSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC00494FACE8DED5861BEEDB /* BankCardSettings.swift */; };
+		D950866F23072FC9C2D1DB38 /* BankCardSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC00494FACE8DED5861BEEDB /* BankCardSettings.swift */; };
+		DDAE133E09DD628359354A7F /* BankCardDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF20DE43961C92CC52A9B222 /* BankCardDetailsView.swift */; };
+		2C87DD7A7AD6FF052FB76971 /* BankCardDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EF20DE43961C92CC52A9B222 /* BankCardDetailsView.swift */; };
+		B16CF2C58DD88AA33EC6D501 /* BankCardFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E20EC16B2DC10F26311D74 /* BankCardFaceView.swift */; };
+		572D1389069EAD70AB795200 /* BankCardFaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23E20EC16B2DC10F26311D74 /* BankCardFaceView.swift */; };
+		4F9BDEEBE167132991FC5AA5 /* BankCardSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */; };
+		2987AAF95041CA2D1F9520E5 /* BankCardSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */; };
+		6B8F8CD68BADE951D8AE0F66 /* BankCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B733E17ECA191433057DE3A /* BankCardTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -1901,6 +1910,11 @@
 		FAC5188A8CB9EEED95F61F4A /* SubscriptsBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SubscriptsBootcamp.swift; sourceTree = "<group>"; };
 		FF1F51ED51376381A36777D6 /* SUIBootcampTextEditorBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampTextEditorBootcamp.swift; sourceTree = "<group>"; };
 		FF6CD24A85D36E4C647F1240 /* SUIBootcampModelBootcamp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SUIBootcampModelBootcamp.swift; sourceTree = "<group>"; };
+		BC00494FACE8DED5861BEEDB /* BankCardSettings.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardSettings.swift; sourceTree = "<group>"; };
+		EF20DE43961C92CC52A9B222 /* BankCardDetailsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardDetailsView.swift; sourceTree = "<group>"; };
+		23E20EC16B2DC10F26311D74 /* BankCardFaceView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardFaceView.swift; sourceTree = "<group>"; };
+		1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardSettingsView.swift; sourceTree = "<group>"; };
+		3B733E17ECA191433057DE3A /* BankCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -1972,6 +1986,7 @@
 			isa = PBXGroup;
 			children = (
 				5DA3F04D5B4F38C1FF924D5D /* ExploreViewModelTests.swift */,
+				3B733E17ECA191433057DE3A /* BankCardTests.swift */,
 				B77E3FAE63AD98BDC73DC865 /* RewardsViewModelTests.swift */,
 				4BE7630A534EA99CB16D63EA /* BankTransferViewModelTests.swift */,
 				9D7EE166DFCBABF80958E168 /* BankViewModelTests.swift */,
@@ -2074,6 +2089,7 @@
 				266405C1CA1D72340D2618F9 /* BankEntryDay.swift */,
 				A00D84BA392F0D8B077A0FF1 /* BankHistoryPeriod.swift */,
 				439F314D77A08A8535EA13F5 /* BankAccount.swift */,
+				BC00494FACE8DED5861BEEDB /* BankCardSettings.swift */,
 				E4A03D8ABF2CE750F1E3DF8F /* BankCategory.swift */,
 				F0D1191077C76E3E12F3DB7C /* BankChatMessage.swift */,
 				66F60A8E44D7A8AF2AA206F0 /* BankContact.swift */,
@@ -2106,6 +2122,9 @@
 				B4C3F311C187A59B0CEE6614 /* BankRewardCategoryView.swift */,
 				31BC73863AA66875ED7798E6 /* BankHistoryOfferView.swift */,
 				862A97A5BCBAFA3C9FF735C2 /* BankDetailsView.swift */,
+				1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */,
+				23E20EC16B2DC10F26311D74 /* BankCardFaceView.swift */,
+				EF20DE43961C92CC52A9B222 /* BankCardDetailsView.swift */,
 				0323D6F5B4D01C11D78609E7 /* BankEntryRowView.swift */,
 				28AEC2A5E1C5936F34ACC649 /* BankHistoryView.swift */,
 				6688B960FE1BB341067F8878 /* BankRewardsView.swift */,
@@ -7066,6 +7085,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				BD64A39294D3F0F9B2D53918 /* ExploreViewModelTests.swift in Sources */,
+				6B8F8CD68BADE951D8AE0F66 /* BankCardTests.swift in Sources */,
 				58546B92D13A31D2E4A5BA8E /* BankContactTests.swift in Sources */,
 				4C16647F5FBB0117C3FE7F04 /* RewardsViewModelTests.swift in Sources */,
 				D1E155260A85DB862D31DC0A /* BankEntryTests.swift in Sources */,
@@ -7139,6 +7159,7 @@
 				B99ACCD20378D53F5BBB5B1A /* Int+Rubles.swift in Sources */,
 				BA9D824FF5187703E896D206 /* View+BankAlert.swift in Sources */,
 				B69B2C0DE9C032B708EBF6B3 /* BankAccount.swift in Sources */,
+				D950866F23072FC9C2D1DB38 /* BankCardSettings.swift in Sources */,
 				801FCE52188087E84314447B /* BankCategory.swift in Sources */,
 				12FB05B95CFCAC620DA0E851 /* BankChatMessage.swift in Sources */,
 				26742AFE48034368E313E36F /* BankContact.swift in Sources */,
@@ -7152,6 +7173,9 @@
 				941F1840DB7A03A7B1BC3B4D /* BankStory.swift in Sources */,
 				7DD65D9FCD5A4E4753ED478B /* RewardsViewModel.swift in Sources */,
 				784F3C8DA78B3B4CFFE19444 /* BankDetailsView.swift in Sources */,
+				2987AAF95041CA2D1F9520E5 /* BankCardSettingsView.swift in Sources */,
+				572D1389069EAD70AB795200 /* BankCardFaceView.swift in Sources */,
+				2C87DD7A7AD6FF052FB76971 /* BankCardDetailsView.swift in Sources */,
 				3E57132EF8AE21C2D879BDB8 /* BankEntryRowView.swift in Sources */,
 				908DBBF9F6264A24810E268F /* BankHistoryView.swift in Sources */,
 				8E01088AD7A8867655F4CE3F /* BankRewardsView.swift in Sources */,
@@ -7983,6 +8007,7 @@
 				93338FC84B9164582B72DA1D /* Int+Rubles.swift in Sources */,
 				BB959E50EA7F5ACFF1413CA6 /* View+BankAlert.swift in Sources */,
 				AC25B663F1F5D93F0F34806F /* BankAccount.swift in Sources */,
+				19156D45F5F6F6561FD7B9F6 /* BankCardSettings.swift in Sources */,
 				B1190E0E846CC27157D6E8C5 /* BankCategory.swift in Sources */,
 				5EF7E9B6CF14A9EFE3ED8F6C /* BankChatMessage.swift in Sources */,
 				3DA258814902F2B23E8E3450 /* BankContact.swift in Sources */,
@@ -7996,6 +8021,9 @@
 				BDE9B9EC90FECE12969AC5CC /* BankStory.swift in Sources */,
 				195437D9F9AA7F497600266F /* RewardsViewModel.swift in Sources */,
 				93D1CC3B06923B0AE0E0A75F /* BankDetailsView.swift in Sources */,
+				4F9BDEEBE167132991FC5AA5 /* BankCardSettingsView.swift in Sources */,
+				B16CF2C58DD88AA33EC6D501 /* BankCardFaceView.swift in Sources */,
+				DDAE133E09DD628359354A7F /* BankCardDetailsView.swift in Sources */,
 				02554C7EA1B9782D6360050C /* BankEntryRowView.swift in Sources */,
 				7BC01CC0E9826ADC25BB5E4E /* BankHistoryView.swift in Sources */,
 				A86492506B95E00C76949EC4 /* BankRewardsView.swift in Sources */,

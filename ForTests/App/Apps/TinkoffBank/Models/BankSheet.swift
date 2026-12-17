@@ -7,6 +7,8 @@ enum BankSheet: Identifiable, Hashable {
   case deposit
   case scan
   case pay
+  /// Экран карты по последним цифрам номера.
+  case card(digits: String)
 
   var id: String {
     switch self {
@@ -14,6 +16,7 @@ enum BankSheet: Identifiable, Hashable {
     case .deposit: "deposit"
     case .scan: "scan"
     case .pay: "pay"
+    case .card(let digits): "card-\(digits)"
     }
   }
 }

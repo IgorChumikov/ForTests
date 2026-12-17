@@ -182,7 +182,8 @@ struct BankHomeView: View {
         cards: account.cards,
         badge: badge(for: account),
         isMuted: bank.hiddenAccounts.contains { $0.id == account.id },
-        isVerified: account.isVerified
+        isVerified: account.isVerified,
+        onCardTap: { bank.presentedSheet = .card(digits: $0) }
       )
       if account.id == Constants.deliveryAccountID {
         Text("Скоро доставим")

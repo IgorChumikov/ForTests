@@ -52,6 +52,9 @@ struct BankCardView: View {
 
   let digits: String
   var color: Color?
+  var cornerRadius = BankStyle.CornerRadius.card
+  /// Последние цифры в углу миниатюры; крупная карта показывает их сама.
+  var showsDigits = true
 
   // MARK: - Private Properties
 
@@ -60,17 +63,19 @@ struct BankCardView: View {
   // MARK: - Body
 
   var body: some View {
-    let shape = RoundedRectangle(cornerRadius: BankStyle.CornerRadius.card)
+    let shape = RoundedRectangle(cornerRadius: cornerRadius)
     shape
       .fill(color ?? BankStyle.Colors.card[design.colorIndex])
       .aspectRatio(Constants.aspectRatio, contentMode: .fit)
       .overlay { decoration }
       .clipShape(shape)
       .overlay(alignment: .bottomLeading) {
-        Text(digits)
-          .font(BankStyle.Typography.micro)
-          .foregroundStyle(.white)
-          .padding(BankStyle.Spacing.tiny)
+        if showsDigits {
+          Text(digits)
+            .font(BankStyle.Typography.micro)
+            .foregroundStyle(.white)
+            .padding(BankStyle.Spacing.tiny)
+        }
       }
       .accessibilityElement(children: .ignore)
       .accessibilityLabel("Карта \(digits)")

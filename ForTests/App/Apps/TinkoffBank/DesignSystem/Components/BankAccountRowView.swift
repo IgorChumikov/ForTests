@@ -34,6 +34,8 @@ struct BankAccountRowView: View {
   /// Скрытый счёт: серая иконка.
   var isMuted = false
   var isVerified = false
+  /// Нажатие на миниатюру карты; без обработчика карты не нажимаются.
+  var onCardTap: ((String) -> Void)?
 
   // MARK: - Private Properties
 
@@ -87,8 +89,18 @@ struct BankAccountRowView: View {
   private var cardsCarousel: some View {
     BankCarouselView(spacing: BankStyle.Spacing.small) {
       ForEach(cards, id: \.self) { digits in
-        BankCardView(digits: digits)
+        if let onCardTap {
+          Button {
+            onCardTap(digits)
+          } label: {
+            BankCardView(digits: digits)
+          }
+          .buttonStyle(.plain)
           .frame(width: Constants.cardWidth)
+        } else {
+          BankCardView(digits: digits)
+            .frame(width: Constants.cardWidth)
+        }
       }
     }
   }

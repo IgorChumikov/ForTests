@@ -88,7 +88,7 @@ struct BankDetailsView: View {
       BankCarouselView {
         ForEach(account.cards, id: \.self) { digits in
           Button {
-            bank.alertMessage = String(localized: "Карта •• \(digits)")
+            bank.presentedSheet = .card(digits: digits)
           } label: {
             BankCardView(digits: digits, color: .teal)
               .frame(width: Constants.cardWidth)

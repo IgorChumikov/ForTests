@@ -25,6 +25,8 @@ final class BankViewModel {
   var accounts: [BankAccount]
   private(set) var entries: [BankEntry]
   private(set) var favorites: Set<String> = []
+  /// Настройки карт по последним цифрам номера.
+  private(set) var cardSettings: [String: BankCardSettings] = [:]
   var unreadMessageCount = 1
   var isAccountListExpanded = false
   var selectedAccountID: Int
@@ -239,14 +241,59 @@ final class BankViewModel {
 
   /// Выпускает карту со свободным четырёхзначным номером.
   func addCard(toAccountID id: Int) {
-    guard let index = accountIndex(for: id) else { return }
-    let usedNumbers = Set(accounts[index].cards)
-    guard
-      let number = Constants.cardNumberRange.lazy.map(String.init).first(where: {
-        !usedNumbers.contains($0)
-      })
-    else { return }
+    guard let index = accountIndex(for: id), let number = unusedCardNumber() else { return }
     accounts[index].cards.append(number)
+  }
+
+  // MARK: - Cards
+
+  /// Все карты пользователя в порядке счетов.
+  var allCards: [String] {
+    accounts.flatMap(\.cards)
+  }
+
+  /// Счёт, к которому привязана карта.
+  func account(forCard digits: String) -> BankAccount? {
+    accounts.first { $0.cards.contains(digits) }
+  }
+
+  func settings(forCard digits: String) -> BankCardSettings {
+    cardSettings[digits] ?? BankCardSettings()
+  }
+
+  func updateSettings(forCard digits: String, _ update: (inout BankCardSettings) -> Void) {
+    var settings = settings(forCard: digits)
+    update(&settings)
+    cardSettings[digits] = settings
+  }
+
+  /// Перепривязывает карту к другому счёту.
+  func moveCard(_ digits: String, toAccountID id: Int) {
+    guard
+      let sourceIndex = accounts.firstIndex(where: { $0.cards.contains(digits) }),
+      accounts[sourceIndex].id != id,
+      let targetIndex = accountIndex(for: id)
+    else { return }
+    accounts[sourceIndex].cards.removeAll { $0 == digits }
+    accounts[targetIndex].cards.append(digits)
+  }
+
+  /// Перевыпускает карту: новый номер на том же месте, настройки сохраняются,
+  /// блокировка и заморозка снимаются.
+  /// - Returns: Последние цифры новой карты.
+  @discardableResult
+  func reissueCard(_ digits: String) -> String? {
+    guard
+      let accountIndex = accounts.firstIndex(where: { $0.cards.contains(digits) }),
+      let cardIndex = accounts[accountIndex].cards.firstIndex(of: digits),
+      let number = unusedCardNumber()
+    else { return nil }
+    accounts[accountIndex].cards[cardIndex] = number
+    var settings = cardSettings.removeValue(forKey: digits) ?? BankCardSettings()
+    settings.isBlocked = false
+    settings.isFrozen = false
+    cardSettings[number] = settings
+    return number
   }
 
   func toggleCardBlocking(accountID id: Int) {
@@ -266,6 +313,12 @@ final class BankViewModel {
   }
 
   // MARK: - Private Methods
+
+  /// Номер карты, не занятый ни на одном счёте.
+  private func unusedCardNumber() -> String? {
+    let usedNumbers = Set(allCards)
+    return Constants.cardNumberRange.lazy.map(String.init).first { !usedNumbers.contains($0) }
+  }
 
   private func isValid(amount: Int) -> Bool {
     guard Constants.amountRange.contains(amount) else {

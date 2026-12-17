@@ -58,6 +58,8 @@ struct BankRootView: View {
       BankTerminalView(mode: .scan)
     case .pay:
       BankTerminalView(mode: .pay)
+    case .card(let digits):
+      BankCardDetailsView(digits: digits)
     }
   }
 }

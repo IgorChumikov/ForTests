@@ -215,6 +215,16 @@
         }
       }
     },
+    "Блокировать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Блокировать"
+          }
+        }
+      }
+    },
     "Большая распродажа" : {
       "localizations" : {
         "ru" : {
@@ -585,6 +595,16 @@
         }
       }
     },
+    "Дебетовая карта" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дебетовая карта"
+          }
+        }
+      }
+    },
     "Действия" : {
       "localizations" : {
         "ru" : {
@@ -705,6 +725,36 @@
         }
       }
     },
+    "Демо: смена ПИН-кода недоступна" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: смена ПИН-кода недоступна"
+          }
+        }
+      }
+    },
+    "Демо: смена дизайна карты недоступна" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демо: смена дизайна карты недоступна"
+          }
+        }
+      }
+    },
+    "Демонстрационные реквизиты, оплатить ими нельзя" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Демонстрационные реквизиты, оплатить ими нельзя"
+          }
+        }
+      }
+    },
     "Демооперация выполнена на %@" : {
       "localizations" : {
         "ru" : {
@@ -721,6 +771,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Детали счёта"
+          }
+        }
+      }
+    },
+    "Дизайн карты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дизайн карты"
           }
         }
       }
@@ -869,12 +929,32 @@
         }
       }
     },
+    "Заблокировать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заблокировать"
+          }
+        }
+      }
+    },
     "Заблокировать карту" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Заблокировать карту"
+          }
+        }
+      }
+    },
+    "Заблокировать карту •• %@?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заблокировать карту •• %@?"
           }
         }
       }
@@ -915,6 +995,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Закрыть"
+          }
+        }
+      }
+    },
+    "Заморозить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заморозить"
           }
         }
       }
@@ -999,6 +1089,36 @@
         }
       }
     },
+    "Изменить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить"
+          }
+        }
+      }
+    },
+    "Изменить ПИН-код" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить ПИН-код"
+          }
+        }
+      }
+    },
+    "Изменить лимит" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить лимит"
+          }
+        }
+      }
+    },
     "Изменить статус карты?" : {
       "localizations" : {
         "ru" : {
@@ -1049,12 +1169,22 @@
         }
       }
     },
-    "Карта •• %@" : {
+    "Карта не найдена" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Карта •• %@"
+            "value" : "Карта не найдена"
+          }
+        }
+      }
+    },
+    "Карта перевыпущена: •• %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карта перевыпущена: •• %@"
           }
         }
       }
@@ -1209,6 +1339,36 @@
         }
       }
     },
+    "Лимит %@ в месяц" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лимит %@ в месяц"
+          }
+        }
+      }
+    },
+    "Лимит не установлен" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лимит не установлен"
+          }
+        }
+      }
+    },
+    "Лимит трат в месяц" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лимит трат в месяц"
+          }
+        }
+      }
+    },
     "Лимиты на снятие" : {
       "localizations" : {
         "ru" : {
@@ -1245,6 +1405,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Можно добавить платежи"
+          }
+        }
+      }
+    },
+    "Можно тратить всю сумму со счёта" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно тратить всю сумму со счёта"
           }
         }
       }
@@ -1449,12 +1619,82 @@
         }
       }
     },
+    "Операции по карте" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Операции по карте"
+          }
+        }
+      }
+    },
+    "Оплата и снятие наличных по карте будут недоступны" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оплата и снятие наличных по карте будут недоступны"
+          }
+        }
+      }
+    },
+    "Оплата по лицу" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оплата по лицу"
+          }
+        }
+      }
+    },
+    "Оплата по лицу работает в магазинах-партнёрах с биометрическими терминалами" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оплата по лицу работает в магазинах-партнёрах с биометрическими терминалами"
+          }
+        }
+      }
+    },
     "Оплатить\nайфоном" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Оплатить\nайфоном"
+          }
+        }
+      }
+    },
+    "Оповещения об операциях" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оповещения об операциях"
+          }
+        }
+      }
+    },
+    "Оповещения приходят push-уведомлениями" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оповещения приходят push-уведомлениями"
+          }
+        }
+      }
+    },
+    "Осталось %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Осталось %@"
           }
         }
       }
@@ -1525,6 +1765,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Очистить"
+          }
+        }
+      }
+    },
+    "ПИН-код при оплате картой" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ПИН-код при оплате картой"
           }
         }
       }
@@ -1645,6 +1895,36 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Переводы до 1 000 000 ₽ за операцию"
+          }
+        }
+      }
+    },
+    "Перевыпустить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевыпустить"
+          }
+        }
+      }
+    },
+    "Перевыпустить карту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевыпустить карту"
+          }
+        }
+      }
+    },
+    "Перевыпустить карту •• %@?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перевыпустить карту •• %@?"
           }
         }
       }
@@ -1789,6 +2069,16 @@
         }
       }
     },
+    "Подключены" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подключены"
+          }
+        }
+      }
+    },
     "Поднесите телефон к терминалу" : {
       "localizations" : {
         "ru" : {
@@ -1849,6 +2139,16 @@
         }
       }
     },
+    "Показать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать"
+          }
+        }
+      }
+    },
     "Показать баланс" : {
       "localizations" : {
         "ru" : {
@@ -1865,6 +2165,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Покупайте в Городе, получайте билеты и участвуйте в розыгрышах"
+          }
+        }
+      }
+    },
+    "Покупки в интернете" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Покупки в интернете"
           }
         }
       }
@@ -2009,6 +2319,16 @@
         }
       }
     },
+    "Привязана к счёту" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Привязана к счёту"
+          }
+        }
+      }
+    },
     "Приглашайте друзей" : {
       "localizations" : {
         "ru" : {
@@ -2089,6 +2409,16 @@
         }
       }
     },
+    "Разблокировать" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разблокировать"
+          }
+        }
+      }
+    },
     "Разблокировать карту" : {
       "localizations" : {
         "ru" : {
@@ -2099,12 +2429,42 @@
         }
       }
     },
+    "Разблокировать карту •• %@?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разблокировать карту •• %@?"
+          }
+        }
+      }
+    },
+    "Разморозить" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разморозить"
+          }
+        }
+      }
+    },
     "Регулярные" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Регулярные"
+          }
+        }
+      }
+    },
+    "Реквизиты" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Реквизиты"
           }
         }
       }
@@ -2269,6 +2629,26 @@
         }
       }
     },
+    "Снятие наличных" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снятие наличных"
+          }
+        }
+      }
+    },
+    "Снять лимит" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снять лимит"
+          }
+        }
+      }
+    },
     "Снять наличные" : {
       "localizations" : {
         "ru" : {
@@ -2315,6 +2695,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ссылка"
+          }
+        }
+      }
+    },
+    "Старая карта перестанет работать, настройки перейдут на новую" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Старая карта перестанет работать, настройки перейдут на новую"
           }
         }
       }
@@ -2459,6 +2849,16 @@
         }
       }
     },
+    "Трат в %@ %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трат в %@ %@"
+          }
+        }
+      }
+    },
     "Траты" : {
       "localizations" : {
         "ru" : {
@@ -2519,6 +2919,16 @@
         }
       }
     },
+    "Установить лимит" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Установить лимит"
+          }
+        }
+      }
+    },
     "Хочу" : {
       "localizations" : {
         "ru" : {
@@ -2535,6 +2945,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Чат"
+          }
+        }
+      }
+    },
+    "Что такое оплата по лицу" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что такое оплата по лицу"
           }
         }
       }
@@ -2608,6 +3028,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "до %lld%%"
+          }
+        }
+      }
+    },
+    "заблокирована" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "заблокирована"
+          }
+        }
+      }
+    },
+    "заморожена" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "заморожена"
           }
         }
       }
@@ -2727,6 +3167,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "январе"
+          }
+        }
+      }
+    },
+    "• %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "• %@"
           }
         }
       }

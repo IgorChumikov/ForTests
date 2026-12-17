@@ -985,6 +985,8 @@
 		2987AAF95041CA2D1F9520E5 /* BankCardSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */; };
 		6B8F8CD68BADE951D8AE0F66 /* BankCardTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B733E17ECA191433057DE3A /* BankCardTests.swift */; };
 		10CC0141A298D27B2995135E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 78BA4AA5F0783FDFB6876966 /* Assets.xcassets */; };
+		BAF1B4C8AAA68F753EAF0F64 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6A1D21620AA9FF6DF2871A1A /* Images.xcassets */; };
+		B1BE29A5953953ED898E1DA5 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6A1D21620AA9FF6DF2871A1A /* Images.xcassets */; };
 		0025009AEA2C8A5C575790B3 /* BankDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5942C00F37336D016A544C12 /* BankDocument.swift */; };
 		96094A74F6A250FC841E1EB4 /* BankDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5942C00F37336D016A544C12 /* BankDocument.swift */; };
 		4B745124A73EBF6E959CEFD7 /* BankHelpTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */; };
@@ -1936,6 +1938,7 @@
 		1D909D3B311B3CDF3D418A5F /* BankCardSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardSettingsView.swift; sourceTree = "<group>"; };
 		3B733E17ECA191433057DE3A /* BankCardTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCardTests.swift; sourceTree = "<group>"; };
 		78BA4AA5F0783FDFB6876966 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6A1D21620AA9FF6DF2871A1A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
 		5942C00F37336D016A544C12 /* BankDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDocument.swift; sourceTree = "<group>"; };
 		54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankHelpTopic.swift; sourceTree = "<group>"; };
 		7D09A29C8A2D9AD3AB4BC5FE /* BankAppTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAppTheme.swift; sourceTree = "<group>"; };
@@ -1981,6 +1984,7 @@
 			isa = PBXGroup;
 			children = (
 				78BA4AA5F0783FDFB6876966 /* Assets.xcassets */,
+				6A1D21620AA9FF6DF2871A1A /* Images.xcassets */,
 				528516228D26BA62C1617371 /* Localizable.xcstrings */,
 			);
 			path = Resources;
@@ -7120,6 +7124,7 @@
 			files = (
 				AC72FA6B2B513E2E009E60AB /* Preview Assets.xcassets in Resources */,
 				AC72FA682B513E2E009E60AB /* Assets.xcassets in Resources */,
+				B1BE29A5953953ED898E1DA5 /* Images.xcassets in Resources */,
 				25A05DEEA4464DEF9E31DD64 /* TodoCourseLaunchScreen.storyboard in Resources */,
 				F054039EE0D7C3610475488E /* CryptoCourseLaunchScreen.storyboard in Resources */,
 				CF793821526F8C5C1829B84C /* badum.mp3 in Resources */,
@@ -7132,6 +7137,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				10CC0141A298D27B2995135E /* Assets.xcassets in Resources */,
+				BAF1B4C8AAA68F753EAF0F64 /* Images.xcassets in Resources */,
 				2656CC61D7B06715BE0D7D3A /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -8334,7 +8340,7 @@
 		AC72FA6F2B513E2E009E60AB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = BankAppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -8342,7 +8348,8 @@
 				DEVELOPMENT_TEAM = T4VS95R2ET;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleDisplayName = "T-банк";
+				INFOPLIST_KEY_CFBundleIconName = BankAppIcon;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -8369,7 +8376,7 @@
 		AC72FA702B513E2E009E60AB /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_APPICON_NAME = BankAppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -8377,7 +8384,8 @@
 				DEVELOPMENT_TEAM = T4VS95R2ET;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_CFBundleIconName = AppIcon;
+				INFOPLIST_KEY_CFBundleDisplayName = "T-банк";
+				INFOPLIST_KEY_CFBundleIconName = BankAppIcon;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

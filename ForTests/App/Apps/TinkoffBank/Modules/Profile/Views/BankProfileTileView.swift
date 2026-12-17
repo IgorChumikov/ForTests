@@ -21,7 +21,7 @@ struct BankProfileTileView: View {
   // MARK: - Public Properties
 
   let title: String
-  let subtitle: String
+  var subtitle: String?
   let icon: String
   var tint = BankStyle.Colors.accent
   var style = Style.panel
@@ -51,10 +51,12 @@ struct BankProfileTileView: View {
       Text(title)
         .font(style == .panel ? BankStyle.Typography.heading : BankStyle.Typography.cardTitle.weight(.medium))
         .lineLimit(2)
-      Text(subtitle)
-        .font(BankStyle.Typography.body)
-        .foregroundStyle(style == .panel ? .primary : .secondary)
-        .lineLimit(2)
+      if let subtitle {
+        Text(subtitle)
+          .font(BankStyle.Typography.body)
+          .foregroundStyle(style == .panel ? .primary : .secondary)
+          .lineLimit(2)
+      }
     }
     .multilineTextAlignment(.leading)
     .frame(maxWidth: .infinity, alignment: .leading)
@@ -85,7 +87,6 @@ struct BankProfileTileView: View {
     BankProfileTileView(title: "Безопасность", subtitle: "Все способы защиты денег", icon: "shield.fill")
     BankProfileTileView(
       title: "Паспорт РФ",
-      subtitle: "Игорь Демидов",
       icon: "person.text.rectangle.fill",
       tint: .pink,
       style: .inset

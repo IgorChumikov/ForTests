@@ -7,19 +7,18 @@ struct BankDocument: Identifiable, Hashable {
     case passport, foreignPassport
   }
 
-  var id: String { title + owner }
+  let id: Int
   let title: String
-  let owner: String
   let kind: Kind
 }
 
 // MARK: - Samples
 
 extension BankDocument {
-  /// Вымышленные владельцы: реальные данные в демо не используются.
+  /// Документы без имён владельцев: реальные данные в демо не используются.
   static let samples = [
-    BankDocument(title: "Паспорт РФ", owner: "Игорь Демидов", kind: .passport),
-    BankDocument(title: "Паспорт РФ", owner: "Анна Демидова", kind: .passport),
-    BankDocument(title: "Загранпаспорт", owner: "ANNA DEMIDOVA", kind: .foreignPassport),
+    BankDocument(id: 1, title: "Паспорт РФ", kind: .passport),
+    BankDocument(id: 2, title: "Загранпаспорт", kind: .foreignPassport),
+    BankDocument(id: 3, title: "Паспорт РФ", kind: .passport),
   ]
 }

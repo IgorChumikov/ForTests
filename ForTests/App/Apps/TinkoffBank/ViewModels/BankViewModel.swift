@@ -20,9 +20,10 @@ final class BankViewModel {
     static let installmentThreshold = 2000
   }
 
-  /// Текст для функций, которых нет в приложении.
+  /// Заголовок и текст для функций, которых нет в приложении.
+  static let unavailableTitle = String(localized: "Функционал не работает")
   static let unavailableMessage = String(
-    localized: "Вы сейчас находитесь за границей, данный функционал не работает"
+    localized: "Скорее всего, вы находитесь за границей, или отключите VPN и перезагрузите приложение, после этого всё заработает."
   )
 
   // MARK: - Public Properties
@@ -39,7 +40,14 @@ final class BankViewModel {
   var cashbackAccountID: Int
   private(set) var isDailyBonusClaimed = false
   var presentedSheet: BankSheet?
-  var alertMessage: String?
+  /// Текст алерта; `nil` скрывает алерт и сбрасывает заголовок.
+  var alertMessage: String? {
+    didSet {
+      if alertMessage == nil { alertTitle = nil }
+    }
+  }
+  /// Жирный заголовок алерта. Без него жирным показывается сам текст.
+  private(set) var alertTitle: String?
 
   /// Текущая дата приложения: в демо — 15 января 2027 года.
   var today: Date { now() }
@@ -319,6 +327,7 @@ final class BankViewModel {
 
   /// Показывает сообщение о том, что функция сейчас не работает.
   func showUnavailable() {
+    alertTitle = Self.unavailableTitle
     alertMessage = Self.unavailableMessage
   }
 

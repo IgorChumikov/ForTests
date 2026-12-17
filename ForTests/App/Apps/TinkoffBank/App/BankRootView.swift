@@ -35,9 +35,9 @@ struct BankRootView: View {
     }
     .sheet(item: $bank.presentedSheet) { sheet in
       sheetContent(for: sheet)
-        .bankAlert(message: $bank.alertMessage)
+        .bankAlert(title: bank.alertTitle, message: $bank.alertMessage)
     }
-    .bankAlert(message: $bank.alertMessage)
+    .bankAlert(title: bank.alertTitle, message: $bank.alertMessage)
     .environment(bank)
     .tint(BankStyle.Colors.accent)
     .preferredColorScheme(bank.theme.colorScheme)

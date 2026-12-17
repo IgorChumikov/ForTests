@@ -162,7 +162,20 @@ struct BankViewModelTests {
     sut.showUnavailable()
 
     // Then
-    #expect(sut.alertMessage == "Вы сейчас находитесь за границей, данный функционал не работает")
+    #expect(sut.alertTitle == "Функционал не работает")
+    #expect(sut.alertMessage?.contains("за границей") == true)
+    #expect(sut.alertMessage?.contains("VPN") == true)
+  }
+
+  @Test func dismissingAlertClearsTitle() {
+    // Given
+    sut.showUnavailable()
+
+    // When
+    sut.alertMessage = nil
+
+    // Then
+    #expect(sut.alertTitle == nil)
   }
 
   @Test func depositButtonTitleNamesPayrollAccount() {

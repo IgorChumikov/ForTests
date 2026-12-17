@@ -68,7 +68,7 @@ struct BankSettingsView: View {
         }
       }
     }
-    .bankAlert(message: $bank.alertMessage)
+    .bankAlert(title: bank.alertTitle, message: $bank.alertMessage)
   }
 
   // MARK: - UI Components

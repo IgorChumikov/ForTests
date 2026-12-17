@@ -725,16 +725,6 @@
         }
       }
     },
-    "Демо" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо"
-          }
-        }
-      }
-    },
     "Демо · Договор %@" : {
       "localizations" : {
         "ru" : {
@@ -755,192 +745,12 @@
         }
       }
     },
-    "Демо: видеозвонок недоступен" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: видеозвонок недоступен"
-          }
-        }
-      }
-    },
-    "Демо: выход недоступен, данные хранятся только на устройстве" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: выход недоступен, данные хранятся только на устройстве"
-          }
-        }
-      }
-    },
-    "Демо: добавление документов недоступно" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: добавление документов недоступно"
-          }
-        }
-      }
-    },
-    "Демо: заказ «%@» не оформляется" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: заказ «%@» не оформляется"
-          }
-        }
-      }
-    },
-    "Демо: звонок в поддержку недоступен" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: звонок в поддержку недоступен"
-          }
-        }
-      }
-    },
-    "Демо: мобильная связь недоступна" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: мобильная связь недоступна"
-          }
-        }
-      }
-    },
-    "Демо: настройка недоступна" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: настройка недоступна"
-          }
-        }
-      }
-    },
-    "Демо: настройки ленты недоступны" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: настройки ленты недоступны"
-          }
-        }
-      }
-    },
-    "Демо: отзывы недоступны" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: отзывы недоступны"
-          }
-        }
-      }
-    },
-    "Демо: переводы доступны только на российские номера" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: переводы доступны только на российские номера"
-          }
-        }
-      }
-    },
-    "Демо: подборка вакансий недоступна" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: подборка вакансий недоступна"
-          }
-        }
-      }
-    },
-    "Демо: раздел недоступен" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: раздел недоступен"
-          }
-        }
-      }
-    },
-    "Демо: раздел путешествий недоступен" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: раздел путешествий недоступен"
-          }
-        }
-      }
-    },
-    "Демо: сканирование номера недоступно" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: сканирование номера недоступно"
-          }
-        }
-      }
-    },
-    "Демо: смена ПИН-кода недоступна" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: смена ПИН-кода недоступна"
-          }
-        }
-      }
-    },
-    "Демо: смена дизайна карты недоступна" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: смена дизайна карты недоступна"
-          }
-        }
-      }
-    },
-    "Демо: справки по счетам формируются в отделении" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демо: справки по счетам формируются в отделении"
-          }
-        }
-      }
-    },
     "Демонстрационные реквизиты, оплатить ими нельзя" : {
       "localizations" : {
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Демонстрационные реквизиты, оплатить ими нельзя"
-          }
-        }
-      }
-    },
-    "Демооперация выполнена на %@" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Демооперация выполнена на %@"
           }
         }
       }
@@ -1895,6 +1705,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Операции по карте"
+          }
+        }
+      }
+    },
+    "Операция выполнена на %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Операция выполнена на %@"
           }
         }
       }
@@ -2969,6 +2789,16 @@
         }
       }
     },
+    "Скорее всего, вы находитесь за границей, или отключите VPN и перезагрузите приложение, после этого всё заработает." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скорее всего, вы находитесь за границей, или отключите VPN и перезагрузите приложение, после этого всё заработает."
+          }
+        }
+      }
+    },
     "Скоро доставим" : {
       "localizations" : {
         "ru" : {
@@ -3075,16 +2905,6 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Сообщение"
-          }
-        }
-      }
-    },
-    "Справка «%@» — демо" : {
-      "localizations" : {
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Справка «%@» — демо"
           }
         }
       }
@@ -3375,6 +3195,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Устройства"
+          }
+        }
+      }
+    },
+    "Функционал не работает" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Функционал не работает"
           }
         }
       }

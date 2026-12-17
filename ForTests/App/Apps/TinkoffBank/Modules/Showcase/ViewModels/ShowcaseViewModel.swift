@@ -36,13 +36,13 @@ final class ShowcaseViewModel {
 // MARK: - Samples
 
 extension ShowcaseViewModel {
-  static let sampleServices = [
+  nonisolated static var sampleServices: [BankService] { [
     BankService(title: String(localized: "Безопасность"), icon: "shield.lefthalf.filled"),
     BankService(title: String(localized: "Найти банкомат"), icon: "mappin.and.ellipse"),
     BankService(title: String(localized: "Заказать справку"), icon: "doc.text.fill"),
-  ]
+  ] }
 
-  static let sampleRows = [
+  nonisolated static var sampleRows: [Row] { [
     Row(items: [
       BankService(
         title: String(localized: "Копить"),
@@ -79,9 +79,9 @@ extension ShowcaseViewModel {
         subtitle: String(localized: "Защита от мошенников и бесплатные минуты")
       )
     ]),
-  ]
+  ] }
 
-  static let sampleMoreServices = [
+  nonisolated static var sampleMoreServices: [BankService] { [
     BankService(
       title: String(localized: "Работа"),
       icon: "briefcase.fill",
@@ -100,5 +100,5 @@ extension ShowcaseViewModel {
       subtitle: String(localized: "Курсы и стажировки"),
       tint: BankStyle.Colors.decorPurple
     ),
-  ]
+  ] }
 }

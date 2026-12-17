@@ -5,7 +5,7 @@ struct BankAssistantAvatarView: View {
   // MARK: - Constants
 
   private enum Constants {
-    static let letter = "Б"
+    static var letter: String { String(localized: "Б", comment: "Буква на аватаре ассистента: «Банк»") }
     static let letterSizeRatio: CGFloat = 0.5
     static let letterOpacity = 0.85
   }

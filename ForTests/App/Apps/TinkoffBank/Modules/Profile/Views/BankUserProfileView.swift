@@ -71,7 +71,7 @@ struct BankUserProfileView: View {
       isTitleVisible = isPastThreshold
     }
     .background(BankStyle.Colors.canvas)
-    .navigationTitle(isTitleVisible ? name : "")
+    .navigationTitle(isTitleVisible ? name.bankTranslated : "")
     .navigationBarTitleDisplayMode(.inline)
     .toolbarRole(.editor)
     .toolbar {
@@ -94,7 +94,7 @@ struct BankUserProfileView: View {
   private var header: some View {
     VStack(spacing: BankStyle.Spacing.medium) {
       BankAvatarView(size: Constants.avatarSize)
-      Text(name)
+      Text(name.bankTranslated)
         .font(.title.bold())
         .accessibilityAddTraits(.isHeader)
     }

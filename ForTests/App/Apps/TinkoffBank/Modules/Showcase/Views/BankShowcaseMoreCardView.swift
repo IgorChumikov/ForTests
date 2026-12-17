@@ -24,10 +24,10 @@ struct BankShowcaseMoreCardView: View {
 
   var body: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-      Text(service.title)
+      Text(service.title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
       if let subtitle = service.subtitle {
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.label)
           .opacity(Constants.subtitleOpacity)
       }

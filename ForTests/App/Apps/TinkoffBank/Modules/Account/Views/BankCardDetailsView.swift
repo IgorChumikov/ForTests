@@ -314,7 +314,7 @@ struct BankCardDetailsView: View {
   }
 
   private func requisiteField(_ text: String) -> some View {
-    Text(text)
+    Text(text.bankTranslated)
       .font(.body.monospacedDigit())
       .foregroundStyle(isShowingRequisites ? .primary : .secondary)
       .textSelection(.enabled)
@@ -355,7 +355,7 @@ struct BankCardDetailsView: View {
           Spacer(minLength: .zero)
           Menu("Изменить") {
             ForEach(bank.accounts.filter { $0.id != account.id }) { target in
-              Button(target.name) {
+              Button(target.name.bankTranslated) {
                 bank.moveCard(digits, toAccountID: target.id)
               }
             }
@@ -365,6 +365,7 @@ struct BankCardDetailsView: View {
         BankAccountRowView(
           name: account.name,
           balance: account.balanceText,
+          secondaryBalance: account.dollarText,
           icon: account.icon,
           cards: []
         )

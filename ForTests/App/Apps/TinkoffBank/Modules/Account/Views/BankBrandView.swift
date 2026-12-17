@@ -22,7 +22,7 @@ struct BankBrandView: View {
     VStack(spacing: BankStyle.Spacing.small) {
       BankMarkStackView(marks: [brand.mark], size: Constants.size, border: .clear)
         .overlay(alignment: .topTrailing) {
-          Text(brand.cashback)
+          Text(brand.cashback.bankTranslated)
             .font(BankStyle.Typography.label.weight(.semibold))
             .foregroundStyle(.black)
             .padding(.horizontal, BankStyle.Spacing.compact)
@@ -31,7 +31,7 @@ struct BankBrandView: View {
             .overlay(Capsule().stroke(BankStyle.Colors.surface, lineWidth: Constants.badgeBorder))
             .offset(Constants.badgeOffset)
         }
-      Text(brand.name)
+      Text(brand.name.bankTranslated)
         .font(BankStyle.Typography.label)
         .multilineTextAlignment(.center)
         .lineLimit(2)

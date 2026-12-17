@@ -21,10 +21,10 @@ final class BankViewModel {
   }
 
   /// Заголовок и текст для функций, которых нет в приложении.
-  static let unavailableTitle = String(localized: "Функционал не работает")
-  static let unavailableMessage = String(
+  nonisolated static var unavailableTitle: String { String(localized: "Функционал не работает") }
+  nonisolated static var unavailableMessage: String { String(
     localized: "Скорее всего, вы находитесь за границей, или отключите VPN и перезагрузите приложение, после этого всё заработает."
-  )
+  ) }
 
   // MARK: - Public Properties
 
@@ -35,6 +35,10 @@ final class BankViewModel {
   private(set) var cardSettings: [String: BankCardSettings] = [:]
   var unreadMessageCount = 1
   var theme: BankAppTheme = .system
+  /// Язык интерфейса; выбор сохраняется между запусками.
+  var language = BankAppLanguage.current {
+    didSet { BankAppLanguage.current = language }
+  }
   var isAccountListExpanded = false
   var selectedAccountID: Int
   var cashbackAccountID: Int
@@ -117,7 +121,7 @@ final class BankViewModel {
   /// Подпись кнопки пополнения: для зарплатного счёта указывается его название.
   func depositButtonTitle(forAccountID id: Int) -> String {
     account(withID: id)?.name == Constants.payrollAccountName
-      ? String(localized: "Пополнить\n\(Constants.payrollAccountName)")
+      ? String(localized: "Пополнить\n\(Constants.payrollAccountName.bankTranslated)")
       : String(localized: "Пополнить\nсчёт")
   }
 
@@ -169,7 +173,7 @@ final class BankViewModel {
       calendar.isDate(day.date, inSameDayAs: yesterday) {
       return String(localized: "Вчера")
     }
-    return day.date.formatted(.dateTime.day().month(.wide).locale(Locale(identifier: "ru_RU")))
+    return day.date.formatted(.dateTime.day().month(.wide).locale(BankAppLanguage.current.locale))
   }
 
   /// Подпись фильтра периода: «Сегодня», название текущего месяца или «Весь период».

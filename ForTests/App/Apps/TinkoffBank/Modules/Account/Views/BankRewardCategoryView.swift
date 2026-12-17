@@ -28,7 +28,7 @@ struct BankRewardCategoryView: View {
           RoundedRectangle(cornerRadius: BankStyle.CornerRadius.chip)
             .stroke(isSelected ? BankStyle.Colors.accent : .clear, lineWidth: Constants.selectionWidth)
         }
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.label)
         .multilineTextAlignment(.center)
         .lineLimit(2)

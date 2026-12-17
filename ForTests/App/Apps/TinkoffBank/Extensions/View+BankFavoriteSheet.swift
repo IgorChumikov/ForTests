@@ -28,7 +28,7 @@ private struct BankFavoriteSheetModifier: ViewModifier {
           .font(.largeTitle)
           .foregroundStyle(color)
           .accessibilityHidden(true)
-        Text(title)
+        Text(title.bankTranslated)
           .font(.title2.bold())
           .multilineTextAlignment(.center)
         Button(bank.isFavorite(title) ? "Убрать из избранного" : "В избранное") {

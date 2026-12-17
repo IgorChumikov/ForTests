@@ -20,9 +20,9 @@ struct BankProfileLinkView: View {
     BankPanelView {
       HStack(alignment: .top, spacing: BankStyle.Spacing.medium) {
         VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-          Text(title)
+          Text(title.bankTranslated)
             .font(BankStyle.Typography.heading)
-          Text(subtitle)
+          Text(subtitle.bankTranslated)
             .font(BankStyle.Typography.body)
             .foregroundStyle(.secondary)
         }

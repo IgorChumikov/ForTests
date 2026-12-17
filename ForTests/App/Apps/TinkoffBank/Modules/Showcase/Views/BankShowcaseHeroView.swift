@@ -5,7 +5,7 @@ struct BankShowcaseHeroView: View {
   // MARK: - Constants
 
   private enum Constants {
-    static let title = String(localized: "Когда хочется порадовать близких")
+    static var title: String { String(localized: "Когда хочется порадовать близких") }
     static let illustrationSize = BankStyle.Size.featureCompact
     static let giftSecondary = Color(white: 0.75)
     static let heartOffset = CGSize(width: illustrationSize * 0.25, height: illustrationSize * 0.42)
@@ -33,7 +33,7 @@ struct BankShowcaseHeroView: View {
         .foregroundStyle(.white)
         .multilineTextAlignment(.center)
       if let subtitle = service.subtitle {
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.body)
           .foregroundStyle(BankStyle.Colors.secondaryOnDark)
           .multilineTextAlignment(.center)

@@ -21,7 +21,7 @@ struct BankCashbackBadgeView: View {
         .font(BankStyle.Typography.small)
         .imageScale(.small)
         .accessibilityHidden(true)
-      Text(text)
+      Text(text.bankTranslated)
         .font(BankStyle.Typography.caption.bold())
         .monospacedDigit()
     }

@@ -9,17 +9,17 @@ struct BankDetailsView: View {
     static let offerHeight: CGFloat = 120
     static let offerWidth: CGFloat = 135
     static let incomeTileWidth: CGFloat = 82
-    static let bonusOffers = [
+    static var bonusOffers: [String] { [
       String(localized: "До 30%"),
       String(localized: "Категории месяца"),
       String(localized: "Партнёры"),
-    ]
-    static let incomeSources = [
+    ] }
+    static var incomeSources: [String] { [
       String(localized: "Зарплата"),
       String(localized: "Пенсия"),
       String(localized: "Выплаты"),
       String(localized: "Пособия"),
-    ]
+    ] }
     static let otherBanksLimit = 100_000
     static let ownATMLimit = 500_000
   }
@@ -70,7 +70,7 @@ struct BankDetailsView: View {
       .padding()
     }
     .background(BankStyle.Colors.canvas)
-    .navigationTitle(account.name + " · " + account.balanceText)
+    .navigationTitle(account.name.bankTranslated + " · " + account.balanceText)
     .navigationBarTitleDisplayMode(.inline)
     .toolbarRole(.editor)
     .confirmationDialog("Изменить статус карты?", isPresented: $isConfirmingCardStatus) {
@@ -81,10 +81,16 @@ struct BankDetailsView: View {
 
   private func headerPanel(account: BankAccount, name: Binding<String>) -> some View {
     BankPanelView(fill: .indigo) {
-      TextField("Название", text: name)
+      // Показываем название на языке приложения; правка сохраняет введённый текст как есть.
+      TextField("Название", text: Binding(get: { name.wrappedValue.bankTranslated }, set: { name.wrappedValue = $0 }))
         .font(BankStyle.Typography.cardTitle)
       Text(account.balanceText)
         .font(.largeTitle.bold())
+      if let dollarText = account.dollarText {
+        Text(dollarText)
+          .font(BankStyle.Typography.body.monospacedDigit())
+          .opacity(0.75)
+      }
       BankCarouselView {
         ForEach(account.cards, id: \.self) { digits in
           Button {
@@ -132,7 +138,7 @@ struct BankDetailsView: View {
         }
       }
       Picker("Куда зачислять кэшбэк", selection: $bank.cashbackAccountID) {
-        ForEach(bank.accounts) { Text($0.name).tag($0.id) }
+        ForEach(bank.accounts) { Text($0.name.bankTranslated).tag($0.id) }
       }
       Toggle("Округление покупок", isOn: $bank.accounts[index].isRoundingEnabled)
       Button("Добавить карту для близких") { bank.addCard(toAccountID: accountID) }

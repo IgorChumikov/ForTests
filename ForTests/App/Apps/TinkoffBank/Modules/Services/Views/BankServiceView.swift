@@ -23,11 +23,11 @@ struct BankServiceView: View {
     ScrollView {
       VStack(spacing: BankStyle.Spacing.page) {
         icon
-        Text(service.title)
+        Text(service.title.bankTranslated)
           .font(BankStyle.Typography.pageTitle)
           .multilineTextAlignment(.center)
         if let subtitle = service.subtitle {
-          Text(subtitle)
+          Text(subtitle.bankTranslated)
             .font(BankStyle.Typography.body)
             .foregroundStyle(.secondary)
             .multilineTextAlignment(.center)
@@ -63,7 +63,7 @@ struct BankServiceView: View {
     BankPanelView {
       ForEach(Constants.steps, id: \.self) { step in
         Label {
-          Text(step)
+          Text(step.bankTranslated)
         } icon: {
           Image(systemName: "checkmark.circle.fill")
             .symbolRenderingMode(.palette)

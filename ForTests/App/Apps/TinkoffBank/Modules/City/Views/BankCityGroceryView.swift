@@ -45,10 +45,10 @@ struct BankCityGroceryView: View {
     BankServiceLinkView(service: model.delivery) {
       HStack(spacing: BankStyle.Spacing.small) {
         VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-          Text(model.delivery.title)
+          Text(model.delivery.title.bankTranslated)
             .font(BankStyle.Typography.cardTitle)
           if let subtitle = model.delivery.subtitle {
-            Text(subtitle)
+            Text(subtitle.bankTranslated)
               .font(BankStyle.Typography.label)
               .foregroundStyle(.secondary)
           }

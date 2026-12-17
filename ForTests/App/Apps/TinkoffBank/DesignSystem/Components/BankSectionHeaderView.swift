@@ -18,7 +18,7 @@ struct BankSectionHeaderView<Accessory: View>: View {
             .font(BankStyle.Typography.overline)
             .foregroundStyle(.secondary)
         }
-        Text(title)
+        Text(title.bankTranslated)
           .font(BankStyle.Typography.heading)
           .accessibilityAddTraits(.isHeader)
       }

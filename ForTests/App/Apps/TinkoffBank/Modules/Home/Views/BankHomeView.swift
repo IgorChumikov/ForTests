@@ -75,7 +75,7 @@ struct BankHomeView: View {
               .padding(.vertical, BankStyle.Spacing.page)
           }
           .background(BankStyle.Colors.canvas)
-          .navigationTitle(story.title)
+          .navigationTitle(story.title.bankTranslated)
           .toolbarRole(.editor)
         } label: {
           BankStoryView(story: story)
@@ -166,6 +166,7 @@ struct BankHomeView: View {
       BankAccountRowView(
         name: account.name,
         balance: account.balanceText,
+        secondaryBalance: account.dollarText,
         icon: account.icon,
         cards: account.cards,
         badge: badge(for: account),

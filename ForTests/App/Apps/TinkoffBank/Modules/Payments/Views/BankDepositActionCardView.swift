@@ -17,7 +17,7 @@ struct BankDepositActionCardView: View {
   // MARK: - Body
 
   var body: some View {
-    Text(title)
+    Text(title.bankTranslated)
       .font(BankStyle.Typography.cardTitle)
       .foregroundStyle(.primary)
       .multilineTextAlignment(.leading)

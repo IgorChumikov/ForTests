@@ -18,7 +18,7 @@ struct BankRewardOfferCardView: View {
 
   var body: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.small) {
-      Text(offer.title)
+      Text(offer.title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
         .lineLimit(3)
         .minimumScaleFactor(Constants.titleScaleFactor)

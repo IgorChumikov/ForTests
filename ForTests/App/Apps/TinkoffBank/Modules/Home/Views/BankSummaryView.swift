@@ -41,7 +41,7 @@ struct BankSummaryView: View {
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
         Text(accountID == nil ? "Все операции" : "По счёту")
           .font(BankStyle.Typography.title)
-        Text(monthTitle)
+        Text(monthTitle.bankTranslated)
           .font(BankStyle.Typography.detail)
         Text(expenses.reduce(0, +).rubles)
           .font(BankStyle.Typography.detail)

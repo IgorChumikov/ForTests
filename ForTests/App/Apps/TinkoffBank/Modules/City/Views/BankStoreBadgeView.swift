@@ -23,7 +23,7 @@ struct BankStoreBadgeView: View {
   var body: some View {
     VStack(spacing: BankStyle.Spacing.compact) {
       mark
-      Text(store.delivery)
+      Text(store.delivery.bankTranslated)
         .font(BankStyle.Typography.caption)
         .lineLimit(1)
     }

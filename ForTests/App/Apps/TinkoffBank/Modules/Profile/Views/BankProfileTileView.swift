@@ -48,11 +48,11 @@ struct BankProfileTileView: View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
       iconView
       Spacer(minLength: BankStyle.Spacing.medium)
-      Text(title)
+      Text(title.bankTranslated)
         .font(style == .panel ? BankStyle.Typography.heading : BankStyle.Typography.cardTitle.weight(.medium))
         .lineLimit(2)
       if let subtitle {
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.body)
           .foregroundStyle(style == .panel ? .primary : .secondary)
           .lineLimit(2)

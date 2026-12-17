@@ -14,7 +14,7 @@ struct BankSearchFieldView: View {
       Image(systemName: "magnifyingglass")
         .foregroundStyle(.secondary)
         .accessibilityHidden(true)
-      TextField(prompt, text: $text)
+      TextField(prompt.bankTranslated, text: $text)
         .textFieldStyle(.plain)
         .submitLabel(.search)
       if !text.isEmpty {

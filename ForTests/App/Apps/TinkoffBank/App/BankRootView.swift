@@ -2,12 +2,6 @@ import SwiftUI
 
 /// Корневой экран: таб-бар из пяти вкладок, общие модальные листы и демо-алерты.
 struct BankRootView: View {
-  // MARK: - Constants
-
-  private enum Constants {
-    static let locale = Locale(identifier: "ru_RU")
-  }
-
   // MARK: - Private Properties
 
   @State private var bank = BankViewModel()
@@ -18,19 +12,24 @@ struct BankRootView: View {
     TabView {
       SwiftUI.Tab("Главная", systemImage: "shield.lefthalf.filled") {
         NavigationStack { BankHomeView() }
+          .id(bank.language)
       }
       SwiftUI.Tab("Платежи", systemImage: "circle.hexagongrid.fill") {
         NavigationStack { BankPaymentsView() }
+          .id(bank.language)
       }
       SwiftUI.Tab("Город", systemImage: "diamond.fill") {
         NavigationStack { BankCityView() }
+          .id(bank.language)
       }
       SwiftUI.Tab("Чат", systemImage: "bubble.left.fill") {
         NavigationStack { BankChatView() }
+          .id(bank.language)
       }
       .badge(bank.unreadMessageCount)
       SwiftUI.Tab("Витрина", systemImage: "square.grid.2x2.fill") {
         NavigationStack { BankShowcaseView() }
+          .id(bank.language)
       }
     }
     .sheet(item: $bank.presentedSheet) { sheet in
@@ -41,7 +40,7 @@ struct BankRootView: View {
     .environment(bank)
     .tint(BankStyle.Colors.accent)
     .preferredColorScheme(bank.theme.colorScheme)
-    .environment(\.locale, Constants.locale)
+    .environment(\.locale, bank.language.locale)
   }
 
   // MARK: - Private Methods

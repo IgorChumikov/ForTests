@@ -59,7 +59,7 @@ final class ChatViewModel {
       calendar.isDate(date, inSameDayAs: yesterday) {
       return String(localized: "Вчера")
     }
-    return date.formatted(.dateTime.day().month(.wide).locale(Locale(identifier: "ru_RU")))
+    return date.formatted(.dateTime.day().month(.wide).locale(BankAppLanguage.current.locale))
   }
 
   /// Отправляет черновик и очищает поле ввода.
@@ -125,7 +125,7 @@ extension ChatViewModel {
     return [
       BankChatMessage(
         author: .support,
-        text: """
+        text: String(localized: """
           **Полис можно оформить заранее**
 
           Стоимость страховки может вырасти уже весной. Купите полис сейчас \
@@ -136,15 +136,15 @@ extension ChatViewModel {
           • подберём варианты от нескольких страховых;
           • рассчитаем цену за пару минут с учётом вашей истории;
           • покажем итоговую сумму без скрытых комиссий.
-          """,
+          """),
         date: date(daysAgo: 4, hour: 16, minute: 34),
-        action: "Оформить полис"
+        action: String(localized: "Оформить полис")
       ),
       BankChatMessage(
         author: .support,
-        text: "Расскажите, что вы думаете о накопительном счёте. Это поможет нам стать лучше.",
+        text: String(localized: "Расскажите, что вы думаете о накопительном счёте. Это поможет нам стать лучше."),
         date: date(daysAgo: 1, hour: 16, minute: 13),
-        action: "Рассказать"
+        action: String(localized: "Рассказать")
       ),
     ]
   }

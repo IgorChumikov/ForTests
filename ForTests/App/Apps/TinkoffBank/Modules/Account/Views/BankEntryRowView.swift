@@ -17,7 +17,7 @@ struct BankEntryRowView: View {
       icon
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
         HStack(alignment: .firstTextBaseline, spacing: BankStyle.Spacing.small) {
-          Text(entry.title)
+          Text(entry.title.bankTranslated)
             .font(.body)
             .lineLimit(1)
           Spacer(minLength: .zero)
@@ -27,7 +27,7 @@ struct BankEntryRowView: View {
             .fixedSize()
         }
         HStack(spacing: BankStyle.Spacing.small) {
-          Text(entry.category)
+          Text(entry.category.bankTranslated)
             .lineLimit(1)
           Spacer(minLength: .zero)
           details
@@ -62,11 +62,11 @@ struct BankEntryRowView: View {
           .padding(.horizontal, BankStyle.Spacing.compact)
           .background(Color(.systemGray3), in: .capsule)
       }
-      Text(accountName)
+      Text(accountName.bankTranslated)
       if let targetAccountName {
         Image(systemName: "arrow.right.circle.fill")
           .accessibilityLabel("на счёт")
-        Text(targetAccountName)
+        Text(targetAccountName.bankTranslated)
       }
     }
     .lineLimit(1)

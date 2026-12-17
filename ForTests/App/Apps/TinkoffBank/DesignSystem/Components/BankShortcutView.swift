@@ -33,7 +33,7 @@ struct BankShortcutView: View {
         .foregroundStyle(tint)
         .accessibilityHidden(true)
       Spacer(minLength: BankStyle.Spacing.tiny)
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.caption.weight(.medium))
         .foregroundStyle(.primary)
         .multilineTextAlignment(.leading)

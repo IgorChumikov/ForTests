@@ -77,7 +77,7 @@ struct BankExploreView: View {
       Text("Избранное")
         .font(BankStyle.Typography.cardTitle)
       ForEach(bank.favorites.sorted(), id: \.self) { title in
-        Button(title) { bank.toggleFavorite(title) }
+        Button(title.bankTranslated) { bank.toggleFavorite(title) }
       }
     }
   }
@@ -85,7 +85,7 @@ struct BankExploreView: View {
   // MARK: - Private Methods
 
   private func sectionHeader(_ title: String) -> some View {
-    Text(title)
+    Text(title.bankTranslated)
       .font(.title2.bold())
       .accessibilityAddTraits(.isHeader)
   }
@@ -110,7 +110,7 @@ struct BankExploreView: View {
             RoundedRectangle(cornerRadius: BankStyle.CornerRadius.large)
               .stroke(isSelected ? BankStyle.Colors.accent : .clear, lineWidth: 2)
           }
-        Text(category.title)
+        Text(category.title.bankTranslated)
           .font(BankStyle.Typography.body)
           .foregroundStyle(.primary)
       }

@@ -25,7 +25,7 @@ struct BankBannerView: View {
     Button(action: action) {
       ZStack(alignment: .bottomLeading) {
         background
-        Text(title)
+        Text(title.bankTranslated)
           .font(BankStyle.Typography.cardTitle)
           .multilineTextAlignment(.leading)
           .foregroundStyle(.white)

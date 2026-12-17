@@ -5,7 +5,10 @@ struct BankDemoSupportService: BankSupportServiceProtocol {
   // MARK: - Constants
 
   private enum Constants {
-    static let reply = "Спасибо за обращение. В течение 10 минут будет дан ответ по вашему вопросу. Сейчас все менеджеры заняты. Ожидайте."
+    /// Вычисляется при каждом ответе, чтобы звучать на языке приложения.
+    static var reply: String {
+      String(localized: "Спасибо за обращение. В течение 10 минут будет дан ответ по вашему вопросу. Сейчас все менеджеры заняты. Ожидайте.")
+    }
   }
 
   // MARK: - Private Properties

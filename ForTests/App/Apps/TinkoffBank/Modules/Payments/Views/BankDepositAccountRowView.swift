@@ -20,7 +20,12 @@ struct BankDepositAccountRowView: View {
         Text(account.balanceText)
           .font(BankStyle.Typography.heading)
           .foregroundStyle(.primary)
-        Text(account.name)
+        if let dollarText = account.dollarText {
+          Text(dollarText.bankTranslated)
+            .font(BankStyle.Typography.body.monospacedDigit())
+            .foregroundStyle(.secondary)
+        }
+        Text(account.name.bankTranslated)
           .font(.body)
           .foregroundStyle(.primary)
       }

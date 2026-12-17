@@ -54,14 +54,14 @@ struct BankExploreItemView: View {
   private var route: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
       Spacer(minLength: .zero)
-      Text(item.title)
+      Text(item.title.bankTranslated)
         .font(BankStyle.Typography.heading)
       if let price = item.price {
         Text("от \(price.rubles)")
           .font(.title.bold())
       }
       if let details = item.details {
-        Text(details)
+        Text(details.bankTranslated)
           .font(.body)
           .foregroundStyle(BankStyle.Colors.secondaryOnDark)
       }
@@ -80,7 +80,7 @@ struct BankExploreItemView: View {
         .clipShape(.rect(cornerRadius: BankStyle.CornerRadius.sheet))
       Text(item.price?.rubles ?? "")
         .font(BankStyle.Typography.cardTitle)
-      Text(item.title)
+      Text(item.title.bankTranslated)
         .font(BankStyle.Typography.body)
         .foregroundStyle(.secondary)
         .lineLimit(1)

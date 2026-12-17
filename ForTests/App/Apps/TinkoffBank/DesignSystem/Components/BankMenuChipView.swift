@@ -20,7 +20,7 @@ struct BankMenuChipView<Content: View>: View {
   var body: some View {
     Menu(content: content) {
       HStack(spacing: BankStyle.Spacing.small) {
-        Text(title)
+        Text(title.bankTranslated)
           .font(BankStyle.Typography.body.weight(.medium))
           .lineLimit(1)
         Image(systemName: Constants.arrow)

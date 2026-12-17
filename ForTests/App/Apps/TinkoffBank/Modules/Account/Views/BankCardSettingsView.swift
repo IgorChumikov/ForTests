@@ -66,7 +66,7 @@ struct BankCardSettingsView: View {
           Text(title)
             .font(.body)
           if let subtitle {
-            Text(subtitle)
+            Text(subtitle.bankTranslated)
               .font(BankStyle.Typography.label)
               .foregroundStyle(.secondary)
           }

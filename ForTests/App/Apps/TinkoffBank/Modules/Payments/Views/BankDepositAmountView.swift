@@ -33,7 +33,7 @@ struct BankDepositAmountView: View {
             .font(.largeTitle.bold())
             .keyboardType(.numberPad)
             .focused($isAmountFocused)
-          Text("На счёт «\(bank.selectedAccount.name)»")
+          Text("На счёт «\(bank.selectedAccount.name.bankTranslated)»")
             .font(BankStyle.Typography.body)
             .foregroundStyle(.secondary)
         }

@@ -58,13 +58,13 @@ final class CityViewModel {
 // MARK: - Samples
 
 extension CityViewModel {
-  static let sampleFeaturedCategory = BankCategory(
+  nonisolated static var sampleFeaturedCategory: BankCategory { BankCategory(
     service: BankService(title: String(localized: "Супермаркеты"), icon: "basket.fill", tint: .orange),
     cashback: 34,
     fill: BankStyle.Colors.positive.opacity(0.1)
-  )
+  ) }
 
-  static let sampleCategories = [
+  nonisolated static var sampleCategories: [BankCategory] { [
     BankCategory(
       service: BankService(title: String(localized: "Топливо"), icon: "fuelpump.fill"),
       cashback: 17,
@@ -75,16 +75,16 @@ extension CityViewModel {
       cashback: 42,
       fill: BankStyle.Colors.decorPurple.opacity(0.16)
     ),
-  ]
+  ] }
 
-  static let sampleQuickLinks = [
+  nonisolated static var sampleQuickLinks: [BankService] { [
     BankService(title: String(localized: "Путешествия"), icon: "airplane", tint: BankStyle.Colors.decorOrange),
     BankService(title: String(localized: "Афиша"), icon: "theatermasks.fill", tint: .pink),
     BankService(title: String(localized: "Отели"), icon: "bed.double.fill", tint: BankStyle.Colors.decorOrange),
     BankService(title: String(localized: "Призоград"), icon: "gift.fill", tint: BankStyle.Colors.decorPurple),
     BankService(title: String(localized: "Купить авто"), icon: "car.fill", tint: .gray),
     BankService(title: String(localized: "Рестораны"), icon: "fork.knife", tint: .red),
-  ]
+  ] }
 
   static let sampleShoppingProducts = [
     BankProduct(

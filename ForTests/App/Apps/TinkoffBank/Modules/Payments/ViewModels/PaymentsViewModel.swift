@@ -64,7 +64,7 @@ final class PaymentsViewModel {
 extension PaymentsViewModel {
   static let sampleSuggestedIDs: Set<String> = ["Копилка → Получка", "Получка → Дебетовая"]
 
-  static let sampleFavorites = [
+  nonisolated static var sampleFavorites: [BankService] { [
     BankService(title: "Копилка → Получка", icon: "arrow.left.arrow.right", sheet: .deposit),
     BankService(title: "Получка → Дебетовая", icon: "arrow.left.arrow.right", sheet: .deposit),
     BankService(
@@ -79,18 +79,18 @@ extension PaymentsViewModel {
       subtitle: String(localized: "Перевод по телефону"),
       tint: BankStyle.Colors.positive
     ),
-  ]
+  ] }
 
-  static let sampleQuickLinks = [
+  nonisolated static var sampleQuickLinks: [BankService] { [
     BankService(title: String(localized: "На оплату"), icon: "doc.text.fill", subtitle: String(localized: "Счета, штрафы и налоги")),
     BankService(
       title: String(localized: "Регулярные"),
       icon: "arrow.triangle.2.circlepath",
       subtitle: String(localized: "Автоплатежи и подписки")
     ),
-  ]
+  ] }
 
-  static let sampleSections = [
+  nonisolated static var sampleSections: [BankServiceSection] { [
     BankServiceSection(
       title: String(localized: "Переводы"),
       services: [
@@ -121,5 +121,5 @@ extension PaymentsViewModel {
       ],
       showsAllButton: false
     ),
-  ]
+  ] }
 }

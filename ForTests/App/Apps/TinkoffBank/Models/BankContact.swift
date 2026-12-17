@@ -22,11 +22,12 @@ struct BankContact: Identifiable, Hashable {
   /// Клиент банка: на аватаре показывается жёлтая метка.
   var isClient = true
 
-  var initial: String { String(name.prefix(1)) }
+  /// Первая буква имени на языке приложения: «М» или «M».
+  var initial: String { String(name.bankTranslated.prefix(1)) }
 
-  /// Первые буквы первых двух слов имени: «Мария Петрова» → «МП».
+  /// Первые буквы первых двух слов имени: «Мария Петрова» → «МП», на английском «MP».
   var initials: String {
-    name.split(separator: " ").prefix(2).compactMap(\.first).map(String.init).joined().uppercased()
+    name.bankTranslated.split(separator: " ").prefix(2).compactMap(\.first).map(String.init).joined().uppercased()
   }
 
   /// Номер для списка: «+7 900 000-00-01».

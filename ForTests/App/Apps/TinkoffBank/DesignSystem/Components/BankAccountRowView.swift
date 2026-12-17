@@ -28,6 +28,8 @@ struct BankAccountRowView: View {
 
   let name: String
   let balance: String
+  /// Сумма в другой валюте мелким серым текстом под балансом, например «≈ $1,392.43».
+  var secondaryBalance: String?
   let icon: String
   let cards: [String]
   var badge: Badge?
@@ -55,7 +57,12 @@ struct BankAccountRowView: View {
             badgeLabel(badge)
           }
         }
-        Text(name)
+        if let secondaryBalance {
+          Text(secondaryBalance.bankTranslated)
+            .font(BankStyle.Typography.body.monospacedDigit())
+            .foregroundStyle(.secondary)
+        }
+        Text(name.bankTranslated)
           .font(.body)
         if !cards.isEmpty {
           cardsCarousel
@@ -115,7 +122,7 @@ struct BankAccountRowView: View {
     case .points(let text):
       darkBadge(text, symbol: "seal.fill")
     case .income(let text):
-      Text(text)
+      Text(text.bankTranslated)
         .font(BankStyle.Typography.label.bold().monospacedDigit())
         .foregroundStyle(BankStyle.Colors.positive)
         .padding(.horizontal, BankStyle.Spacing.small)

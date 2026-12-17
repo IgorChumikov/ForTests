@@ -46,13 +46,13 @@ struct BankSettingsView: View {
           section("Приложение") {
             themeRow
             row("Платежи и переводы", icon: "wallet.bifold.fill")
-            row("Язык", subtitle: String(localized: "Русский"), icon: "globe.europe.africa.fill")
+            languageRow
           }
           section("Дополнительно") {
             row("Связь с банком", icon: "bubble.left.and.bubble.right.fill")
             row("О приложении", icon: "info")
           }
-          Text(versionText)
+          Text(versionText.bankTranslated)
             .font(BankStyle.Typography.body)
             .foregroundStyle(.secondary)
             .padding(.vertical, BankStyle.Spacing.small)
@@ -72,6 +72,19 @@ struct BankSettingsView: View {
   }
 
   // MARK: - UI Components
+
+  /// Смена языка пересобирает вкладки, поэтому приложение возвращается на их первые экраны.
+  private var languageRow: some View {
+    @Bindable var bank = bank
+    return Menu {
+      Picker("Язык", selection: $bank.language) {
+        ForEach(BankAppLanguage.allCases) { Text(verbatim: $0.title).tag($0) }
+      }
+    } label: {
+      rowLabel("Язык", subtitle: bank.language.title, icon: "globe.europe.africa.fill")
+    }
+    .buttonStyle(.plain)
+  }
 
   private var themeRow: some View {
     @Bindable var bank = bank
@@ -134,7 +147,7 @@ struct BankSettingsView: View {
         Text(title)
           .font(.body)
         if let subtitle {
-          Text(subtitle)
+          Text(subtitle.bankTranslated)
             .font(BankStyle.Typography.label)
             .foregroundStyle(.secondary)
             .lineLimit(1)

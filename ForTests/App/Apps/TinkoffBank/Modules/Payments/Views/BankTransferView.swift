@@ -136,7 +136,7 @@ struct BankTransferView: View {
           TextField("Сумма", value: $model.amount, format: .number)
             .font(.largeTitle.bold())
             .keyboardType(.numberPad)
-          Text("\(bank.selectedAccount.name) · \(bank.selectedAccount.balanceText)")
+          Text("\(bank.selectedAccount.name.bankTranslated) · \(bank.selectedAccount.balanceText)")
             .font(BankStyle.Typography.body)
             .foregroundStyle(.secondary)
         }

@@ -26,7 +26,7 @@ struct BankProductTileView: View {
     Button {
       isDetailPresented = true
     } label: {
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
         .foregroundStyle(.primary)
         .multilineTextAlignment(.leading)

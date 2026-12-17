@@ -58,6 +58,7 @@
 		446ABF920F2B28F694FFC31C /* BankHistoryPeriod.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00D84BA392F0D8B077A0FF1 /* BankHistoryPeriod.swift */; };
 		5DEB7111D06A8EBC0722FBE3 /* BankHistoryPeriod.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00D84BA392F0D8B077A0FF1 /* BankHistoryPeriod.swift */; };
 		2656CC61D7B06715BE0D7D3A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 528516228D26BA62C1617371 /* Localizable.xcstrings */; };
+		C6B89C2423BC748FA125FBB4 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 528516228D26BA62C1617371 /* Localizable.xcstrings */; };
 		F28174B0AC3C72DFC0D9D138 /* TestClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66299B9D67F7DCC5564B9962 /* TestClock.swift */; };
 		F36EE1ADF866807CF4032D7A /* BankAccount+Stub.swift in Sources */ = {isa = PBXBuildFile; fileRef = E67266C48F5FA11831FCD608 /* BankAccount+Stub.swift */; };
 		D4F80C305462C30BB10758C6 /* StubSupportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F3BBF2CC46CDFD4DB872E2 /* StubSupportService.swift */; };
@@ -127,7 +128,9 @@
 		8A16E095B62B006ADCC100BA /* Date+MonthName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D264376A69225397F0BD748 /* Date+MonthName.swift */; };
 		0EF371EA15442304B4065B85 /* Date+MonthName.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D264376A69225397F0BD748 /* Date+MonthName.swift */; };
 		93338FC84B9164582B72DA1D /* Int+Rubles.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7C2384B16C3F5519C16CD5D /* Int+Rubles.swift */; };
+		E3E46EC81AA2CF6B51400F49 /* String+BankLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D7B2C87D355DC17218A3805 /* String+BankLanguage.swift */; };
 		B99ACCD20378D53F5BBB5B1A /* Int+Rubles.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7C2384B16C3F5519C16CD5D /* Int+Rubles.swift */; };
+		5BFB11577C951C2F9B6B93B5 /* String+BankLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D7B2C87D355DC17218A3805 /* String+BankLanguage.swift */; };
 		BB959E50EA7F5ACFF1413CA6 /* View+BankAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA260A0A2B4E5DE29DE7BDC7 /* View+BankAlert.swift */; };
 		BA9D824FF5187703E896D206 /* View+BankAlert.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA260A0A2B4E5DE29DE7BDC7 /* View+BankAlert.swift */; };
 		AC25B663F1F5D93F0F34806F /* BankAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 439F314D77A08A8535EA13F5 /* BankAccount.swift */; };
@@ -994,7 +997,9 @@
 		4B745124A73EBF6E959CEFD7 /* BankHelpTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */; };
 		B20CE156A525B158199F54E0 /* BankHelpTopic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */; };
 		A5BD960EE96BD43B4B505501 /* BankAppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D09A29C8A2D9AD3AB4BC5FE /* BankAppTheme.swift */; };
+		F06729002D1D030FD6084E62 /* BankAppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DB040D19FE307F5B6B3A99 /* BankAppLanguage.swift */; };
 		44925A1481DCEEA9D32AE50A /* BankAppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D09A29C8A2D9AD3AB4BC5FE /* BankAppTheme.swift */; };
+		F60AB36522F1AD48C6780AF8 /* BankAppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8DB040D19FE307F5B6B3A99 /* BankAppLanguage.swift */; };
 		D180EB94D34DD93691324239 /* BankUserProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCF3319C8E105C8F2B3011F8 /* BankUserProfileView.swift */; };
 		E7A7568B60007EC51CAB5F10 /* BankUserProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FCF3319C8E105C8F2B3011F8 /* BankUserProfileView.swift */; };
 		D75BAA76DC9457DEE1926317 /* BankSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 873A310FF7BC82F74A290FC9 /* BankSettingsView.swift */; };
@@ -1132,6 +1137,7 @@
 		4188BDEDFC265ECB55B3AD06 /* BankStyle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankStyle.swift; sourceTree = "<group>"; };
 		5D264376A69225397F0BD748 /* Date+MonthName.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Date+MonthName.swift"; sourceTree = "<group>"; };
 		D7C2384B16C3F5519C16CD5D /* Int+Rubles.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "Int+Rubles.swift"; sourceTree = "<group>"; };
+		6D7B2C87D355DC17218A3805 /* String+BankLanguage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "String+BankLanguage.swift"; sourceTree = "<group>"; };
 		EA260A0A2B4E5DE29DE7BDC7 /* View+BankAlert.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "View+BankAlert.swift"; sourceTree = "<group>"; };
 		439F314D77A08A8535EA13F5 /* BankAccount.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAccount.swift; sourceTree = "<group>"; };
 		E4A03D8ABF2CE750F1E3DF8F /* BankCategory.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankCategory.swift; sourceTree = "<group>"; };
@@ -1945,6 +1951,7 @@
 		5942C00F37336D016A544C12 /* BankDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankDocument.swift; sourceTree = "<group>"; };
 		54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankHelpTopic.swift; sourceTree = "<group>"; };
 		7D09A29C8A2D9AD3AB4BC5FE /* BankAppTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAppTheme.swift; sourceTree = "<group>"; };
+		E8DB040D19FE307F5B6B3A99 /* BankAppLanguage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankAppLanguage.swift; sourceTree = "<group>"; };
 		FCF3319C8E105C8F2B3011F8 /* BankUserProfileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankUserProfileView.swift; sourceTree = "<group>"; };
 		873A310FF7BC82F74A290FC9 /* BankSettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankSettingsView.swift; sourceTree = "<group>"; };
 		C659A37D96F2F0B82D07B0CC /* BankProfileTileView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BankProfileTileView.swift; sourceTree = "<group>"; };
@@ -2115,6 +2122,7 @@
 				9AAF1EE17BC0C95F1F2009F7 /* View+BankFavoriteSheet.swift */,
 				5D264376A69225397F0BD748 /* Date+MonthName.swift */,
 				D7C2384B16C3F5519C16CD5D /* Int+Rubles.swift */,
+				6D7B2C87D355DC17218A3805 /* String+BankLanguage.swift */,
 				EA260A0A2B4E5DE29DE7BDC7 /* View+BankAlert.swift */,
 			);
 			path = Extensions;
@@ -2133,6 +2141,7 @@
 				439F314D77A08A8535EA13F5 /* BankAccount.swift */,
 				0FDAD1B555221B42E6103985 /* BankDemoDate.swift */,
 				7D09A29C8A2D9AD3AB4BC5FE /* BankAppTheme.swift */,
+				E8DB040D19FE307F5B6B3A99 /* BankAppLanguage.swift */,
 				54E4AE89F23444ED42F03F55 /* BankHelpTopic.swift */,
 				5942C00F37336D016A544C12 /* BankDocument.swift */,
 				BC00494FACE8DED5861BEEDB /* BankCardSettings.swift */,
@@ -7128,6 +7137,7 @@
 			files = (
 				AC72FA6B2B513E2E009E60AB /* Preview Assets.xcassets in Resources */,
 				AC72FA682B513E2E009E60AB /* Assets.xcassets in Resources */,
+				C6B89C2423BC748FA125FBB4 /* Localizable.xcstrings in Resources */,
 				B1BE29A5953953ED898E1DA5 /* Images.xcassets in Resources */,
 				25A05DEEA4464DEF9E31DD64 /* TodoCourseLaunchScreen.storyboard in Resources */,
 				F054039EE0D7C3610475488E /* CryptoCourseLaunchScreen.storyboard in Resources */,
@@ -7229,10 +7239,12 @@
 				0A835189F895D4659C5867F3 /* BankStyle.swift in Sources */,
 				0EF371EA15442304B4065B85 /* Date+MonthName.swift in Sources */,
 				B99ACCD20378D53F5BBB5B1A /* Int+Rubles.swift in Sources */,
+				5BFB11577C951C2F9B6B93B5 /* String+BankLanguage.swift in Sources */,
 				BA9D824FF5187703E896D206 /* View+BankAlert.swift in Sources */,
 				B69B2C0DE9C032B708EBF6B3 /* BankAccount.swift in Sources */,
 				62DA71EB587563AF1B4A32F0 /* BankDemoDate.swift in Sources */,
 				44925A1481DCEEA9D32AE50A /* BankAppTheme.swift in Sources */,
+				F60AB36522F1AD48C6780AF8 /* BankAppLanguage.swift in Sources */,
 				B20CE156A525B158199F54E0 /* BankHelpTopic.swift in Sources */,
 				96094A74F6A250FC841E1EB4 /* BankDocument.swift in Sources */,
 				D950866F23072FC9C2D1DB38 /* BankCardSettings.swift in Sources */,
@@ -8087,10 +8099,12 @@
 				6D9865F8E08B74F449910ED8 /* BankStyle.swift in Sources */,
 				8A16E095B62B006ADCC100BA /* Date+MonthName.swift in Sources */,
 				93338FC84B9164582B72DA1D /* Int+Rubles.swift in Sources */,
+				E3E46EC81AA2CF6B51400F49 /* String+BankLanguage.swift in Sources */,
 				BB959E50EA7F5ACFF1413CA6 /* View+BankAlert.swift in Sources */,
 				AC25B663F1F5D93F0F34806F /* BankAccount.swift in Sources */,
 				002AC50F4A483932A5BEA1D2 /* BankDemoDate.swift in Sources */,
 				A5BD960EE96BD43B4B505501 /* BankAppTheme.swift in Sources */,
+				F06729002D1D030FD6084E62 /* BankAppLanguage.swift in Sources */,
 				4B745124A73EBF6E959CEFD7 /* BankHelpTopic.swift in Sources */,
 				0025009AEA2C8A5C575790B3 /* BankDocument.swift in Sources */,
 				19156D45F5F6F6561FD7B9F6 /* BankCardSettings.swift in Sources */,

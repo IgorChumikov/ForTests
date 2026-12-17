@@ -67,7 +67,7 @@ struct BankChatBubbleView: View {
 
   private var header: some View {
     HStack(spacing: BankStyle.Spacing.compact) {
-      Text(authorTitle)
+      Text(authorTitle.bankTranslated)
         .foregroundStyle(BankStyle.Colors.accent)
       Group {
         if let dateTitle {

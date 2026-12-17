@@ -55,4 +55,17 @@ struct BankContactTests {
     #expect(withKopecks.balanceText.hasSuffix("₽"))
     #expect(whole.balanceText == 650_000.rubles)
   }
+
+  @Test func dollarTextAppearsOnlyInEnglish() {
+    // Given
+    let sut = BankAccount(id: 0, name: "Получка", balance: 125_318, kopecks: 47)
+
+    // When
+    let english = sut.dollarText(in: .english)
+    let russian = sut.dollarText(in: .russian)
+
+    // Then
+    #expect(english == "≈ $1,392.43")
+    #expect(russian == nil)
+  }
 }

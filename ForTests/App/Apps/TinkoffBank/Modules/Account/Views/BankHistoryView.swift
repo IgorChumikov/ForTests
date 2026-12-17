@@ -118,7 +118,7 @@ struct BankHistoryView: View {
       BankMenuChipView(title: accountFilterTitle) {
         Picker("Счета и карты", selection: $filter.accountID) {
           Text("Все счета и карты").tag(Int?.none)
-          ForEach(bank.accounts) { Text($0.name).tag(Optional($0.id)) }
+          ForEach(bank.accounts) { Text($0.name.bankTranslated).tag(Optional($0.id)) }
         }
       }
     }
@@ -195,7 +195,7 @@ struct BankHistoryView: View {
         Text(bank.title(for: day))
           .font(.title2.bold())
         Spacer(minLength: .zero)
-        Text(day.total.signedRubles)
+        Text(day.total.signedRubles.bankTranslated)
           .font(.title3)
           .foregroundStyle(.tertiary)
       }
@@ -218,10 +218,10 @@ struct BankHistoryView: View {
 
   private func entryDetail(_ entry: BankEntry) -> some View {
     BankPanelView {
-      Text(entry.title)
+      Text(entry.title.bankTranslated)
         .font(.title.bold())
       Text(entry.formattedAmount)
-      Text(entry.category)
+      Text(entry.category.bankTranslated)
       Text(bank.account(withID: entry.accountID)?.name ?? "")
       Text(entry.date, style: .date)
     }

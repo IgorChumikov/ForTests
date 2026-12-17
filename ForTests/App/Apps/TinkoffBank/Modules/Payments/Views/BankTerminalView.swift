@@ -52,7 +52,7 @@ struct BankTerminalView: View {
         .foregroundStyle(isFlashlightOn ? .yellow : .mint)
         .symbolEffect(.bounce, value: isReadCompleted)
         .accessibilityHidden(true)
-      Text(statusTitle)
+      Text(statusTitle.bankTranslated)
         .font(.title2.bold())
         .multilineTextAlignment(.center)
       Button(isReadCompleted ? "Повторить" : "Симулировать считывание") {
@@ -87,7 +87,7 @@ struct BankTerminalView: View {
     case .pay:
       @Bindable var bank = bank
       Picker("Счёт", selection: $bank.selectedAccountID) {
-        ForEach(bank.accounts) { Text($0.name).tag($0.id) }
+        ForEach(bank.accounts) { Text($0.name.bankTranslated).tag($0.id) }
       }
       Button(isBalanceHidden ? String(localized: "Показать баланс") : bank.selectedAccount.balanceText) {
         isBalanceHidden.toggle()

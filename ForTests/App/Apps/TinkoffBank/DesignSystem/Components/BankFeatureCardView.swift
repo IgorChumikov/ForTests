@@ -55,11 +55,11 @@ struct BankFeatureCardView: View {
 
   private var texts: some View {
     VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
         .foregroundStyle(foreground)
       if let subtitle {
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.label)
           .foregroundStyle(foreground.opacity(Constants.subtitleOpacity))
           .fixedSize(horizontal: false, vertical: true)

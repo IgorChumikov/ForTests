@@ -62,7 +62,7 @@ struct BankCityView: View {
   private var promoCodesLink: some View {
     BankServiceLinkView(service: model.promoCodes) {
       HStack(spacing: BankStyle.Spacing.tiny) {
-        Text(model.promoCodes.title)
+        Text(model.promoCodes.title.bankTranslated)
         Image(systemName: "chevron.right")
           .accessibilityHidden(true)
       }
@@ -81,7 +81,7 @@ struct BankCityView: View {
     HStack(spacing: BankStyle.Spacing.small) {
       BankSearchFieldView(text: $model.query)
       BankServiceLinkView(service: model.orders) {
-        Label(model.orders.title, systemImage: model.orders.icon)
+        Label(model.orders.title.bankTranslated, systemImage: model.orders.icon)
           .font(BankStyle.Typography.body.weight(.semibold))
           .foregroundStyle(.white)
           .padding(.horizontal, BankStyle.Spacing.medium)
@@ -145,7 +145,7 @@ struct BankCityView: View {
       } else {
         ForEach(model.searchResults) { service in
           BankServiceLinkView(service: service) {
-            Label(service.title, systemImage: service.icon)
+            Label(service.title.bankTranslated, systemImage: service.icon)
               .font(BankStyle.Typography.body)
               .frame(maxWidth: .infinity, alignment: .leading)
               .contentShape(.rect)

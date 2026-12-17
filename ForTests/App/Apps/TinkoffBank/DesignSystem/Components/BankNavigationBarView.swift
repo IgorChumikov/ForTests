@@ -11,7 +11,7 @@ struct BankNavigationBarView<Trailing: View>: View {
 
   var body: some View {
     ZStack {
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
         .accessibilityAddTraits(.isHeader)
       HStack(spacing: .zero) {

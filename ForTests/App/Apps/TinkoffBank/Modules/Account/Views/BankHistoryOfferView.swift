@@ -23,9 +23,9 @@ struct BankHistoryOfferView: View {
         .frame(width: BankStyle.Size.thumbnail)
         .accessibilityHidden(true)
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-        Text(title)
+        Text(title.bankTranslated)
           .font(BankStyle.Typography.cardTitle)
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.body)
           .lineLimit(1)
       }

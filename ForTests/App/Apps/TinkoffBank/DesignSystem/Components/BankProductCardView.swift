@@ -32,11 +32,11 @@ struct BankProductCardView: View {
       image
         .padding(.bottom, BankStyle.Spacing.tiny)
       price
-      Text(product.name)
+      Text(product.name.bankTranslated)
         .font(BankStyle.Typography.label)
         .lineLimit(Constants.nameLineLimit)
         .multilineTextAlignment(.leading)
-      Text(product.seller)
+      Text(product.seller.bankTranslated)
         .font(BankStyle.Typography.caption)
         .foregroundStyle(.secondary)
         .lineLimit(1)

@@ -38,6 +38,26 @@ extension BankAccount {
     )
   }
 
+  /// Остаток в долларах для английского интерфейса: «≈ $1,392.43». На русском — `nil`.
+  ///
+  /// Курс фиксированный и вымышленный: приложение не обращается к реальным банковским API.
+  var dollarText: String? { dollarText(in: .current) }
+
+  /// Сумма в долларах для выбранного языка: `nil`, если язык доллары не показывает.
+  func dollarText(in language: BankAppLanguage) -> String? {
+    guard language.showsDollarAmounts else { return nil }
+    let rubles = Decimal(balance) + Decimal(kopecks) / 100
+    let dollars = (rubles / Self.rublesPerDollar).formatted(
+      .currency(code: "USD")
+        .precision(.fractionLength(2))
+        .locale(Locale(identifier: "en_US"))
+    )
+    return "≈ " + dollars
+  }
+
+  /// Курс для пересчёта остатков в доллары.
+  static let rublesPerDollar: Decimal = 90
+
   /// Доход для бейджа: «+253 ₽» или «+7 ₽ · 10,27 %».
   var incomeText: String? {
     guard income > 0 else { return nil }

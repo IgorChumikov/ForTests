@@ -21,7 +21,7 @@ struct BankChipView: View {
         .font(BankStyle.Typography.cardTitle)
         .foregroundStyle(BankStyle.Colors.accent)
         .accessibilityHidden(true)
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.body.weight(.medium))
         .foregroundStyle(.primary)
         .lineLimit(1)

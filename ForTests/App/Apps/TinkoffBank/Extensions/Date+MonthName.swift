@@ -14,12 +14,13 @@ extension Date {
   func standaloneMonthName(calendar: Calendar = Calendar(identifier: .gregorian)) -> String {
     let formatter = DateFormatter()
     formatter.calendar = calendar
-    formatter.locale = Locale(identifier: "ru_RU")
+    formatter.locale = BankAppLanguage.current.locale
     formatter.setLocalizedDateFormatFromTemplate("LLLL")
     return formatter.string(from: self).capitalized(with: formatter.locale)
   }
 
-  private static let prepositionalMonths = [
+  /// Вычисляется заново, чтобы месяцы переводились на язык, выбранный в приложении.
+  private static var prepositionalMonths: [String] { [
     String(localized: "январе", comment: "Месяц в предложном падеже: «в январе»"),
     String(localized: "феврале", comment: "Месяц в предложном падеже: «в феврале»"),
     String(localized: "марте", comment: "Месяц в предложном падеже: «в марте»"),
@@ -32,5 +33,5 @@ extension Date {
     String(localized: "октябре", comment: "Месяц в предложном падеже: «в октябре»"),
     String(localized: "ноябре", comment: "Месяц в предложном падеже: «в ноябре»"),
     String(localized: "декабре", comment: "Месяц в предложном падеже: «в декабре»"),
-  ]
+  ] }
 }

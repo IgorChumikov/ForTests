@@ -66,21 +66,21 @@ final class ExploreViewModel {
 
   // MARK: - Private Properties
 
-  private static let travelBanner = Banner(
+  private nonisolated static var travelBanner: Banner { Banner(
     title: String(localized: "Большая распродажа"),
     subtitle: String(localized: "Билеты на поезд от 595 ₽"),
     action: String(localized: "Посмотреть"),
     symbols: ["cup.and.saucer.fill", "book.closed.fill"],
     colors: [Color(red: 0.55, green: 0.47, blue: 0.38), Color(red: 0.23, green: 0.2, blue: 0.17)]
-  )
+  ) }
 
-  private static let shoppingBanner = Banner(
+  private nonisolated static var shoppingBanner: Banner { Banner(
     title: String(localized: "Праздничные подарки"),
     subtitle: String(localized: "Кэшбэк до 30% и скидки"),
     action: String(localized: "Хочу"),
     symbols: ["gift.fill", "sparkles"],
     colors: [Color(red: 0.72, green: 0.48, blue: 1), Color(red: 0.47, green: 0.27, blue: 0.92)]
-  )
+  ) }
 
   private static let routes = [
     Item(

@@ -31,7 +31,7 @@ struct BankIconLabelView: View {
         .frame(width: size, height: size)
         .background(fill, in: .rect(cornerRadius: BankStyle.CornerRadius.chip))
         .accessibilityHidden(true)
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.caption)
         .foregroundStyle(.primary)
         .multilineTextAlignment(.center)

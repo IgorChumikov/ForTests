@@ -29,7 +29,7 @@ struct BankTileView: View {
             BankStyle.Colors.surface,
             in: .rect(cornerRadius: BankStyle.CornerRadius.tile)
           )
-        Text(title)
+        Text(title.bankTranslated)
           .font(BankStyle.Typography.small)
           .multilineTextAlignment(.center)
           .lineLimit(Constants.titleLineLimit, reservesSpace: true)

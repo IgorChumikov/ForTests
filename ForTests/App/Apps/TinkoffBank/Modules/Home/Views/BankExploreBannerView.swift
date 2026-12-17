@@ -26,12 +26,12 @@ struct BankExploreBannerView: View {
       isDetailPresented = true
     } label: {
       VStack(spacing: BankStyle.Spacing.small) {
-        Text(banner.title)
+        Text(banner.title.bankTranslated)
           .font(.title2.bold())
-        Text(banner.subtitle)
+        Text(banner.subtitle.bankTranslated)
           .font(.body)
           .foregroundStyle(BankStyle.Colors.secondaryOnDark)
-        Text(banner.action)
+        Text(banner.action.bankTranslated)
           .font(BankStyle.Typography.body.weight(.semibold))
           .padding(.horizontal, BankStyle.Spacing.page)
           .padding(.vertical, BankStyle.Spacing.small)

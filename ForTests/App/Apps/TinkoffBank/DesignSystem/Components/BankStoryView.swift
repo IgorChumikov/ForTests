@@ -35,7 +35,7 @@ struct BankStoryView: View {
         .foregroundStyle(BankStyle.Colors.brand)
         .accessibilityHidden(true)
       Spacer(minLength: .zero)
-      Text(story.title)
+      Text(story.title.bankTranslated)
         .font(BankStyle.Typography.small.bold())
         .foregroundStyle(.white)
         .multilineTextAlignment(.leading)

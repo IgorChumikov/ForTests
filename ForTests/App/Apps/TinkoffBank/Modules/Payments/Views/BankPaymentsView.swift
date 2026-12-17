@@ -102,7 +102,7 @@ struct BankPaymentsView: View {
         ForEach(model.searchResults) { service in
           BankServiceLinkView(service: service) {
             Label {
-              Text(service.title)
+              Text(service.title.bankTranslated)
                 .font(BankStyle.Typography.body)
                 .frame(maxWidth: .infinity, alignment: .leading)
             } icon: {

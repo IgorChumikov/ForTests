@@ -25,7 +25,7 @@ struct BankContactAvatarView: View {
       avatar
         .frame(width: size, height: size)
         .overlay(alignment: .bottomTrailing) { clientBadge }
-      Text(contact.name)
+      Text(contact.name.bankTranslated)
         .font(BankStyle.Typography.caption)
         .foregroundStyle(.primary)
         .multilineTextAlignment(.center)

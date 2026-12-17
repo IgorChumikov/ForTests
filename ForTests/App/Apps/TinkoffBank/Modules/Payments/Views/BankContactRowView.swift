@@ -27,11 +27,11 @@ struct BankContactRowView: View {
       avatar
         .frame(width: size, height: size)
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
-        Text(title)
+        Text(title.bankTranslated)
           .font(.body)
           .foregroundStyle(.primary)
           .lineLimit(1)
-        Text(subtitle)
+        Text(subtitle.bankTranslated)
           .font(BankStyle.Typography.body)
           .foregroundStyle(.secondary)
           .lineLimit(1)

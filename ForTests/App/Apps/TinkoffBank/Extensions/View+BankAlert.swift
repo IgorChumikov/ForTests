@@ -18,7 +18,7 @@ extension View {
       Button("Закрыть", role: .cancel) {}
     } message: {
       if title != nil, let text = message.wrappedValue {
-        Text(text)
+        Text(text.bankTranslated)
       }
     }
   }

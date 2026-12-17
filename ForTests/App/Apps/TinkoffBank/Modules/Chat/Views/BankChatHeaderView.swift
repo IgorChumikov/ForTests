@@ -32,9 +32,9 @@ struct BankChatHeaderView: View {
 
   private var titles: some View {
     VStack(alignment: .leading, spacing: .zero) {
-      Text(title)
+      Text(title.bankTranslated)
         .font(BankStyle.Typography.cardTitle)
-      Text(status)
+      Text(status.bankTranslated)
         .font(BankStyle.Typography.caption)
         .foregroundStyle(.secondary)
     }

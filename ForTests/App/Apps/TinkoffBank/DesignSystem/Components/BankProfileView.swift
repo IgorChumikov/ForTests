@@ -41,7 +41,7 @@ struct BankProfileView<Destination: View, Profile: View>: View {
         .accessibilityHidden(true)
       VStack(alignment: .leading, spacing: .zero) {
         HStack(spacing: BankStyle.Spacing.tiny) {
-          Text(name).font(.title2.bold())
+          Text(name.bankTranslated).font(.title2.bold())
           Image(systemName: "chevron.right")
             .font(BankStyle.Typography.body.bold())
             .accessibilityHidden(true)

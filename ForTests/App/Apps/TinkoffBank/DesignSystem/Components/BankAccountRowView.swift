@@ -51,7 +51,7 @@ struct BankAccountRowView: View {
       VStack(alignment: .leading, spacing: BankStyle.Spacing.tiny) {
         HStack(alignment: .firstTextBaseline, spacing: BankStyle.Spacing.tiny) {
           Text(balance)
-            .font(BankStyle.Typography.heading.monospacedDigit())
+            .font(BankStyle.Typography.amount)
           Spacer(minLength: BankStyle.Spacing.tiny)
           if let badge {
             badgeLabel(badge)
@@ -59,11 +59,11 @@ struct BankAccountRowView: View {
         }
         if let secondaryBalance {
           Text(secondaryBalance.bankTranslated)
-            .font(BankStyle.Typography.body.monospacedDigit())
+            .font(BankStyle.Typography.label.monospacedDigit())
             .foregroundStyle(.secondary)
         }
         Text(name.bankTranslated)
-          .font(.body)
+          .font(BankStyle.Typography.body)
         if !cards.isEmpty {
           cardsCarousel
             .padding(.top, BankStyle.Spacing.small)

@@ -17,7 +17,6 @@ struct BankHomeView: View {
   // MARK: - Private Properties
 
   @Environment(BankViewModel.self) private var bank
-  @Environment(\.accessibilityReduceMotion) private var reduceMotion
   @State private var query = ""
 
   private var isSearching: Bool { !query.isEmpty }
@@ -44,6 +43,7 @@ struct BankHomeView: View {
           expandButton
           if bank.isAccountListExpanded {
             accounts(bank.hiddenAccounts)
+              .transition(.bankListReveal)
           }
           otherBanksLink
           BankOffersView()
@@ -102,22 +102,7 @@ struct BankHomeView: View {
   }
 
   private var expandButton: some View {
-    Button {
-      withAnimation(reduceMotion ? nil : BankStyle.Motion.expand) {
-        bank.isAccountListExpanded.toggle()
-      }
-    } label: {
-      Label(
-        bank.isAccountListExpanded ? "Скрыть" : "Скрытые счета",
-        systemImage: bank.isAccountListExpanded ? "eye.slash.fill" : "eye.fill"
-      )
-      .font(BankStyle.Typography.body.weight(.medium))
-      .foregroundStyle(.primary)
-      .padding(.horizontal, BankStyle.Spacing.page)
-      .frame(minHeight: BankStyle.Size.compactButton)
-      .background(BankStyle.Colors.inset, in: .capsule)
-    }
-    .buttonStyle(.plain)
+    BankExpandToggleView(isExpanded: Bindable(bank).isAccountListExpanded)
   }
 
   private var otherBanksLink: some View {

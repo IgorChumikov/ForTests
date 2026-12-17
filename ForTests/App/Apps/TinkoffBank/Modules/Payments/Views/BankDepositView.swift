@@ -57,26 +57,13 @@ struct BankDepositView: View {
       if bank.hasHiddenDepositSources {
         toggleButton
       }
-      ForEach(accounts.dropFirst()) { accountButton($0) }
+      ForEach(accounts.dropFirst()) { accountButton($0).transition(.bankListReveal) }
     }
   }
 
   private var toggleButton: some View {
-    Button {
-      withAnimation(BankStyle.Motion.expand) { isSourceListExpanded.toggle() }
-    } label: {
-      Label(
-        isSourceListExpanded ? "Скрыть" : "Скрытые счета",
-        systemImage: isSourceListExpanded ? "eye.slash.fill" : "eye.fill"
-      )
-      .font(BankStyle.Typography.body.weight(.medium))
-      .foregroundStyle(.primary)
-      .padding(.horizontal, BankStyle.Spacing.page)
-      .frame(minHeight: BankStyle.Size.compactButton)
-      .background(BankStyle.Colors.canvas, in: .capsule)
-    }
-    .buttonStyle(.plain)
-    .frame(maxWidth: .infinity)
+    BankExpandToggleView(isExpanded: $isSourceListExpanded, fill: BankStyle.Colors.canvas)
+      .frame(maxWidth: .infinity)
   }
 
   private var actions: some View {

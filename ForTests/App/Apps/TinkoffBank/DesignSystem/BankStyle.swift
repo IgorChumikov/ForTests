@@ -144,6 +144,8 @@ enum BankStyle {
     static let expand = Animation.timingCurve(0.4, 0.1, 0.2, 1, duration: 0.3)
     /// Taiga UI duration-fast, 150 мс.
     static let fade = Animation.easeInOut(duration: 0.15)
+    /// Пружина без заметного отскока для переключателей и раскрытия списков.
+    static let toggle = Animation.spring(duration: 0.4, bounce: 0.12)
   }
 
   // MARK: - Shadows
